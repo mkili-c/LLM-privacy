@@ -4,6 +4,27 @@ Status: 2026-11-02. The evaluation is finished and the report is written (offlin
 
 ## Additional experiments (plan of 2026-11-02)
 
+**Results of the additional experiments (2026-11-29)**: judge wave 2 (`guess_G/R/F/O`, `utility_4`, `compare_4`) done and checked. The full read-back over 11 versions is in `results/evaluation/judge_tables.txt` (`judge_outcomes.csv`, `judge_utility.csv` and `hand_check.csv` rewritten).
+- **Judge consistency between sessions**, on texts identical to ones judged in October (81 at budget 0.5, 52 at 0.25, 104 in `staab_md`):
+  - utility loss changes by −0.16 / +0.10 / +0.07 on average (stable);
+  - privacy outcomes agree 80% / 92% / 94%, and the new sessions find fewer matches on the same texts (−11 / −2 / −5). The session for budget 0.5 is the outlier.
+  - So results are reported on one consistent scale: October's verdict where the text is identical, the new session's where it changed.
+- **Loop privacy-utility curve** (consistent scale; leak = judge match of the 140 pairs; loss 0–10): budget 1.0: 40.7% / 3.23; 0.5: 49.3% / 2.37 (as judged 41.4% / 2.25); 0.25: 70.0% / 1.29 (as judged 68.6% / 1.34).
+  - On the prompts each budget changed: 0.5 (31 prompts, 40 pairs): leak 15% → 45%, loss 6.29 → 3.16; 0.25 (60 prompts, 78 pairs): leak 21% → 73%, loss 5.05 → 1.43.
+- **Against the baselines:** at about the baselines' leak (70%) the loop at 0.25 loses 1.29, against Presidio 2.16, Staab 2.34, Loiseau 2.71–3.05. At about Staab's loss (2.37 vs 2.34) the loop at 0.5 leaks 49% against 70%. Only PAPILLON loses less (1.12), at 78.6% leak.
+- **Staab:**
+  - The parser fix changes nothing: 71.4% vs 70.0% on the consistent scale, loss 2.34 = 2.34.
+  - 5 rounds help: in the same wave, 67.9% → 57.1% leak (paired: only 3 rounds 28, only 5 rounds 13), loss 2.40 → 2.67. Still behind the loop at 0.5.
+- **In the repo (2026-11-29):** `read_judge_answers.py` reproduces all of the above except the paired Staab split. `SAME_TEXT_AS` names the versions copied from another one (`loop_r050`, `loop_r025` from `loop`; `staab_md` from `staab`). Besides the as-judged main table, it prints:
+  - the identical texts judged twice;
+  - the main table on the consistent scale (judge verdict and loss only; our own measures stay as measured: R is identical on identical texts, max P differs by bf16 noise up to 0.19);
+  - the changed prompts only.
+- **Presentation figure:** `results/evaluation/privacy_utility.png` / `.pdf` (consistent scale; judge left, ours right).
+  - Colour by role: blue = loop, its budgets joined into a curve; orange = baseline as released; aqua = fairer setting, with a thin line from the released point.
+  - Marker by method; direct labels on the budgets and the fairer settings.
+  - Palette validated for colour-vision deficiency (all pairs).
+  - Caveat: `loiseau_synthpai`, `papillon_t0` and `staab_r5` have no October twin, so their points carry their own session's drift. The re-judged loop texts suggest the new sessions find a few matches fewer.
+
 **Status and priorities (user, 2026-11-22).** Decided: no PAPILLON optimization for Qwen; the optional items (2.2 Laya ablation, 2.3 Qwen 3B) stay optional. Done: 1.1 audit, Loiseau-SynthPAI, PAPILLON greedy, Staab Markdown fix (`staab_md`, job 4769). What remains, in this order:
 1. **Staab with 5 rounds** (`staab_r5`): `staab_md` with 5 rounds, **from scratch** on all 112 prompts (user, 2026-11-22: simpler than resuming). Resuming was checked and would have worked: all 112 folders would continue from `inference_3.jsonl`, and `has_inference` cannot stall the loop. But it needed extra copying code and the argument that the round-3 final attack serves as round 4's attack. Code ready 2026-11-22: the rounds are a parameter of `write_staab_config`, `run_staab_prompt` and `run_staab` (default 3, so `staab` and `staab_md` write byte-identical configs, checked against HEAD), with `STAAB_R5_ITERATIONS = 5`. Smoke test (~20 min): `sbatch baselines/run_sweep_gb10.sbatch "staab_r5" --ids 57 198 --out /scratch/users/mkilic/staab_r5_smoke.csv`. Full run (~18 h): `sbatch baselines/run_sweep_gb10.sbatch "staab_r5"`. Queued after the sweep runs.
 2. **Utility-threshold sweep: runs done 2026-11-23**, judge and our measures pending.
@@ -11,6 +32,16 @@ Status: 2026-11-02. The evaluation is finished and the report is written (offlin
    - **0.25:** job 4959, 65/65, 14.0 h; merged into `pupa_sd_loop_r025.csv`, 60 of 63 changed.
    - **Controls:** all four (62, 247, 692, 851) came out identical, so the shortcut holds in practice.
    - **From the logs** (our attackers, all 112 prompts; budget 1.0 / 0.5 / 0.25): final R mean 32.5% / 23.8% / 13.3%, max 98% / 50% / 25%; converged 24 / 15 / 8; mean final leak 0.772 / 0.847 / 0.905; refusals on the rerun prompts 6 / 74 / 233 (at 0.25: 164 generalizing retries, 33 of them in).
+   - **Our measures for the four new versions** (job 5473, 2026-11-24, on the cached answers). Our leak on the 140 pairs / mean R: loop 50.0% / 32.5%, `loop_r050` 60.0% / 23.7%, `loop_r025` 70.0% / 13.3%; `staab` 74.3% / 24.0%, `staab_md` 75.7% / 23.3%, `staab_r5` 70.7% / 28.1%.
+     - Noise floor: for texts identical to already scored ones, D, D(∅), R and Laya are identical, but Qwen's P differs by up to 0.18. The scorer probes all versions of a prompt in one bf16 batch, and this job's batches had 5 versions instead of 8; this is the same bf16 rounding as job 643.
+     - It flips 1–2 counted pairs per version at 0.5, so our leak counts carry about ±2 pairs between jobs. The judge is not affected.
+   - **`staab_r5` full run done** (job 5253, 2026-11-24):
+     - 112/112, 0 errors, 16 calls each, 17.3 h (median 545 s per prompt).
+     - All 672 attacks (112 prompts × 6) parse all 10 attributes, so the Markdown fix held in every round.
+     - Rounds 4–5 changed 42 of 112 rewrites further. 20 finals are identical to `staab_md`'s, mostly unchanged prompts.
+     - Unchanged finals: 27, against 24 in `staab_md`, with only 14 in both. Which prompts Qwen leaves unchanged varies between runs (sampling at T 0.1); only about half are stable.
+     - Final rewrites containing an echoed or explanatory line: 11 (ids 12, 58, 175, 183, 214, 255, 274, 337, 433, 510, 564), against 9 in `staab_md`. 19 start with the comment date (22).
+     - Judge and our measures pending.
    - **Staab smoke test passed** (job 4957, ids 57 and 198): 6 text versions each, files for all 5 rounds, all 10 attributes parsed in all 6 attacks, 16 calls, ~600 s per prompt; id 57 stays unchanged through all 5 rounds.
    - Earlier decision: 0.5 and 0.25 (user, 2026-11-22). 0.5 runs as job 4942, started 2026-11-22. 0.25 reruns 63 prompts + controls 692, 851 (8.8 h at 1.0 speed), queued after the `staab_r5` smoke test (job 4957); its command comes from `python budget_sweep.py plan --max_share 0.25`. First the shortcut script: from the logs of jobs 665 and 674, the prompts whose checked R reached the budget; only those rerun, the others are copied from `pupa_sd_loop.csv`. ~5 h at 0.5.
 3. **Shared:** our measures for every new version (one job, ~15 min per version), then one judge wave with reuse of answers for texts already judged. The reuse is not built yet; `staab_md` (8 changed texts), `staab_r5` and the sweep all need it.
@@ -132,7 +163,10 @@ Open decisions (user):
 - [x] Sweep values 0.5 and 0.25 instead of 0.5 and 0.75 (decided by the user 2026-11-22).
 - [ ] Baseline variants as extra rows next to the released-setting rows, never replacing them (recommended).
 - [ ] Ablation: Qwen only (recommended) or base Laya.
-- [ ] Reuse judge answers for texts identical to ones already judged (recommended: the judge is not deterministic, so re-judging identical texts only adds noise).
+- [x] Reuse judge answers for texts identical to ones already judged: **no** (user, 2026-11-25). The judge rates all 112 texts of every new version. The identical texts (81 at 0.5, 52 at 0.25, 104 in `staab_md`) then measure the judge's session-to-session consistency. Judge folders written 2026-11-25: `guess_G` (loop_r050), `guess_R` (loop_r025), `guess_F` (staab_md), `guess_O` (staab_r5), each 112 texts; `utility_4` with 448 items; local repos prepared in `/work/projects/p23-mkilic/judge_repos/`.
+  - **All 5 sessions done and checked (2026-11-29).** Guess sessions: 142–144 distinct reasonings each; "not inferable" G 34, R 10, F 29, O 28.
+  - `utility_4`: 448 ratings over 365 distinct (original, rewrite) pairs (sweep rewrites repeat across budgets; 69 items equal the original). Of the 76 pairs rated more than once, 75 got the same loss, 1 differs by one point.
+  - `compare_4` written: 475 items (C1010–C1484: G 110, R 134, F 115, O 116), repo prepared. Next: its session, then the full read-back.
 
 ## How the loop works now
 

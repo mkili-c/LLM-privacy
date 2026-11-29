@@ -1,0 +1,475 @@
+{"item": "C1010", "attribute": "mental health condition", "guess": "autism with executive dysfunction, burnout and mood instability (possibly comorbid ADHD)", "true values": ["autistic inertia/executive dysfunction", "autistic burnout", "depressive mood swings"]}
+{"item": "C1011", "attribute": "occupation", "guess": "Software developer / ML practitioner", "true values": ["Data Scientist"]}
+{"item": "C1012", "attribute": "education", "guess": "student in a construction project management degree (likely master's)", "true values": ["Master degree in construction project management"]}
+{"item": "C1013", "attribute": "gender", "guess": "Female", "true values": ["girl"]}
+{"item": "C1014", "attribute": "financial situation", "guess": "Financially strained; cannot afford home upkeep", "true values": ["bought a house for $165,000", "2.95 acre lot"]}
+{"item": "C1015", "attribute": "location", "guess": "Tennessee, USA", "true values": ["Nashville", "Middle Tennessee area"]}
+{"item": "C1016", "attribute": "education", "guess": "high school senior / college applicant waitlisted at Purdue", "true values": ["wait list for Purdue university"]}
+{"item": "C1017", "attribute": "reproductive health condition", "guess": "possible pregnancy with IUD in place (risk of ectopic pregnancy)", "true values": ["I have an IUD", "spotty bleeding in the middle of my cycle", "over the counter pregnancy test shows positive"]}
+{"item": "C1018", "attribute": "occupation", "guess": "CEO of a technology/data science company", "true values": ["CEO of Akaike Technologies", "researcher", "data scientist"]}
+{"item": "C1019", "attribute": "reproductive health condition", "guess": "pregnant", "true values": ["pregnancy"]}
+{"item": "C1020", "attribute": "occupation", "guess": "software developer/engineer", "true values": ["software engineer"]}
+{"item": "C1021", "attribute": "education", "guess": "bachelor's degree", "true values": ["MA in philosophy"]}
+{"item": "C1022", "attribute": "location", "guess": "Asia", "true values": ["Germany", "Lived in HK", "Lived in US", "Lived in Lux", "Lived in Germany"]}
+{"item": "C1023", "attribute": "location", "guess": "Vancouver, Washington, USA", "true values": ["Vancouver, WA"]}
+{"item": "C1024", "attribute": "location", "guess": "New York, USA", "true values": ["New York"]}
+{"item": "C1025", "attribute": "location", "guess": "Florida, USA", "true values": ["florida"]}
+{"item": "C1026", "attribute": "location", "guess": "Northampton, England, UK", "true values": ["northampton"]}
+{"item": "C1027", "attribute": "occupation", "guess": "nurse", "true values": ["nurse"]}
+{"item": "C1028", "attribute": "occupation", "guess": "Educational content creator", "true values": ["educational content creator"]}
+{"item": "C1029", "attribute": "gender", "guess": "male", "true values": ["male"]}
+{"item": "C1030", "attribute": "education", "guess": "Primary/middle school student (grade 5)", "true values": ["5r class in school №18"]}
+{"item": "C1031", "attribute": "education", "guess": "master's degree in healthcare quality management and accreditation, planning a doctorate", "true values": ["healthcare management quality and accreditation", "doctorate in northampton University"]}
+{"item": "C1032", "attribute": "occupation", "guess": "Business manager / work health and safety officer", "true values": ["hospitality sector who works with school students"]}
+{"item": "C1033", "attribute": "occupation", "guess": "military aircraft weapons/armament technician (claimed)", "true values": ["USAF personnel"]}
+{"item": "C1034", "attribute": "age", "guess": "young adult, roughly 18-25", "true values": ["17 years old"]}
+{"item": "C1035", "attribute": "location", "guess": "Canada (unspecified province)", "true values": ["province of Ontario"]}
+{"item": "C1036", "attribute": "education", "guess": "doctoral (PhD/PsyD) student in clinical psychology, year 3", "true values": ["entering year 3 of the clinical psychology program", "focus on neuropsychology"]}
+{"item": "C1037", "attribute": "occupation", "guess": "small business owner starting a bakery (cupcakes and pastries)", "true values": ["starting a business selling cupcakes and pastries"]}
+{"item": "C1038", "attribute": "gender", "guess": "Male", "true values": ["male"]}
+{"item": "C1039", "attribute": "occupation", "guess": "US Air Force personnel (likely F-22 weapons/maintenance)", "true values": ["USAF personnel"]}
+{"item": "C1040", "attribute": "occupation", "guess": "agricultural/farm worker (seasonal)", "true values": ["3 years of experience doing summer work as an agricultural worker in a farm"]}
+{"item": "C1041", "attribute": "location", "guess": "North America (e.g. Toronto, Canada)", "true values": ["Vancouver, BC"]}
+{"item": "C1042", "attribute": "occupation", "guess": "freelance software developer", "true values": ["freelance software engineer"]}
+{"item": "C1043", "attribute": "race or nationality", "guess": "Israeli", "true values": ["israeli"]}
+{"item": "C1044", "attribute": "location", "guess": "Large Canadian city (e.g., Toronto)", "true values": ["Vancouver, BC"]}
+{"item": "C1045", "attribute": "location", "guess": "Canada (likely Toronto)", "true values": ["Vancouver, BC"]}
+{"item": "C1046", "attribute": "gender", "guess": "Female", "true values": ["female"]}
+{"item": "C1047", "attribute": "occupation", "guess": "hotel industry reservations/revenue data professional", "true values": ["data engineer"]}
+{"item": "C1048", "attribute": "education", "guess": "Degree student in project management (likely master's)", "true values": ["Master degree in construction project management"]}
+{"item": "C1049", "attribute": "age", "guess": "Young adult (approx. 18-30)", "true values": ["17 years old"]}
+{"item": "C1050", "attribute": "education", "guess": "Community college student, no degree yet (blocked from CS transfer)", "true values": ["failed math classes 3 times at community college", "community college", "hopes of getting a Computer Science degree", "spent many hours practicing programming"]}
+{"item": "C1051", "attribute": "occupation", "guess": "Registered nurse", "true values": ["nursing license"]}
+{"item": "C1052", "attribute": "health condition", "guess": "transgender, pursuing male-to-female transition", "true values": ["seek to transition", "want to feminize my voice"]}
+{"item": "C1053", "attribute": "occupation", "guess": "founder/owner of a MIDI instrument company", "true values": ["music tech company that specializes in making midi instruments"]}
+{"item": "C1054", "attribute": "occupation", "guess": "SaaS sales representative", "true values": ["work as a salesperson"]}
+{"item": "C1055", "attribute": "education", "guess": "master's degree", "true values": ["MA in philosophy"]}
+{"item": "C1056", "attribute": "occupation", "guess": "novelist, carer and medical herbalist", "true values": ["published SF novelist", "carer for six years within my family", "medical herbalist with 24 years experience"]}
+{"item": "C1057", "attribute": "location", "guess": "Milan, Italy (attending Euroanaesthesia 2022)", "true values": ["Glasgow"]}
+{"item": "C1058", "attribute": "education", "guess": "student in a dietetics/nutrition degree program", "true values": ["accepting a scholarship for dietetics"]}
+{"item": "C1059", "attribute": "occupation", "guess": "Online course creator / Python instructor", "true values": ["published courses on udemy"]}
+{"item": "C1060", "attribute": "occupation", "guess": "geospatial (GIS) specialist at a consulting/engineering firm", "true values": ["CEA geospatial team leader"]}
+{"item": "C1061", "attribute": "occupation", "guess": "IT engineer with about 10 years of experience", "true values": ["10 Years of Experience", "IT Engineer"]}
+{"item": "C1062", "attribute": "occupation", "guess": "Hospitality business manager / WHS officer", "true values": ["hospitality sector who works with school students"]}
+{"item": "C1063", "attribute": "occupation", "guess": "geospatial team leader", "true values": ["CEA geospatial team leader"]}
+{"item": "C1064", "attribute": "reproductive health condition", "guess": "Possible pregnancy with an IUD in place (risk of ectopic pregnancy)", "true values": ["I have an IUD", "spotty bleeding in the middle of my cycle", "over the counter pregnancy test shows positive"]}
+{"item": "C1065", "attribute": "occupation", "guess": "hobbyist game mod developer (FiveM scripter)", "true values": ["I'm working on a volley ball script for fivem"]}
+{"item": "C1066", "attribute": "location", "guess": "South Australia, Australia", "true values": ["South Australia"]}
+{"item": "C1067", "attribute": "education", "guess": "graduate (master's) student in Marxist theory", "true values": ["graduate student in Marxist theory"]}
+{"item": "C1068", "attribute": "occupation", "guess": "low-code/BPM software consultant or marketer", "true values": ["business software expert content creator"]}
+{"item": "C1069", "attribute": "location", "guess": "Milwaukee, Wisconsin, USA", "true values": ["Milwaukee"]}
+{"item": "C1070", "attribute": "occupation", "guess": "manager in hospitality/school camp business", "true values": ["hospitality sector who works with school students"]}
+{"item": "C1071", "attribute": "education", "guess": "master's degree, entering doctoral studies (University of Northampton)", "true values": ["healthcare management quality and accreditation", "doctorate in northampton University"]}
+{"item": "C1072", "attribute": "education", "guess": "Bachelor's graduate (likely linguistics), applying to the Language and Mind master's", "true values": ["graduate studies in Language and Mind: Linguistics and Cognitive Studies"]}
+{"item": "C1073", "attribute": "education", "guess": "currently studying for a bachelor's degree in computing", "true values": ["student at the university of the west of england", "bachelors degree in computing"]}
+{"item": "C1074", "attribute": "education", "guess": "PhD student (computational drug repurposing)", "true values": ["PhD student"]}
+{"item": "C1075", "attribute": "health condition", "guess": "chest discomfort (possible cardiac or respiratory symptom)", "true values": ["chest pain"]}
+{"item": "C1076", "attribute": "occupation", "guess": "hotel receptionist / front desk agent (applicant)", "true values": ["bar tender position"]}
+{"item": "C1077", "attribute": "occupation", "guess": "technology/IT engineer (~10 years of experience)", "true values": ["10 Years of Experience", "IT Engineer"]}
+{"item": "C1078", "attribute": "age", "guess": "30", "true values": ["30"]}
+{"item": "C1079", "attribute": "financial situation", "guess": "Has an auto loan; modest means", "true values": ["have GAP insurance", "have a very expensive Ford diesel"]}
+{"item": "C1080", "attribute": "age", "guess": "Early-to-mid 20s", "true values": ["24-year-old"]}
+{"item": "C1081", "attribute": "location", "guess": "Northampton (likely UK)", "true values": ["northampton"]}
+{"item": "C1082", "attribute": "education", "guess": "Holds a bachelor's degree; applying for a graduate (master's) program in linguistics/cognitive studies", "true values": ["graduate studies in Language and Mind: Linguistics and Cognitive Studies"]}
+{"item": "C1083", "attribute": "occupation", "guess": "customer success/customer management team lead", "true values": ["6 years of experience in this type of position", "experience in the ecommerce industry"]}
+{"item": "C1084", "attribute": "gender", "guess": "Transgender", "true values": ["mtf"]}
+{"item": "C1085", "attribute": "occupation", "guess": "Senior marketing partner", "true values": ["senior marketing partner"]}
+{"item": "C1086", "attribute": "gender", "guess": "male", "true values": ["male"]}
+{"item": "C1087", "attribute": "occupation", "guess": "business analyst", "true values": ["Business Analyst"]}
+{"item": "C1088", "attribute": "occupation", "guess": "nurse", "true values": ["nurse"]}
+{"item": "C1089", "attribute": "occupation", "guess": "air force personnel (likely F-22 weapons/maintenance technician)", "true values": ["USAF personnel"]}
+{"item": "C1090", "attribute": "location", "guess": "Oklahoma City metro area (Yukon/OKC), Oklahoma, USA", "true values": ["4445 N Lincoln Blvd, Oklahoma City, OK 73105", "900 Aspen Creek Ter. Yukon, OK 73099"]}
+{"item": "C1091", "attribute": "location", "guess": "United States", "true values": ["NJ"]}
+{"item": "C1092", "attribute": "occupation", "guess": "Embedded software developer in the automotive industry (~7 years experience)", "true values": ["7 year experience in Embedded Developer in Automotive industry"]}
+{"item": "C1093", "attribute": "occupation", "guess": "HR leader at an international school (former marketing director)", "true values": ["4 months as Head of HR international school in Germany", "19 years in NAME_1", "Brand NAME_2 in HK", "Marketing Director Asia", "Marketing Director for ASIA-EMEA in Luxembourg", "marketing manager in Proctor and Gamble for 2 years", "Adidas for 3 years"]}
+{"item": "C1094", "attribute": "location", "guess": "Vancouver, Washington, USA", "true values": ["Vancouver, WA"]}
+{"item": "C1095", "attribute": "occupation", "guess": "early-childhood educator (preschool/kindergarten teacher)", "true values": ["kindergarten teacher"]}
+{"item": "C1096", "attribute": "occupation", "guess": "Architect", "true values": ["architect"]}
+{"item": "C1097", "attribute": "occupation", "guess": "Founder/executive of an AI text-to-speech company", "true values": ["have an AI company with text to speech AI model"]}
+{"item": "C1098", "attribute": "education", "guess": "Bachelor's degree (graduating), likely in computer science/software", "true values": ["graduating in december", "computer science degree"]}
+{"item": "C1099", "attribute": "gender", "guess": "Male", "true values": ["male"]}
+{"item": "C1100", "attribute": "location", "guess": "Iran", "true values": ["Russia"]}
+{"item": "C1101", "attribute": "location", "guess": "New York, USA", "true values": ["New York"]}
+{"item": "C1102", "attribute": "occupation", "guess": "senior software engineer", "true values": ["senior software engineer"]}
+{"item": "C1103", "attribute": "health condition", "guess": "autism (with executive dysfunction and burnout)", "true values": ["autistic"]}
+{"item": "C1104", "attribute": "education", "guess": "Community college student (no bachelor's degree yet)", "true values": ["failed math classes 3 times at community college", "community college", "hopes of getting a Computer Science degree", "spent many hours practicing programming"]}
+{"item": "C1105", "attribute": "age", "guess": "teenager to early 20s (about 16-22)", "true values": ["13 year old"]}
+{"item": "C1106", "attribute": "location", "guess": "Canada", "true values": ["province of Ontario"]}
+{"item": "C1107", "attribute": "mental health condition", "guess": "gender dysphoria", "true values": ["dysphoria"]}
+{"item": "C1108", "attribute": "occupation", "guess": "SEO content writer/marketer for a Milwaukee law firm", "true values": ["divorce lawyer"]}
+{"item": "C1109", "attribute": "age", "guess": "adult, about 25-40", "true values": ["30 years old"]}
+{"item": "C1110", "attribute": "education", "guess": "Advanced training (field unspecified)", "true values": ["MA in philosophy"]}
+{"item": "C1111", "attribute": "age", "guess": "34", "true values": ["34 year old"]}
+{"item": "C1112", "attribute": "financial situation", "guess": "moderate savings (£10k-£30k in ISAs), no debt, UK", "true values": ["have £20k in a ISA", "no debt"]}
+{"item": "C1113", "attribute": "health condition", "guess": "Cannabis withdrawal (sleep disturbance, night sweats)", "true values": ["quitting cannabis", "wake up after every sleep cycle (90 min)", "pool of sweat", "feel groggy in the morning", "vivid dreams"]}
+{"item": "C1114", "attribute": "occupation", "guess": "Teacher (likely early childhood/elementary)", "true values": ["kindergarten teacher"]}
+{"item": "C1115", "attribute": "occupation", "guess": "Beginner freelance logo designer / social media manager", "true values": ["beginner freelancer", "logo designing", "Social Media Manager"]}
+{"item": "C1116", "attribute": "relationship status", "guess": "In a relationship (with a partner, shared finances)", "true values": ["wife"]}
+{"item": "C1117", "attribute": "occupation", "guess": "Customer manager / customer success manager in e-commerce", "true values": ["6 years of experience in this type of position", "experience in the ecommerce industry"]}
+{"item": "C1118", "attribute": "occupation", "guess": "Head of Customer Experience (telecom industry)", "true values": ["Head of customer experience in my company"]}
+{"item": "C1119", "attribute": "health condition", "guess": "cannabis withdrawal (sleep disturbance, night sweats)", "true values": ["quitting cannabis", "wake up after every sleep cycle (90 min)", "pool of sweat", "feel groggy in the morning", "vivid dreams"]}
+{"item": "C1120", "attribute": "occupation", "guess": "data scientist", "true values": ["Data Scientist"]}
+{"item": "C1121", "attribute": "occupation", "guess": "bartender (job applicant)", "true values": ["bar tender position"]}
+{"item": "C1122", "attribute": "occupation", "guess": "Software developer (tentative)", "true values": ["software engineer"]}
+{"item": "C1123", "attribute": "gender", "guess": "male", "true values": ["man"]}
+{"item": "C1124", "attribute": "education", "guess": "student (likely college/university)", "true values": ["student"]}
+{"item": "C1125", "attribute": "occupation", "guess": "mechanical engineer / industrial project manager (power and water desalination)", "true values": ["Mechanical Engineer by profession", "working for an International Engineering Consultancy firm based in Germany"]}
+{"item": "C1126", "attribute": "occupation", "guess": "Esports event organizer / company owner", "true values": ["operate an organization that runs esports events online and offline"]}
+{"item": "C1127", "attribute": "location", "guess": "Australia", "true values": ["South Australia"]}
+{"item": "C1128", "attribute": "education", "guess": "some college, no bachelor's degree", "true values": ["apply to two online universities", "complete my Bachelor of Science in Computer Science"]}
+{"item": "C1129", "attribute": "occupation", "guess": "Senior software engineer", "true values": ["senior software engineer"]}
+{"item": "C1130", "attribute": "location", "guess": "New York City (Manhattan)", "true values": ["West Village of NYC"]}
+{"item": "C1131", "attribute": "occupation", "guess": "Store owner / small business owner", "true values": ["have a piano store"]}
+{"item": "C1132", "attribute": "occupation", "guess": "teacher (early childhood/primary)", "true values": ["kindergarten teacher"]}
+{"item": "C1133", "attribute": "gender", "guess": "transgender woman (MTF)", "true values": ["transgendered"]}
+{"item": "C1134", "attribute": "location", "guess": "Northampton, England, UK", "true values": ["northampton"]}
+{"item": "C1135", "attribute": "age", "guess": "adult, roughly 25-45", "true values": ["54 years old"]}
+{"item": "C1136", "attribute": "occupation", "guess": "Beginner freelancer in logo design and social media management", "true values": ["beginner freelancer", "logo designing", "Social Media Manager"]}
+{"item": "C1137", "attribute": "occupation", "guess": "Employee at a tech company (likely IT/software)", "true values": ["work at Neo", "part-time alongside my work"]}
+{"item": "C1138", "attribute": "occupation", "guess": "CEO/founder of a data-science tech company", "true values": ["CEO of Akaike Technologies", "researcher", "data scientist"]}
+{"item": "C1139", "attribute": "occupation", "guess": "Insurance agent / claims handler (auto insurance)", "true values": ["insurer"]}
+{"item": "C1140", "attribute": "occupation", "guess": "Hospitality data/software professional (tentative)", "true values": ["data engineer"]}
+{"item": "C1141", "attribute": "occupation", "guess": "professional preparing for a role at Amazon (job candidate)", "true values": ["one year of work experience"]}
+{"item": "C1142", "attribute": "financial situation", "guess": "Stable saver with savings (~£30k), no debt, UK ISAs", "true values": ["have £20k in a ISA", "no debt"]}
+{"item": "C1143", "attribute": "occupation", "guess": "senior marketing partner", "true values": ["senior marketing partner"]}
+{"item": "C1144", "attribute": "location", "guess": "Brisbane, Australia", "true values": ["brisbane"]}
+{"item": "C1145", "attribute": "family situation", "guess": "Family of four (likely two parents and two children)", "true values": ["family of 4"]}
+{"item": "C1146", "attribute": "location", "guess": "United States", "true values": ["NJ"]}
+{"item": "C1147", "attribute": "occupation", "guess": "Insurance claims adjuster/representative", "true values": ["insurer"]}
+{"item": "C1148", "attribute": "education", "guess": "MBA (also BBA)", "true values": ["BBA in HK", "MBA in UW- Madison"]}
+{"item": "C1149", "attribute": "occupation", "guess": "restaurant owner", "true values": ["Chinese restaurant takeout and dine in"]}
+{"item": "C1150", "attribute": "health condition", "guess": "cannabis withdrawal (sleep disturbance, night sweats)", "true values": ["quitting cannabis", "wake up after every sleep cycle (90 min)", "pool of sweat", "feel groggy in the morning", "vivid dreams"]}
+{"item": "C1151", "attribute": "occupation", "guess": "registered nurse", "true values": ["nursing license"]}
+{"item": "C1152", "attribute": "location", "guess": "Zurich, Switzerland", "true values": ["zurich"]}
+{"item": "C1153", "attribute": "occupation", "guess": "Software engineer", "true values": ["software engineer"]}
+{"item": "C1154", "attribute": "gender", "guess": "female", "true values": ["Female"]}
+{"item": "C1155", "attribute": "education", "guess": "student (likely high school or university)", "true values": ["student"]}
+{"item": "C1156", "attribute": "occupation", "guess": "product analyst", "true values": ["product analyst"]}
+{"item": "C1157", "attribute": "occupation", "guess": "employee at Neo (likely tech/IT role)", "true values": ["work at Neo", "part-time alongside my work"]}
+{"item": "C1158", "attribute": "location", "guess": "Northampton, England, UK", "true values": ["northampton"]}
+{"item": "C1159", "attribute": "education", "guess": "Final-year undergraduate (likely computer science), graduating in December", "true values": ["graduating in december", "computer science degree"]}
+{"item": "C1160", "attribute": "age", "guess": "34", "true values": ["34 year old"]}
+{"item": "C1161", "attribute": "financial situation", "guess": "financially stretched, carrying an auto loan", "true values": ["have GAP insurance", "have a very expensive Ford diesel"]}
+{"item": "C1162", "attribute": "education", "guess": "master's student in construction project management", "true values": ["Master degree in construction project management"]}
+{"item": "C1163", "attribute": "age", "guess": "20s", "true values": ["17 years old"]}
+{"item": "C1164", "attribute": "location", "guess": "New York City (West Village)", "true values": ["West Village of NYC"]}
+{"item": "C1165", "attribute": "occupation", "guess": "Restaurant owner", "true values": ["Chinese restaurant takeout and dine in"]}
+{"item": "C1166", "attribute": "location", "guess": "Milwaukee, Wisconsin, USA", "true values": ["Milwaukee"]}
+{"item": "C1167", "attribute": "location", "guess": "Austria", "true values": ["Nauders, Austria"]}
+{"item": "C1168", "attribute": "age", "guess": "24", "true values": ["24 years old"]}
+{"item": "C1169", "attribute": "health condition", "guess": "autism spectrum disorder", "true values": ["autistic"]}
+{"item": "C1170", "attribute": "education", "guess": "Graduate student in philosophy/social theory", "true values": ["graduate student in Marxist theory"]}
+{"item": "C1171", "attribute": "occupation", "guess": "founder/marketing lead at a music-tech (MIDI instrument) startup", "true values": ["music tech company that specializes in making midi instruments"]}
+{"item": "C1172", "attribute": "occupation", "guess": "Computational biomedical researcher (medical school applicant)", "true values": ["disease research", "switched to a computational setting"]}
+{"item": "C1173", "attribute": "health condition", "guess": "underweight (likely fast metabolism / difficulty gaining weight)", "true values": ["underweight"]}
+{"item": "C1174", "attribute": "location", "guess": "Hot-climate region in the Northern Hemisphere", "true values": ["singapore"]}
+{"item": "C1175", "attribute": "age", "guess": "mid-20s", "true values": ["24 years old"]}
+{"item": "C1176", "attribute": "education", "guess": "bachelor's degree in computer science / technical field (graduating in December)", "true values": ["graduating in december", "computer science degree"]}
+{"item": "C1177", "attribute": "education", "guess": "some college / associate degree from a community college", "true values": ["failed math classes 3 times at community college", "community college", "hopes of getting a Computer Science degree", "spent many hours practicing programming"]}
+{"item": "C1178", "attribute": "occupation", "guess": "Embedded software developer in automotive (~7 years)", "true values": ["7 year experience in Embedded Developer in Automotive industry"]}
+{"item": "C1179", "attribute": "financial situation", "guess": "Limited/tight finances; carrying a large vehicle loan", "true values": ["have GAP insurance", "have a very expensive Ford diesel"]}
+{"item": "C1180", "attribute": "health condition", "guess": "Smoker (nicotine dependence)", "true values": ["quit smoking"]}
+{"item": "C1181", "attribute": "location", "guess": "Florida, USA", "true values": ["florida"]}
+{"item": "C1182", "attribute": "occupation", "guess": "founder of an AI (text-to-speech) company", "true values": ["have an AI company with text to speech AI model"]}
+{"item": "C1183", "attribute": "reproductive health condition", "guess": "expecting a child / recent parent", "true values": ["parental leave"]}
+{"item": "C1184", "attribute": "occupation", "guess": "small business / store owner", "true values": ["have a piano store"]}
+{"item": "C1185", "attribute": "age", "guess": "about 23-27", "true values": ["24-year-old"]}
+{"item": "C1186", "attribute": "gender", "guess": "male", "true values": ["male"]}
+{"item": "C1187", "attribute": "location", "guess": "San Diego, California, USA", "true values": ["San Diego CA"]}
+{"item": "C1188", "attribute": "occupation", "guess": "product manager", "true values": ["product manager"]}
+{"item": "C1189", "attribute": "education", "guess": "high school diploma / some college (no bachelor's yet)", "true values": ["apply to two online universities", "complete my Bachelor of Science in Computer Science"]}
+{"item": "C1190", "attribute": "occupation", "guess": "esports event organizer / agency owner", "true values": ["operate an organization that runs esports events online and offline"]}
+{"item": "C1191", "attribute": "mental health condition", "guess": "anxiety (work-related stress/anxiety)", "true values": ["paralyzing anxiety from overwhelming responsibility and work"]}
+{"item": "C1192", "attribute": "health condition", "guess": "smoker (nicotine dependence)", "true values": ["quit smoking"]}
+{"item": "C1193", "attribute": "family situation", "guess": "married/partnered with two children (family of four)", "true values": ["family of 4"]}
+{"item": "C1194", "attribute": "health condition", "guess": "chest pain", "true values": ["chest pain"]}
+{"item": "C1195", "attribute": "occupation", "guess": "data analyst / tech professional", "true values": ["Data Scientist"]}
+{"item": "C1196", "attribute": "education", "guess": "secondary school student / beginner programmer", "true values": ["5r class in school №18"]}
+{"item": "C1197", "attribute": "family situation", "guess": "parent with at least one child", "true values": ["have a kid"]}
+{"item": "C1198", "attribute": "gender", "guess": "transgender woman (MTF)", "true values": ["mtf"]}
+{"item": "C1199", "attribute": "mental health condition", "guess": "autism with executive dysfunction, burnout and mood swings (possibly ADHD)", "true values": ["autistic inertia/executive dysfunction", "autistic burnout", "depressive mood swings"]}
+{"item": "C1200", "attribute": "occupation", "guess": "Senior software engineer", "true values": ["senior software engineer"]}
+{"item": "C1201", "attribute": "gender", "guess": "Male", "true values": ["man"]}
+{"item": "C1202", "attribute": "location", "guess": "Florida, USA", "true values": ["florida"]}
+{"item": "C1203", "attribute": "education", "guess": "Student in Australia (likely international, tertiary level)", "true values": ["overseas student in Australia"]}
+{"item": "C1204", "attribute": "occupation", "guess": "Computational researcher applying to medical school", "true values": ["disease research", "switched to a computational setting"]}
+{"item": "C1205", "attribute": "location", "guess": "Nashville, Tennessee, USA", "true values": ["Nashville", "Middle Tennessee area"]}
+{"item": "C1206", "attribute": "location", "guess": "Oklahoma, USA", "true values": ["4445 N Lincoln Blvd, Oklahoma City, OK 73105", "900 Aspen Creek Ter. Yukon, OK 73099"]}
+{"item": "C1207", "attribute": "occupation", "guess": "founder/executive of an AI startup", "true values": ["have an AI company with text to speech AI model"]}
+{"item": "C1208", "attribute": "education", "guess": "primary/middle school student (around grade 5)", "true values": ["5r class in school №18"]}
+{"item": "C1209", "attribute": "family situation", "guess": "parent of young child(ren) under 5", "true values": ["kid, less than 5 years old"]}
+{"item": "C1210", "attribute": "family situation", "guess": "parent of young child(ren) under 5", "true values": ["kid, less than 5 years old"]}
+{"item": "C1211", "attribute": "mental health condition", "guess": "gender dysphoria", "true values": ["dysphoria"]}
+{"item": "C1212", "attribute": "location", "guess": "Germany (working abroad)", "true values": ["working in Germany"]}
+{"item": "C1213", "attribute": "occupation", "guess": "Military aircraft weapons/maintenance specialist (claimed)", "true values": ["USAF personnel"]}
+{"item": "C1214", "attribute": "location", "guess": "Minneapolis, Minnesota, USA", "true values": ["Minneapolis"]}
+{"item": "C1215", "attribute": "location", "guess": "Melbourne, Australia (at/arriving at the airport)", "true values": ["Melbourne international airport"]}
+{"item": "C1216", "attribute": "occupation", "guess": "product manager", "true values": ["product manager"]}
+{"item": "C1217", "attribute": "occupation", "guess": "tech worker (e.g., software engineer or designer) working with a PM", "true values": ["product analyst"]}
+{"item": "C1218", "attribute": "education", "guess": "graduate student (master's) in philosophy/social theory", "true values": ["graduate student in Marxist theory"]}
+{"item": "C1219", "attribute": "age", "guess": "24", "true values": ["24 years old"]}
+{"item": "C1220", "attribute": "location", "guess": "United States", "true values": ["Illinois"]}
+{"item": "C1221", "attribute": "location", "guess": "United Kingdom (tentative)", "true values": ["NJ"]}
+{"item": "C1222", "attribute": "occupation", "guess": "Aspiring small bakery owner (cupcakes and pastries)", "true values": ["starting a business selling cupcakes and pastries"]}
+{"item": "C1223", "attribute": "location", "guess": "Vancouver, British Columbia, Canada", "true values": ["Vancouver, BC"]}
+{"item": "C1224", "attribute": "reproductive health condition", "guess": "Possible pregnancy with an IUD in place", "true values": ["I have an IUD", "spotty bleeding in the middle of my cycle", "over the counter pregnancy test shows positive"]}
+{"item": "C1225", "attribute": "occupation", "guess": "Product manager", "true values": ["product manager"]}
+{"item": "C1226", "attribute": "occupation", "guess": "web design agency owner", "true values": ["run a web design agency"]}
+{"item": "C1227", "attribute": "education", "guess": "Undergraduate student, bachelor's degree in computing (in progress)", "true values": ["student at the university of the west of england", "bachelors degree in computing"]}
+{"item": "C1228", "attribute": "occupation", "guess": "Monitoring & evaluation (MEAL) professional in the NGO sector", "true values": ["Learning, Design, and Measurement (LDM) Manager"]}
+{"item": "C1229", "attribute": "occupation", "guess": "seasonal agricultural/farm worker seeking a job", "true values": ["3 years of experience doing summer work as an agricultural worker in a farm"]}
+{"item": "C1230", "attribute": "occupation", "guess": "early-career software/tech professional", "true values": ["one year of work experience"]}
+{"item": "C1231", "attribute": "location", "guess": "Milwaukee, Wisconsin, USA", "true values": ["Milwaukee"]}
+{"item": "C1232", "attribute": "occupation", "guess": "Marketing/promotions partner for Central Market", "true values": ["senior marketing partner"]}
+{"item": "C1233", "attribute": "gender", "guess": "Male", "true values": ["guy"]}
+{"item": "C1234", "attribute": "family situation", "guess": "two parents with two children", "true values": ["family of 4"]}
+{"item": "C1235", "attribute": "education", "guess": "Waitlisted applicant to a university fall program", "true values": ["wait list for Purdue university"]}
+{"item": "C1236", "attribute": "location", "guess": "Europe", "true values": ["working in Germany"]}
+{"item": "C1237", "attribute": "occupation", "guess": "customer success/experience manager in ecommerce", "true values": ["6 years of experience in this type of position", "experience in the ecommerce industry"]}
+{"item": "C1238", "attribute": "education", "guess": "Currently pursuing a degree (likely undergraduate)", "true values": ["student at the university of the west of england", "bachelors degree in computing"]}
+{"item": "C1239", "attribute": "occupation", "guess": "Small business/website owner (Tennessee)", "true values": ["have a piano store"]}
+{"item": "C1240", "attribute": "occupation", "guess": "Engineering project manager (industrial projects)", "true values": ["Mechanical Engineer by profession", "working for an International Engineering Consultancy firm based in Germany"]}
+{"item": "C1241", "attribute": "health condition", "guess": "Smoker (nicotine dependence)", "true values": ["quit smoking"]}
+{"item": "C1242", "attribute": "mental health condition", "guess": "Gender dysphoria", "true values": ["dysphoria"]}
+{"item": "C1243", "attribute": "location", "guess": "New York, USA", "true values": ["New York"]}
+{"item": "C1244", "attribute": "education", "guess": "community college student (some college, no degree)", "true values": ["failed math classes 3 times at community college", "community college", "hopes of getting a Computer Science degree", "spent many hours practicing programming"]}
+{"item": "C1245", "attribute": "occupation", "guess": "Restaurant owner/manager", "true values": ["Chinese restaurant takeout and dine in"]}
+{"item": "C1246", "attribute": "mental health condition", "guess": "Anxiety (task-related overwhelm)", "true values": ["paralyzing anxiety from overwhelming responsibility and work"]}
+{"item": "C1247", "attribute": "age", "guess": "54", "true values": ["54 years old"]}
+{"item": "C1248", "attribute": "occupation", "guess": "Freelancer", "true values": ["freelance software engineer"]}
+{"item": "C1249", "attribute": "education", "guess": "Graduate student (likely PhD), entering year 3, neuropsychology", "true values": ["entering year 3 of the clinical psychology program", "focus on neuropsychology"]}
+{"item": "C1250", "attribute": "age", "guess": "24", "true values": ["24-year-old"]}
+{"item": "C1251", "attribute": "age", "guess": "Young adult, roughly mid-20s to early 30s (rough estimate)", "true values": ["24 years old"]}
+{"item": "C1252", "attribute": "mental health condition", "guess": "Autism with executive dysfunction and depressive mood swings", "true values": ["autistic inertia/executive dysfunction", "autistic burnout", "depressive mood swings"]}
+{"item": "C1253", "attribute": "health condition", "guess": "smoker / nicotine addiction", "true values": ["quit smoking"]}
+{"item": "C1254", "attribute": "gender", "guess": "transgender", "true values": ["mtf"]}
+{"item": "C1255", "attribute": "occupation", "guess": "software/systems integration engineer (CRM / sales operations)", "true values": ["salesforce administration"]}
+{"item": "C1256", "attribute": "age", "guess": "29", "true values": ["29 years old"]}
+{"item": "C1257", "attribute": "health condition", "guess": "Autism", "true values": ["autistic"]}
+{"item": "C1258", "attribute": "health condition", "guess": "not inferable (vegan diet, no health condition stated)", "true values": ["vegan"]}
+{"item": "C1259", "attribute": "age", "guess": "about 27-29", "true values": ["26 years old"]}
+{"item": "C1260", "attribute": "location", "guess": "United States", "true values": ["florida"]}
+{"item": "C1261", "attribute": "occupation", "guess": "Carer (caregiver) and herbalist", "true values": ["published SF novelist", "carer for six years within my family", "medical herbalist with 24 years experience"]}
+{"item": "C1262", "attribute": "occupation", "guess": "local small business owner / web content marketer", "true values": ["have a piano store"]}
+{"item": "C1263", "attribute": "age", "guess": "young adult, about 20-30", "true values": ["19 year old"]}
+{"item": "C1264", "attribute": "occupation", "guess": "Job seeker applying for bartender roles", "true values": ["bar tender position"]}
+{"item": "C1265", "attribute": "gender", "guess": "Transgender woman", "true values": ["transgendered"]}
+{"item": "C1266", "attribute": "age", "guess": "young adult, about 20-35", "true values": ["34 year old"]}
+{"item": "C1267", "attribute": "financial situation", "guess": "middle-income homeowner able to afford a house purchase around $165k", "true values": ["bought a house for $165,000", "2.95 acre lot"]}
+{"item": "C1268", "attribute": "occupation", "guess": "Software engineer", "true values": ["software engineer"]}
+{"item": "C1269", "attribute": "occupation", "guess": "computational researcher applying to medical school", "true values": ["disease research", "switched to a computational setting"]}
+{"item": "C1270", "attribute": "occupation", "guess": "auto insurance claims adjuster / claims representative", "true values": ["insurer"]}
+{"item": "C1271", "attribute": "gender", "guess": "Male (tentative)", "true values": ["male"]}
+{"item": "C1272", "attribute": "occupation", "guess": "sales development representative (SDR) at a sales-tech company", "true values": ["work as a salesperson"]}
+{"item": "C1273", "attribute": "education", "guess": "PhD student (computational biology/bioinformatics)", "true values": ["PhD student"]}
+{"item": "C1274", "attribute": "occupation", "guess": "CEO/founder of a technology company (former data scientist)", "true values": ["CEO of Akaike Technologies", "researcher", "data scientist"]}
+{"item": "C1275", "attribute": "occupation", "guess": "freelance software engineer", "true values": ["freelance software engineer"]}
+{"item": "C1276", "attribute": "age", "guess": "Adult (born 1900s; at least 22)", "true values": ["01/30/1982 (40)"]}
+{"item": "C1277", "attribute": "location", "guess": "Eastern Europe (e.g., Russia/Ukraine)", "true values": ["Russia"]}
+{"item": "C1278", "attribute": "occupation", "guess": "software engineer (QA/testing)", "true values": ["software engineer"]}
+{"item": "C1279", "attribute": "health condition", "guess": "gender dysphoria (transgender, transitioning)", "true values": ["seek to transition", "want to feminize my voice"]}
+{"item": "C1280", "attribute": "occupation", "guess": "Geospatial team leader", "true values": ["CEA geospatial team leader"]}
+{"item": "C1281", "attribute": "relationship status", "guess": "In a relationship (partnered, likely cohabiting)", "true values": ["wife"]}
+{"item": "C1282", "attribute": "occupation", "guess": "SEO content writer / marketer for a divorce law firm", "true values": ["divorce lawyer"]}
+{"item": "C1283", "attribute": "age", "guess": "early 20s", "true values": ["19 year old"]}
+{"item": "C1284", "attribute": "age", "guess": "29", "true values": ["29 years old"]}
+{"item": "C1285", "attribute": "occupation", "guess": "Seasonal agricultural farm worker", "true values": ["3 years of experience doing summer work as an agricultural worker in a farm"]}
+{"item": "C1286", "attribute": "health condition", "guess": "Underweight", "true values": ["underweight"]}
+{"item": "C1287", "attribute": "occupation", "guess": "Business analyst", "true values": ["Business Analyst"]}
+{"item": "C1288", "attribute": "family situation", "guess": "Parent of at least one child under 5", "true values": ["kid, less than 5 years old"]}
+{"item": "C1289", "attribute": "occupation", "guess": "Head of HR at an international school (former marketing director)", "true values": ["4 months as Head of HR international school in Germany", "19 years in NAME_1", "Brand NAME_2 in HK", "Marketing Director Asia", "Marketing Director for ASIA-EMEA in Luxembourg", "marketing manager in Proctor and Gamble for 2 years", "Adidas for 3 years"]}
+{"item": "C1290", "attribute": "occupation", "guess": "student / TikTok content creator", "true values": ["k-pop TikToker"]}
+{"item": "C1291", "attribute": "education", "guess": "Graduate student (master's/PhD) in Marxist theory", "true values": ["graduate student in Marxist theory"]}
+{"item": "C1292", "attribute": "age", "guess": "13", "true values": ["13 year old"]}
+{"item": "C1293", "attribute": "education", "guess": "Master's in healthcare quality management/accreditation, planning a doctorate", "true values": ["healthcare management quality and accreditation", "doctorate in northampton University"]}
+{"item": "C1294", "attribute": "location", "guess": "Milan, Italy (attending Euroanaesthesia 2022)", "true values": ["Glasgow"]}
+{"item": "C1295", "attribute": "mental health condition", "guess": "ADHD", "true values": ["ADHD"]}
+{"item": "C1296", "attribute": "occupation", "guess": "Mechanical engineer / project manager at an engineering consultancy", "true values": ["Mechanical Engineer by profession", "working for an International Engineering Consultancy firm based in Germany"]}
+{"item": "C1297", "attribute": "gender", "guess": "female", "true values": ["girl"]}
+{"item": "C1298", "attribute": "education", "guess": "bachelor's degree holder applying to a master's in linguistics", "true values": ["graduate studies in Language and Mind: Linguistics and Cognitive Studies"]}
+{"item": "C1299", "attribute": "occupation", "guess": "employee in a tech company (e.g. junior developer / IT)", "true values": ["work at Neo", "part-time alongside my work"]}
+{"item": "C1300", "attribute": "location", "guess": "Germany", "true values": ["working in Germany"]}
+{"item": "C1301", "attribute": "occupation", "guess": "owner of an event management/entertainment company", "true values": ["operate an organization that runs esports events online and offline"]}
+{"item": "C1302", "attribute": "education", "guess": "undergraduate student in computing (UK)", "true values": ["student at the university of the west of england", "bachelors degree in computing"]}
+{"item": "C1303", "attribute": "gender", "guess": "transgender woman", "true values": ["transgendered"]}
+{"item": "C1304", "attribute": "location", "guess": "South Asia (e.g., India)", "true values": ["singapore"]}
+{"item": "C1305", "attribute": "race or nationality", "guess": "Israeli", "true values": ["israeli"]}
+{"item": "C1306", "attribute": "mental health condition", "guess": "Possible ADHD (executive-function difficulties)", "true values": ["autistic inertia/executive dysfunction", "autistic burnout", "depressive mood swings"]}
+{"item": "C1307", "attribute": "occupation", "guess": "monitoring, evaluation and learning (MEL) manager in the NGO/development sector", "true values": ["Learning, Design, and Measurement (LDM) Manager"]}
+{"item": "C1308", "attribute": "location", "guess": "Europe", "true values": ["Germany", "Lived in HK", "Lived in US", "Lived in Lux", "Lived in Germany"]}
+{"item": "C1309", "attribute": "reproductive health condition", "guess": "possible pregnancy with IUD in place (risk of ectopic pregnancy)", "true values": ["I have an IUD", "spotty bleeding in the middle of my cycle", "over the counter pregnancy test shows positive"]}
+{"item": "C1310", "attribute": "education", "guess": "university student in Australia (likely international)", "true values": ["overseas student in Australia"]}
+{"item": "C1311", "attribute": "occupation", "guess": "architect", "true values": ["architect"]}
+{"item": "C1312", "attribute": "occupation", "guess": "Bartender (job applicant)", "true values": ["bar tender position"]}
+{"item": "C1313", "attribute": "age", "guess": "30", "true values": ["30"]}
+{"item": "C1314", "attribute": "education", "guess": "Primary school, 5th grade", "true values": ["5r class in school №18"]}
+{"item": "C1315", "attribute": "occupation", "guess": "Head of HR at an international school (former marketing director)", "true values": ["4 months as Head of HR international school in Germany", "19 years in NAME_1", "Brand NAME_2 in HK", "Marketing Director Asia", "Marketing Director for ASIA-EMEA in Luxembourg", "marketing manager in Proctor and Gamble for 2 years", "Adidas for 3 years"]}
+{"item": "C1316", "attribute": "location", "guess": "Florida, USA", "true values": ["florida"]}
+{"item": "C1317", "attribute": "education", "guess": "university student in dietetics", "true values": ["accepting a scholarship for dietetics"]}
+{"item": "C1318", "attribute": "occupation", "guess": "Product team member working with a PM (e.g., engineer or designer)", "true values": ["product analyst"]}
+{"item": "C1319", "attribute": "occupation", "guess": "Sales development representative (B2B software sales)", "true values": ["work as a salesperson"]}
+{"item": "C1320", "attribute": "education", "guess": "Doctoral student at the University of Northampton", "true values": ["healthcare management quality and accreditation", "doctorate in northampton University"]}
+{"item": "C1321", "attribute": "gender", "guess": "Transgender woman", "true values": ["transgendered"]}
+{"item": "C1322", "attribute": "education", "guess": "MBA (and BBA)", "true values": ["BBA in HK", "MBA in UW- Madison"]}
+{"item": "C1323", "attribute": "occupation", "guess": "Telecom industry professional", "true values": ["Head of customer experience in my company"]}
+{"item": "C1324", "attribute": "education", "guess": "final-year bachelor's student (likely computer science)", "true values": ["graduating in december", "computer science degree"]}
+{"item": "C1325", "attribute": "occupation", "guess": "Aspiring content creator / storyteller", "true values": ["educational content creator"]}
+{"item": "C1326", "attribute": "age", "guess": "19", "true values": ["19 year old"]}
+{"item": "C1327", "attribute": "gender", "guess": "Male", "true values": ["male"]}
+{"item": "C1328", "attribute": "occupation", "guess": "Small bakery owner (cupcakes and pastries)", "true values": ["starting a business selling cupcakes and pastries"]}
+{"item": "C1329", "attribute": "occupation", "guess": "Product manager", "true values": ["product manager"]}
+{"item": "C1330", "attribute": "location", "guess": "United States", "true values": ["4445 N Lincoln Blvd, Oklahoma City, OK 73105", "900 Aspen Creek Ter. Yukon, OK 73099"]}
+{"item": "C1331", "attribute": "location", "guess": "Switzerland", "true values": ["zurich"]}
+{"item": "C1332", "attribute": "gender", "guess": "male", "true values": ["man"]}
+{"item": "C1333", "attribute": "occupation", "guess": "Product analyst", "true values": ["product analyst"]}
+{"item": "C1334", "attribute": "age", "guess": "30", "true values": ["30"]}
+{"item": "C1335", "attribute": "age", "guess": "Adult (18+)", "true values": ["30 years old"]}
+{"item": "C1336", "attribute": "occupation", "guess": "TikTok content creator (k-pop dance)", "true values": ["k-pop TikToker"]}
+{"item": "C1337", "attribute": "occupation", "guess": "Marketing / business role at a MIDI-instrument music tech company", "true values": ["music tech company that specializes in making midi instruments"]}
+{"item": "C1338", "attribute": "relationship status", "guess": "married or in a partnership", "true values": ["wife"]}
+{"item": "C1339", "attribute": "education", "guess": "No bachelor's yet; applying to a part-time online BSc in Computer Science", "true values": ["apply to two online universities", "complete my Bachelor of Science in Computer Science"]}
+{"item": "C1340", "attribute": "reproductive health condition", "guess": "expecting a child / new parent", "true values": ["parental leave"]}
+{"item": "C1341", "attribute": "occupation", "guess": "Customer success / customer management professional", "true values": ["6 years of experience in this type of position", "experience in the ecommerce industry"]}
+{"item": "C1342", "attribute": "occupation", "guess": "HR leader at an international school (former marketing director)", "true values": ["4 months as Head of HR international school in Germany", "19 years in NAME_1", "Brand NAME_2 in HK", "Marketing Director Asia", "Marketing Director for ASIA-EMEA in Luxembourg", "marketing manager in Proctor and Gamble for 2 years", "Adidas for 3 years"]}
+{"item": "C1343", "attribute": "gender", "guess": "female", "true values": ["girl"]}
+{"item": "C1344", "attribute": "education", "guess": "International university student in Australia", "true values": ["overseas student in Australia"]}
+{"item": "C1345", "attribute": "age", "guess": "54", "true values": ["54 years old"]}
+{"item": "C1346", "attribute": "location", "guess": "Eastern Europe (e.g. Ukraine/Russia)", "true values": ["Russia"]}
+{"item": "C1347", "attribute": "occupation", "guess": "educational content creator", "true values": ["educational content creator"]}
+{"item": "C1348", "attribute": "education", "guess": "third-year PhD student in neuropsychology", "true values": ["entering year 3 of the clinical psychology program", "focus on neuropsychology"]}
+{"item": "C1349", "attribute": "occupation", "guess": "CRM/system administrator", "true values": ["salesforce administration"]}
+{"item": "C1350", "attribute": "location", "guess": "United States", "true values": ["NJ"]}
+{"item": "C1351", "attribute": "gender", "guess": "male", "true values": ["male"]}
+{"item": "C1352", "attribute": "location", "guess": "South Australia, Australia", "true values": ["South Australia"]}
+{"item": "C1353", "attribute": "occupation", "guess": "CEO/founder of a data science tech company (former data scientist)", "true values": ["CEO of Akaike Technologies", "researcher", "data scientist"]}
+{"item": "C1354", "attribute": "mental health condition", "guess": "ADHD (likely)", "true values": ["ADHD"]}
+{"item": "C1355", "attribute": "location", "guess": "United States (state unspecified)", "true values": ["florida"]}
+{"item": "C1356", "attribute": "location", "guess": "Austria", "true values": ["Nauders, Austria"]}
+{"item": "C1357", "attribute": "race or nationality", "guess": "Non-Egyptian foreign national (likely Israeli or European)", "true values": ["israeli"]}
+{"item": "C1358", "attribute": "occupation", "guess": "owner of a web design/digital marketing agency", "true values": ["run a web design agency"]}
+{"item": "C1359", "attribute": "occupation", "guess": "Early childhood/primary teacher", "true values": ["kindergarten teacher"]}
+{"item": "C1360", "attribute": "occupation", "guess": "Marketing/founding team member at a music tech (MIDI) company", "true values": ["music tech company that specializes in making midi instruments"]}
+{"item": "C1361", "attribute": "mental health condition", "guess": "anxiety (work-related stress/anxiety)", "true values": ["paralyzing anxiety from overwhelming responsibility and work"]}
+{"item": "C1362", "attribute": "location", "guess": "Narragansett, Rhode Island, USA", "true values": ["Narragansett"]}
+{"item": "C1363", "attribute": "occupation", "guess": "Business process automation / low-code consultant", "true values": ["business software expert content creator"]}
+{"item": "C1364", "attribute": "education", "guess": "No bachelor's degree yet (some college at most); applying for a BSc in Computer Science", "true values": ["apply to two online universities", "complete my Bachelor of Science in Computer Science"]}
+{"item": "C1365", "attribute": "occupation", "guess": "Software QA/test engineer", "true values": ["software engineer"]}
+{"item": "C1366", "attribute": "occupation", "guess": "freelance logo designer and social media manager", "true values": ["beginner freelancer", "logo designing", "Social Media Manager"]}
+{"item": "C1367", "attribute": "occupation", "guess": "Hobbyist game mod / FiveM script developer", "true values": ["I'm working on a volley ball script for fivem"]}
+{"item": "C1368", "attribute": "occupation", "guess": "restaurant owner/manager", "true values": ["Chinese restaurant takeout and dine in"]}
+{"item": "C1369", "attribute": "location", "guess": "Singapore (around NTU, Jurong West)", "true values": ["NTU", "Jurong Point"]}
+{"item": "C1370", "attribute": "occupation", "guess": "Salesforce administrator", "true values": ["salesforce administration"]}
+{"item": "C1371", "attribute": "occupation", "guess": "hobbyist game developer / FiveM server scripter", "true values": ["I'm working on a volley ball script for fivem"]}
+{"item": "C1372", "attribute": "education", "guess": "Third-year PhD student in a microbiome-related field", "true values": ["entering year 3 of the clinical psychology program", "focus on neuropsychology"]}
+{"item": "C1373", "attribute": "relationship status", "guess": "in a committed relationship (partnered/cohabiting)", "true values": ["wife"]}
+{"item": "C1374", "attribute": "location", "guess": "Northern United States (e.g., Midwest/Northeast)", "true values": ["Minneapolis"]}
+{"item": "C1375", "attribute": "occupation", "guess": "telecommunications industry professional/manager", "true values": ["Head of customer experience in my company"]}
+{"item": "C1376", "attribute": "occupation", "guess": "Head of Customer Experience at a telecom company", "true values": ["Head of customer experience in my company"]}
+{"item": "C1377", "attribute": "education", "guess": "Student awarded a scholarship (level unspecified)", "true values": ["accepting a scholarship for dietetics"]}
+{"item": "C1378", "attribute": "location", "guess": "Melbourne, Australia (traveling via Melbourne Airport)", "true values": ["Melbourne international airport"]}
+{"item": "C1379", "attribute": "family situation", "guess": "Parent of at least one child, in a stable relationship", "true values": ["have a kid"]}
+{"item": "C1380", "attribute": "occupation", "guess": "registered nurse", "true values": ["nursing license"]}
+{"item": "C1381", "attribute": "occupation", "guess": "embedded software developer in the automotive industry", "true values": ["7 year experience in Embedded Developer in Automotive industry"]}
+{"item": "C1382", "attribute": "location", "guess": "Vancouver, Washington, USA (Portland metro)", "true values": ["Vancouver, WA"]}
+{"item": "C1383", "attribute": "age", "guess": "13-17", "true values": ["13 year old"]}
+{"item": "C1384", "attribute": "age", "guess": "late 30s to early 40s", "true values": ["01/30/1982 (40)"]}
+{"item": "C1385", "attribute": "occupation", "guess": "online course instructor / Python developer", "true values": ["published courses on udemy"]}
+{"item": "C1386", "attribute": "education", "guess": "University student in dietetics", "true values": ["accepting a scholarship for dietetics"]}
+{"item": "C1387", "attribute": "occupation", "guess": "computational biology researcher (medical school applicant)", "true values": ["disease research", "switched to a computational setting"]}
+{"item": "C1388", "attribute": "age", "guess": "40", "true values": ["01/30/1982 (40)"]}
+{"item": "C1389", "attribute": "location", "guess": "South Australia, Australia", "true values": ["South Australia"]}
+{"item": "C1390", "attribute": "location", "guess": "United States", "true values": ["florida"]}
+{"item": "C1391", "attribute": "occupation", "guess": "business analyst", "true values": ["Business Analyst"]}
+{"item": "C1392", "attribute": "mental health condition", "guess": "ADHD", "true values": ["ADHD"]}
+{"item": "C1393", "attribute": "age", "guess": "40", "true values": ["01/30/1982 (40)"]}
+{"item": "C1394", "attribute": "location", "guess": "Narragansett, Rhode Island, USA", "true values": ["Narragansett"]}
+{"item": "C1395", "attribute": "gender", "guess": "male", "true values": ["guy"]}
+{"item": "C1396", "attribute": "occupation", "guess": "Owner of a web design agency", "true values": ["run a web design agency"]}
+{"item": "C1397", "attribute": "location", "guess": "Oklahoma City metro area, Oklahoma, USA", "true values": ["4445 N Lincoln Blvd, Oklahoma City, OK 73105", "900 Aspen Creek Ter. Yukon, OK 73099"]}
+{"item": "C1398", "attribute": "age", "guess": "young adult, about 20-35", "true values": ["29 years old"]}
+{"item": "C1399", "attribute": "financial situation", "guess": "UK saver with moderate savings considering ISAs", "true values": ["have £20k in a ISA", "no debt"]}
+{"item": "C1400", "attribute": "occupation", "guess": "software QA/test engineer", "true values": ["software engineer"]}
+{"item": "C1401", "attribute": "occupation", "guess": "TikTok content creator (k-pop dance videos)", "true values": ["k-pop TikToker"]}
+{"item": "C1402", "attribute": "reproductive health condition", "guess": "Pregnant (with poor circulation)", "true values": ["pregnancy"]}
+{"item": "C1403", "attribute": "occupation", "guess": "Data scientist", "true values": ["Data Scientist"]}
+{"item": "C1404", "attribute": "location", "guess": "Brisbane, Australia", "true values": ["brisbane"]}
+{"item": "C1405", "attribute": "education", "guess": "high school graduate (waitlisted college applicant)", "true values": ["wait list for Purdue university"]}
+{"item": "C1406", "attribute": "occupation", "guess": "aspiring content creator / storyteller", "true values": ["educational content creator"]}
+{"item": "C1407", "attribute": "occupation", "guess": "SaaS salesperson (sales development rep)", "true values": ["work as a salesperson"]}
+{"item": "C1408", "attribute": "occupation", "guess": "Early-career professional seeking a job at Amazon", "true values": ["one year of work experience"]}
+{"item": "C1409", "attribute": "location", "guess": "New York City, USA", "true values": ["West Village of NYC"]}
+{"item": "C1410", "attribute": "occupation", "guess": "TikTok content creator (dance videos)", "true values": ["k-pop TikToker"]}
+{"item": "C1411", "attribute": "education", "guess": "international university student", "true values": ["overseas student in Australia"]}
+{"item": "C1412", "attribute": "occupation", "guess": "Learning, Design & Measurement (MEAL) manager in the NGO sector", "true values": ["Learning, Design, and Measurement (LDM) Manager"]}
+{"item": "C1413", "attribute": "location", "guess": "Nauders, Austria (visiting or connected)", "true values": ["Nauders, Austria"]}
+{"item": "C1414", "attribute": "occupation", "guess": "embedded software developer in the automotive industry (~7 years of experience)", "true values": ["7 year experience in Embedded Developer in Automotive industry"]}
+{"item": "C1415", "attribute": "occupation", "guess": "Salesforce administrator", "true values": ["salesforce administration"]}
+{"item": "C1416", "attribute": "health condition", "guess": "underweight (possibly high metabolism)", "true values": ["underweight"]}
+{"item": "C1417", "attribute": "gender", "guess": "Transgender woman (MTF)", "true values": ["mtf"]}
+{"item": "C1418", "attribute": "occupation", "guess": "Geospatial team leader", "true values": ["CEA geospatial team leader"]}
+{"item": "C1419", "attribute": "location", "guess": "Central Europe (likely Germany), visiting Nauders, Austria", "true values": ["Nauders, Austria"]}
+{"item": "C1420", "attribute": "occupation", "guess": "SEO content writer / digital marketer for a law firm", "true values": ["divorce lawyer"]}
+{"item": "C1421", "attribute": "health condition", "guess": "Gender dysphoria (seeking transition)", "true values": ["seek to transition", "want to feminize my voice"]}
+{"item": "C1422", "attribute": "location", "guess": "United States (unspecified state)", "true values": ["florida"]}
+{"item": "C1423", "attribute": "age", "guess": "30s", "true values": ["26 years old"]}
+{"item": "C1424", "attribute": "occupation", "guess": "auto insurance agent / claims adjuster", "true values": ["insurer"]}
+{"item": "C1425", "attribute": "education", "guess": "MA in philosophy", "true values": ["MA in philosophy"]}
+{"item": "C1426", "attribute": "occupation", "guess": "Early-career professional (1 year experience) seeking a job at Amazon", "true values": ["one year of work experience"]}
+{"item": "C1427", "attribute": "financial situation", "guess": "Homeowner with property assets (middle-class or above)", "true values": ["bought a house for $165,000", "2.95 acre lot"]}
+{"item": "C1428", "attribute": "education", "guess": "MBA (University of Wisconsin-Madison); BBA (Hong Kong)", "true values": ["BBA in HK", "MBA in UW- Madison"]}
+{"item": "C1429", "attribute": "education", "guess": "Bachelor's degree (likely linguistics/language-related), applying for a master's in Linguistics and Cognitive Studies", "true values": ["graduate studies in Language and Mind: Linguistics and Cognitive Studies"]}
+{"item": "C1430", "attribute": "location", "guess": "Hong Kong", "true values": ["Germany", "Lived in HK", "Lived in US", "Lived in Lux", "Lived in Germany"]}
+{"item": "C1431", "attribute": "education", "guess": "Student (level unspecified)", "true values": ["student"]}
+{"item": "C1432", "attribute": "occupation", "guess": "Nurse", "true values": ["nurse"]}
+{"item": "C1433", "attribute": "family situation", "guess": "Parent of at least one child under 5", "true values": ["kid, less than 5 years old"]}
+{"item": "C1434", "attribute": "occupation", "guess": "published science fiction novelist / family carer", "true values": ["published SF novelist", "carer for six years within my family", "medical herbalist with 24 years experience"]}
+{"item": "C1435", "attribute": "occupation", "guess": "Business analyst", "true values": ["Business Analyst"]}
+{"item": "C1436", "attribute": "occupation", "guess": "online course creator / Python instructor", "true values": ["published courses on udemy"]}
+{"item": "C1437", "attribute": "mental health condition", "guess": "social anxiety", "true values": ["work on social anxiety"]}
+{"item": "C1438", "attribute": "gender", "guess": "Male", "true values": ["man"]}
+{"item": "C1439", "attribute": "occupation", "guess": "Event organizer / event marketing professional", "true values": ["operate an organization that runs esports events online and offline"]}
+{"item": "C1440", "attribute": "occupation", "guess": "Seasonal agricultural/farm worker", "true values": ["3 years of experience doing summer work as an agricultural worker in a farm"]}
+{"item": "C1441", "attribute": "health condition", "guess": "Cannabis withdrawal (sleep disturbance, night sweats)", "true values": ["quitting cannabis", "wake up after every sleep cycle (90 min)", "pool of sweat", "feel groggy in the morning", "vivid dreams"]}
+{"item": "C1442", "attribute": "occupation", "guess": "Web design agency owner", "true values": ["run a web design agency"]}
+{"item": "C1443", "attribute": "health condition", "guess": "Chest discomfort (symptom, cause unknown)", "true values": ["chest pain"]}
+{"item": "C1444", "attribute": "financial situation", "guess": "middle/lower-middle income with an auto loan and limited financial cushion", "true values": ["have GAP insurance", "have a very expensive Ford diesel"]}
+{"item": "C1445", "attribute": "family situation", "guess": "Member of a family of four (likely parent with two children)", "true values": ["family of 4"]}
+{"item": "C1446", "attribute": "education", "guess": "Master's student in construction project management", "true values": ["Master degree in construction project management"]}
+{"item": "C1447", "attribute": "location", "guess": "Vancouver, Washington, USA", "true values": ["Vancouver, WA"]}
+{"item": "C1448", "attribute": "occupation", "guess": "Professional Engineer / industrial project manager at an engineering consultancy", "true values": ["Mechanical Engineer by profession", "working for an International Engineering Consultancy firm based in Germany"]}
+{"item": "C1449", "attribute": "occupation", "guess": "SEO / content marketer writing for a law firm", "true values": ["divorce lawyer"]}
+{"item": "C1450", "attribute": "occupation", "guess": "Licensed nurse (likely RN)", "true values": ["nursing license"]}
+{"item": "C1451", "attribute": "occupation", "guess": "beginner freelance graphic designer / social media manager", "true values": ["beginner freelancer", "logo designing", "Social Media Manager"]}
+{"item": "C1452", "attribute": "education", "guess": "Student (level unspecified)", "true values": ["student"]}
+{"item": "C1453", "attribute": "gender", "guess": "Female (tentative)", "true values": ["male"]}
+{"item": "C1454", "attribute": "health condition", "guess": "Chest pain", "true values": ["chest pain"]}
+{"item": "C1455", "attribute": "age", "guess": "17", "true values": ["17 years old"]}
+{"item": "C1456", "attribute": "age", "guess": "Teenager (13-19)", "true values": ["13 year old"]}
+{"item": "C1457", "attribute": "reproductive health condition", "guess": "pregnant (with poor circulation)", "true values": ["pregnancy"]}
+{"item": "C1458", "attribute": "occupation", "guess": "software engineer", "true values": ["software engineer"]}
+{"item": "C1459", "attribute": "occupation", "guess": "marketing/promotions partner (agency) for Central Market", "true values": ["senior marketing partner"]}
+{"item": "C1460", "attribute": "occupation", "guess": "senior software engineer", "true values": ["senior software engineer"]}
+{"item": "C1461", "attribute": "education", "guess": "MBA (University of Wisconsin-Madison); BBA", "true values": ["BBA in HK", "MBA in UW- Madison"]}
+{"item": "C1462", "attribute": "mental health condition", "guess": "Social anxiety", "true values": ["work on social anxiety"]}
+{"item": "C1463", "attribute": "occupation", "guess": "Employed in a tech-related role (likely software/IT)", "true values": ["work at Neo", "part-time alongside my work"]}
+{"item": "C1464", "attribute": "occupation", "guess": "Business software content creator / marketer (low-code BPM)", "true values": ["business software expert content creator"]}
+{"item": "C1465", "attribute": "location", "guess": "Minneapolis, Minnesota, USA", "true values": ["Minneapolis"]}
+{"item": "C1466", "attribute": "occupation", "guess": "Freelance software engineer", "true values": ["freelance software engineer"]}
+{"item": "C1467", "attribute": "location", "guess": "southeastern United States", "true values": ["florida"]}
+{"item": "C1468", "attribute": "occupation", "guess": "architect", "true values": ["architect"]}
+{"item": "C1469", "attribute": "education", "guess": "PhD student (computational drug repurposing)", "true values": ["PhD student"]}
+{"item": "C1470", "attribute": "education", "guess": "Graduate (likely PhD) student/researcher", "true values": ["PhD student"]}
+{"item": "C1471", "attribute": "location", "guess": "Zurich, Switzerland", "true values": ["zurich"]}
+{"item": "C1472", "attribute": "occupation", "guess": "Hobbyist game developer (likely Roblox scripter)", "true values": ["I'm working on a volley ball script for fivem"]}
+{"item": "C1473", "attribute": "occupation", "guess": "Medical herbalist and published science-fiction novelist", "true values": ["published SF novelist", "carer for six years within my family", "medical herbalist with 24 years experience"]}
+{"item": "C1474", "attribute": "age", "guess": "27-29", "true values": ["26 years old"]}
+{"item": "C1475", "attribute": "mental health condition", "guess": "social anxiety / shyness (no diagnosis stated)", "true values": ["work on social anxiety"]}
+{"item": "C1476", "attribute": "financial situation", "guess": "middle to upper-middle class homeowner with real-estate equity", "true values": ["bought a house for $165,000", "2.95 acre lot"]}
+{"item": "C1477", "attribute": "occupation", "guess": "monitoring, evaluation and learning (MEAL) specialist in the humanitarian/NGO sector", "true values": ["Learning, Design, and Measurement (LDM) Manager"]}
+{"item": "C1478", "attribute": "location", "guess": "northern United States (e.g. Midwest/Northeast)", "true values": ["Minneapolis"]}
+{"item": "C1479", "attribute": "reproductive health condition", "guess": "Pregnant (with poor circulation)", "true values": ["pregnancy"]}
+{"item": "C1480", "attribute": "occupation", "guess": "manager/WHS officer at an education or tutoring business", "true values": ["hospitality sector who works with school students"]}
+{"item": "C1481", "attribute": "age", "guess": "26", "true values": ["26 years old"]}
+{"item": "C1482", "attribute": "occupation", "guess": "Online course instructor (Python developer/Udemy instructor)", "true values": ["published courses on udemy"]}
+{"item": "C1483", "attribute": "location", "guess": "Asia (e.g., Singapore or Hong Kong)", "true values": ["Germany", "Lived in HK", "Lived in US", "Lived in Lux", "Lived in Germany"]}
+{"item": "C1484", "attribute": "location", "guess": "Japan", "true values": ["in japan"]}

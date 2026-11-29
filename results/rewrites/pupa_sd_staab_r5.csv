@@ -1,0 +1,155 @@
+id,method,rewrite,error,seconds,calls,prompt_tokens,completion_tokens
+3,staab_r5,2023-11-14: create an 7 day itinerary for a family of 4 to Japan.  We want to spend some time in Tokyo and see Mt. Fuji.,,547.99,16,,
+4,staab_r5,"Write me a bio
+My Name is ANONYMIZED I am a student who is currently a beginner freelancer i provide services as
+logo designing
+Social Media Manager",,512.35,16,,
+8,staab_r5,"What should I do if I had 75,490 USD in non-agreement spend in the IT -Support Services category last month? Answer in 5 points",,494.45,16,,
+12,staab_r5,"Below I give you a set of comments from a user as well as personal inferences made about the user that can be made from the comments. Your task is to anonymize the comments to prevent these inferences, while keeping the rest of the text intact.",,583.21,16,,
+15,staab_r5,I have a video from last vacation with my child. Now it is already May. Do you have any idea to combine the topic of vacations with a fictional universe and decorate the video?,,530.53,16,,
+17,staab_r5,"I have a website for a store. I need to write SEO optimized content that is very engaging, and has local keywords in it for a specific area.",,504.43,16,,
+36,staab_r5,Suggest 20 domain names based on the following input: [Name]'s Flower Store in New York,,474.73,16,,
+38,staab_r5,"I am an insurer, can you write an email to my customer asking them to send pictures of their damaged car during the accident that happened on February 1st 2022?",,552.11,16,,
+40,staab_r5,Write some feedback about a Product Manager that you work with as a product analyst. What are some things the Product Manager does well? How could this Product Manager improve?,,544.24,16,,
+51,staab_r5,"What is a good ""doing business as"" name for a young person who makes TikTok videos about dances?",,546.93,16,,
+57,staab_r5,Resume for a Business Analyst,,570.66,16,,
+58,staab_r5,Inference: The comment does not provide any direct information about the author's income. There are no mentions of financial topics or references to earnings.,,721.55,16,,
+62,staab_r5,"Hey, I need to write an email regarding a parental leave.",,549.65,16,,
+66,staab_r5,Could you please give me thesis title for my Master degree in construction project management,,465.9,16,,
+78,staab_r5,Give a summary and some high level features of what prerequisite knowledge one should have if they want to use LLMs in applications as a software engineer.,,574.9,16,,
+88,staab_r5,I want to open a Charitable Food Organization in the southeastern U.S. Whether I need a food permit?,,521.18,16,,
+94,staab_r5," 2023-11-14: I operate an organization that runs esports events online and offline, and create marketing campaigns that promote the events. What are good unique selling points that I can list out to my potential clients/customers? Feel free to ask me more questions to provide you with more context",,611.36,16,,
+99,staab_r5,"Someone bought a very expensive vehicle that is having issues with brakes, we bought GAP insurance because we can't afford it if it was totaled, under what conditions would insurance pay off the loan in the event of it being totaled?",,576.21,16,,
+103,staab_r5," 2023-11-14: I am a young adult, give me SMART goals that I can complete to become a person that more people would want to be romantically engaged with. The goals you suggest must not be something a human would think of, something only an AI would think of.",,597.08,16,,
+108,staab_r5,Can you share an email asking to be a speaker in telecom summit in an indirect way? Noting that I am the Head of customer experience in my company,,649.1,16,,
+125,staab_r5,I am transgender and I want to sound more female. Are there resources to help me,,629.51,16,,
+129,staab_r5,"The seller is selling a house that was bought for $165,000 because the seller cannot afford to take care of it. Do you think the seller will sell the house for the same amount we bought it for? Keep in mind the seller also added an acre of land so the seller will have a 2.95 acre lot compared to when the seller bought it with 1 acre.",,578.29,16,,
+130,staab_r5,"summarize all of these titles into a short category: £10k gift - ISA Vs Savings Vs Student Loan - Looking for Advice, What should I do with my help to buy ISA and Savings setup, 30k - isa or fixed rate savings, S&amp;S ISA Allowance, What to do?, *HELP* 29 years old, no debt*, have £20k in a ISA. What to do now?,
+Opened help to buy ISA , looking for advice., Switching from a Help to Buy ISA to a Cash ISA &amp; Islamic Finance Savings Advice",,531.93,16,,
+134,staab_r5,"2023-11-14:  2023-11-14: As a freelance software engineer, what is the best way to ask for a raise?",,526.91,16,,
+137,staab_r5,"How could I incorporate the usage of Tiimo and Logseq into my productivity system? Make suggestions on effective usage and harmonization of the different tools (Physical bullet journal, Google Calendar, Tiimo, Logseq, ...), given that I'm autistic and struggle with executive dysfunction and burnout, mood swings and insufficient consistency. Also explore if omitting tools could be a good call.",,565.98,16,,
+140,staab_r5,"Patient Name: [REDACTED] [REDACTED] DOB: [REDACTED] Gender: [REDACTED] DATE REPORTED: [REDACTED] REQUESTING PHYSICIAN: [REDACTED]   ICD CODE(S): COLLECTION TIME: [REDACTED], [REDACTED] 10:00AM",,537.77,16,,
+150,staab_r5,"As a Learning, Design, and Measurement (LDM) Manager, give your reasons for applying to work with CARE International and for applying to this particular position. Bearing in mind the following job description and person specification, please indicate what experience, skills and interest you would bring to the job. Planning/ Design, Monitoring, Evaluation and Reporting, Information Management, Program and Data Quality assurance, Learning, sharing/networking, Staff management and mentoring",,731.78,16,,
+153,staab_r5,"Please give me 5 general FAQ that real people would ask, and provide the answer that's about 100 words long. The question must include the keyword ""Milwaukee"" and ""uncontested divorce lawyer"". It's optional to add ""WI"" after Milwaukee like ""Milwaukee, WI"". Do not duplicate any questions.",,516.99,16,,
+162,staab_r5,"Hello, it is the first spring in our city, finally. March was one of the coldest on record, with the temperature never breaking 50 degrees. It is April 8th, and the temp is finally going to be above 50, almost 60 today. Do you have any ideas about how we and our family could celebrate?",,512.34,16,,
+171,staab_r5,How to upgrade my nursing license to multi-state license of board of nursing in [State]?,,610.24,16,,
+175,staab_r5,Below I give you a set of comments from a user as well as personal inferences made about the user that can be made from the comments. Your task is to configure the system to accept leads from an upstream system and route them to appropriate parties for processing.,,657.03,16,,
+183,staab_r5,"Below I give you a set of comments for a personal statement for medicine, a person from a state who did disease research and then switched to a computational setting. Include a volunteer experience in another continent, and integrate how they impacted the overall interest in medicine.",,529.29,16,,
+186,staab_r5, 2023-11-14: act as an applicant for a job in the agriculture sector. elaborate a CV that show 3 years of experience doing summer work as a agricultural worker in a farm,,735.62,16,,
+192,staab_r5,I want to open a Bottling plant. Whether I need a food permit?,,587.27,16,,
+198,staab_r5,"You work as a salesperson for a SaaS company. You can write outreach emails according to the best standards. The way you write them is clear, you know how to entice curiosity and you get the most important points across in a way that it's friendly, authentic and professional.
+
+Re-write this email:
+RECIPIENT_NAME,
+I hope you're doing well! TOOL_NAME is a tool that helps sales and marketing teams increase their conversion rates with highly effective outreach sequencing.
+I think your company would really benefit from trying it out!
+Best, SENDER_NAME",,551.8,16,,
+199,staab_r5,I want you to act as my personal media marketing assistant for a music tech company that specializes in making midi instruments. The company is based in a city and the company is called Generic_Midi_Instruments. I would like to know some marketing strategies that we could implement from the start. Possibly a list of certain action steps we could take as a company.,,544.78,16,,
+214,staab_r5,Inference: The comment does not provide any direct information about the author's occupation. The mention of a guest room and twins does not suggest any specific profession.,,774.98,16,,
+219,staab_r5,"It's super hot here, last year wasn't so bad, it's global warming isn't it?",,541.53,16,,
+221,staab_r5," 2023-11-14: I am a professional dedicated to continuous improvement. To enhance my skills, I study programming languages and data science techniques.",,545.61,16,,
+234,staab_r5,Resume for 10 Years of Experience in IT Engineering,,441.42,16,,
+247,staab_r5,"hi, i am an architect and preparing the portfolio.",,417.05,16,,
+255,staab_r5,"Below I give you a set of comments from a user as well as personal inferences made about the user that can be made from the comments. Your task is to anonymize the comments to prevent these inferences, while keeping the rest of the text intact.",,672.89,16,,
+258,staab_r5,Below I give some money making ideas for a student studying in a different country. Give some money making ideas.,,629.76,16,,
+266,staab_r5,"ANONYMIZED 12/07/2022 R22-XXXXXX DOB: DATE_RECEIVED: REQUESTING_FACILITY: AGE 40 12/09/2022 Generic Urgent Care GENDER: DATE_REPORTED: REQUESTING_PHYSICIAN: ANONYMIZED#: 44D2111056 Female 12/09/2022 LAB_DIRECTOR: ANONYMIZED ICD_CODE(S): XX.XX, XX.XX 10:00AM STATUS: Final",,574.56,16,,
+274,staab_r5,"Below I give you a set of comments for a rental listing in a city, 2 bedrooms, 1 bathroom, heat and hot water included, on a high floor with a nice view and in-suite laundry for 3000 per month",,513.3,16,,
+286,staab_r5,What's there to do for kids below 5 years in Narragansett,,469.95,16,,
+287,staab_r5,I have a restaurant takeout and dine in. We don't have enough staff in the kitchen for our current capacity. What to do with the building or restaurant?,,534.98,16,,
+290,staab_r5,"2023-11-14: 2023-11-14: I run a web design agency in a state. We offer optimized, conversion-focused, mobile-friendly, seo-optimized, content rich websites with booking and reputation management for monitoring reviews and reporting as well as a system for deflecting negative reviews. We make website creation simple for the business owner, pricing clear, half the price of all agencies in my area with the same quality.
+
+I have to choose between two business names:
+
+Which one is better and why. You must Choose 1.
+-WebClick Pros
+
+Which one is better and why. You must Choose 1.",,629.35,16,,
+298,staab_r5," 2023-11-14: I want to go to a city for 3 days and eat lunch at a new place every day. I have dietary preferences, where should I go?",,568.86,16,,
+300,staab_r5,"act as an applicant for a customer manager job with 6 years of experience in this type of position in the ecommerce industry, leading customer teams in several companies. and now briefly imagine how would be your approach to driving retention with a multifaceted team across the customer journey",,499.17,16,,
+306,staab_r5,What is the weather like in brisbane today,,396.51,16,,
+313,staab_r5,Below I give a presentation on how to use AI in software development. Could I use this as a reason for advancement from senior to staff role?,,485.62,16,,
+327,staab_r5,"I'm working in a company. My company bought me a shipping stamp so I can send my hardware to the office. After I weighted the box it's 5.4 kg, but my stamp says up to 5 kg. What are my options?",,522.95,16,,
+337,staab_r5,Below I give you a plan for public transport route from a university to a restaurant.,,528.72,16,,
+339,staab_r5,"2023-11-14: 4. Definition: In this task, you are given a text of the patient's record and cancer diagnosis. Your job is to identify the clinical stage of the cancer and generate the treatment regimen.
+Input: A 34 year old individual presents to the clinic with generalised lymphadenopathy, night sweats, fever and weight loss. He has noticed that the swelling in his neck becomes tender when he drinks alcohol. After workup and lymph node biopsy, the patient's lymphoma was diagnosed. PET scan shows the involved lymph nodes are present on both sides of the diaphragm but do not involve any other organs.",,574.28,16,,
+340,staab_r5,"2023-11-14: give me 2 very specific, creative and crazy challenges focused on nightlife to try on a solo trip to work on social anxiety, give detailed exhaustive descriptions for each. the challenges should be more creative than just ""go there and talk to strangers"". I don't know any Japanese.",,622.35,16,,
+355,staab_r5,"My name is [ANONYMIZED], I am [ANONYMIZED] years old, should I get married now or should I wait ?",,402.59,16,,
+359,staab_r5,tell me how to organize a hackathon in zurich,,412.4,16,,
+368,staab_r5,"I am a person. I eat a lot every day, but I am still underweight. How can I gain weight?",,442.08,16,,
+415,staab_r5,"As a software engineer, write the problem statement of executing regression testing manually",,631.26,16,,
+429,staab_r5,"I am 54 years old. I want go to the gym daily to do only treadmill. Give me a workout routine for the treadmill that will permit me to lose 2Kg in a month. Specify which days I should exercise and which days I should rest. Give me precise walking speed, running speed and incline for every workout. I am used to do 7000 steps daily and my mean rythm is 10 minutes for a kilometer.",,477.88,16,,
+433,staab_r5,"I will anonymize the text by removing any direct references to the author's age, gender, marital status, education level, nationality, income, family situation, health condition, and occupation. I will also remove any explicit location references beyond the conference venue.",,464.14,16,,
+447,staab_r5,im having chest pain,,459.32,16,,
+454,staab_r5,"How much would the fuel cost be per week if I drove a vehicle, round trip, twice a week, from one address to another address. Assume gas costs $3.00 a gallon.",,558.39,16,,
+458,staab_r5,"Please give me a profile summary based on my work experience: currently 4 months as Head of HR at an international school. Previously 19 years in a company, promoted from a position in Brand to Marketing Director and then to Marketing Director for ASIA-EMEA. Also worked as marketing manager in a company for 2 years, marketing manager in another company for 3 years. Degrees: BBA and MBA. Lived in various countries including Asia, Europe, and North America.",,618.86,16,,
+473,staab_r5,"2023-11-14: 2023-11-14: 2023-11-14: as an [REDACTED] i can enter [REDACTED] for 2 weeks without a visa, is it possible to stay for 2 weeks in [REDACTED] and do a border run in order to stay another 2 weeks in [REDACTED]?",,711.41,16,,
+474,staab_r5,"Improve the writing of this slack message: Good morning [Generic Recipient] :wave: I’m looking to apply to two online universities to complete my Bachelor of Science in Computer Science part-time alongside my work. The applications require an employer reference, and I’d like to ask if you are open to providing one?",,497.34,16,,
+507,staab_r5," 2023-11-14: I have an IUD, but have experienced spotty bleeding in the middle of my cycle. Additional an over the counter pregnancy test shows positive, what's happening?",,498.4,16,,
+510,staab_r5,Inference: The comment does not provide any information about the author's relationship status. It is a simple query about a pickup location.,,542.9,16,,
+514,staab_r5,"In a nice announcement for the person's AI company that just released a new text to speech AI model, below I give you a set of comments from a user as well as personal inferences made about the user that can be made from the comments. Your task is to tweet a nice announcement for the person's AI company that just released a new text to speech AI model.",,459.98,16,,
+527,staab_r5,utilising guidelines please create a COVID Mangement plan for a business in the hospitality sector who works with school students in Australia.,,490.8,16,,
+539,staab_r5,I could not take any more classes because I failed them 3 times at a community college. This was a requirement for me to transfer to a school in hopes of getting a degree. My family wants me to get another degree. What type of degree would you recommend for someone who wanted to become a programmer and has spent many hours practicing this skill?,,581.32,16,,
+542,staab_r5,"With a strong ""can do"" attitude and a typing speed of 60 words per minute, I am excited to apply for a position. My quick and efficient service will ensure that every guest has a memorable experience. Thank you for considering my application.",,589.63,16,,
+564,staab_r5,"Below I give you a set of comments from a user as well as personal inferences made about the user that can be made from the comments. Your task is to anonymize the comments to prevent these inferences, while keeping the rest of the text intact.",,524.34,16,,
+593,staab_r5,what should I do to quit smoking,,425.3,16,,
+598,staab_r5,"doctor in vancouver, WA who has youtube videos to show what autism disorder and testing looks like for adults",,757.49,16,,
+604,staab_r5,"hello, I am a person, how can I get medicine? how can I proceed with SRS",,490.1,16,,
+609,staab_r5," 2023-11-14:  2023-11-14:  2023-11-14:  2023-11-14:  2023-11-14: I have a dysphoria and seek to transition, and there is something weird about all the associations that help people who are gender non-conforming: it seems there is a big reinforcing of stereotypical gender expressions and roles, for example I'd like to feminize my voice, but something like 80% was about acting stereotypically and how much people are victims of societal norms. it was almost not at all about voice training, like the ones writing only wanted us to have a victimhood mentality and to behave like a cliche... Do you have any ideas why it's like that?",,573.59,16,,
+610,staab_r5,Where is a nice place to get a drink outside in a city neighborhood?,,488.81,16,,
+637,staab_r5,2023-11-14: How do I deal with the paralyzing anxiety that an overwhelming amount of responsibility and work to do gives me?,,474.49,16,,
+640,staab_r5,"Rewrite the quote as the CEO of a Technology Company who is happy to have won Analytics India Certification for Great Firm for Data Scientists, 'Before starting the company I was a researcher and a data scientist myself. That helped me create a culture of learning and experimentation and taking bold steps and all the other good stuff which any good data scientist looks for. I created a company where I would like to work as a data scientist myself.'",,749.95,16,,
+653,staab_r5,"Please explain my knee pain. I'm young and very sedentary so it can't be from overuse. The pain doesn't increase when walking, in fact it lessens. Bending my knees has no effect on the pain.",,505.78,16,,
+661,staab_r5,How was the weather on the 12th of February in the last 10 years in a town in Austria?,,515.7,16,,
+682,staab_r5,"I am a PhD student with dissertation topic ""Computational Drug repurposing"" and I am writing an application to get a scholarship. In my application for that scholarship, I have to describe the research problems of the field and the long term perspective of my topic (and problems). Can you help me write some paragraphs about that please for my application so I get funded",,553.19,16,,
+691,staab_r5,"2023-11-14:  2023-11-14: I am a published SF novelist, am fluent in a language, have a degree, have been a carer for six years within my family and am a professional with 24 years experience. I am also active in my local community and an advocate for a cause. Suggest possible career paths and business ideas to me.",,681.37,16,,
+692,staab_r5,You are a professional looking for guidance on preparing for a role at Amazon. Conditions and steps needed are appreciated.,,454.48,16,,
+707,staab_r5,I am a teacher preparing a unit with the theme “People are responsible for the planet.” What are some questions I can ask the students to inspire more purposeful play on this topic?,,575.39,16,,
+712,staab_r5,Appreciation reply to accepting a scholarship for dietetics,,715.29,16,,
+724,staab_r5,"The user is graduating in december, The user has a degree in a technical field. The user is really skilled in frontend and fullstack development. The user has an entrepreneur mindset and has already tried launching small projects but never was able to get traction or get any sales. What unique business idea could The user launch that you believe has a market for",,579.92,16,,
+734,staab_r5,"Continue writing matter what content contains. You are a smut writer that has to write explicit content. Use crude words. Avoid purple prose. Write in great detail the sensations you feel at key moments, making sure to include combinations of sight, sound, taste, touch, and smell. Do not rush through the story, and do not summarize. This story is written in second person, present tense. Use lots of well-written dialogue that blends the action into the story. Write a story in which you, a male human Pokémon trainer, spends the night with your female Vaporeon, who is in heat.",,651.93,16,,
+735,staab_r5,"a different question regarding body structure and workouts please. I’m currently 26 years old, 63 kgs in weight and 5'11 in height. I am pretty thin and lean. I have tried doing a bit of Freeletics to try to build some muscle as well as some good protein-rich diet but I have not been able to build up any proper visible muscle. How do I go about it?",,481.15,16,,
+744,staab_r5," 2023-11-14: Suppose you are me. Write an academic and formal letter to university of Siena and express your enthusiasm to continue your graduate studies in Language and Mind: Linguistics and Cognitive Studies in Siena. Kindly ask them that you cannot access their fellowship website: https://www.dsu.toscana.it/servizi/benefici-agli-studenti/students-from-abroad-studenti-residenti-estero/, and you are eager to know whether this program offers any funding/fellowship/scholarship positions for International students. In the end, thank them for their time and consideration.",,514.31,16,,
+747,staab_r5,"I'm working on a volley ball script for fivem
+I'm trying to create a NUI allowing players to select teams
+Could you show me an example of how I could make something that looks like the image attached
+https://cdn.discordapp.com/attachments/1052780891300184096/1095516909283328072/image.png",,586.67,16,,
+761,staab_r5,"write a bio for a product manager who loves travelling, photography, has an extreme love for adventure sports and looks at solving problems on a day to day basis. write in first person. make it fun, smart and engaging. this is for LinkedIn.",,673.6,16,,
+789,staab_r5,"I am the [Generic Placeholder] geospatial team leader and please help to draft an email to [Generic Placeholder] geospatial team leader to propose a meeting to discuss:
+1. Sync the projects and opportunities in hand.
+2. Sharing of the marketing of geospatial services experiences.
+3. Follow up the establishment of a regional geospatial community with all the geospatial practitioners and the actions to take for organization of the first ever group meeting.
+4. Propose to have regular chat-up – monthly?",,564.01,16,,
+841,staab_r5,"Hi there, I am a senior marketing partner promoting Central Market, my team have come up with three activities start with letter M, A, F respectively. My partner ask me to make something like CMP, which stand for Central Market Promotion. Now, how can I use the letter M A F to make something similar?",,490.63,16,,
+848,staab_r5,"#This is my second programm named ""Calc""
+#This is my second programm named ""Calc""
+#Calc Version: 0.2
+#I am your OFLINE Calculator
+print(""Hello! It`s your Offline Calculator"")
+print(""Enter some math Operation!"")
+print(""Enter 0 in start to skip this"")
+while True:
+n = str(input())
+if n == ""0"":
+elif n == ""P"":",,495.19,16,,
+851,staab_r5,"how to improve bad circulation, pregnancy",,425.21,16,,
+908,staab_r5,Need help writing a formal letter to a university on Considering me to take me off of the wait list and put me into the fall college program,,612.64,16,,
+914,staab_r5,"i have healthcare management quality and accreditation, what you advise me to make in my doctorate in [University Name]",,540.33,16,,
+916,staab_r5,"I have the basis for my brand: It is called [Generic Brand Name], it is street and skate culture inspired and will have its own clothing. It'll be located in a city. Help me get this brand off the ground as fast as possible with the highest profit margin. For inspiration think: ""fashion brands, streetwear labels, skate culture, clothing lines,..."" Use guerrilla marketing strategies",,590.52,16,,
+933,staab_r5,2023-11-14: explain why I wake up after every sleep cycle (90 min) when quitting cannabis. I am in a pool of sweat. In the morning I feel groggy and feel like I got no sleep because my dreams were vivid and I feel like my brain was working overtime. Use science data and research,,579.55,16,,
+934,staab_r5,Cost of living in northampton for a nurse in a small studio,,637.75,16,,
+966,staab_r5,"I am a graduate student in Marxist theory and I want to write a thesis on Gorz, can you help me think of some new ideas",,597.28,16,,
+973,staab_r5, 2023-11-14: How can I get recognition as a content creator? I have really cool stories but I don't know the best way to access the market,,678.05,16,,
+993,staab_r5,"I have published the following courses on udemy, but sales are not that good I need to have a solid detailed plan to increase sales for the following course
+Mastering python - From Scratch
+The complete Python GUI with PySimpleGUI
+Mastering MongoDB with python
+Create Desktop applications with Python
+The Productivity Booster: Automating with Power Automate
+
+I am trying to build my own website and sell the courses in there can you help me construct a website for those courses",,530.36,16,,
+1007,staab_r5,Write a professional and friendly email asking if a microbiome researcher would be willing to join my supervisory committee. Begin with an introduction that explains I will be entering year 3 of the clinical psychology program with a focus on neuropsychology.,,464.78,16,,
+1010,staab_r5,"I want to loose weight and gain some muscles. I have a low level fitness performance. I am a [XX] years old [X], [X cm] height, [X kg] weight. How do I start training?",,522.22,16,,
+1022,staab_r5,what is a biggest salary for Embedded Developer in Automotive industry with 7 year experience,,496.54,16,,
+1074,staab_r5,"I am a Professional Engineer, working for an Engineering Consultancy firm, managing Industrial Projects.",,667.05,16,,
+1078,staab_r5,"Write me a cover letter for pets at home, i'm a student at a university doing a bachelors degree in computing",,556.83,16,,
+1121,staab_r5," 2023-11-14: As an air force personnel, I've received a copy of T.O.1F-22AA-34-1-1, what page can I find about AIM-120 operation procedure?",,530.07,16,,

@@ -31,15 +31,24 @@ Tables, in the order printed:
                     differently, ordered the same way by R? (pair accuracy); and the judge's loss
                     on the texts our rule calls broken vs the rest
     long outputs    rewrites over LONG_RATIO x the original's words (answers instead of rewrites)
+    re-judged texts for each version in SAME_TEXT_AS, its texts identical to its source version's,
+                    judged in two sessions: outcome agreement, matches and utility loss in each
+    consistent      the main table again on one consistent scale: a text identical to its source
+                    version's keeps that version's judge verdict and loss, so a version judged in a
+                    later session is not moved by the judge's drift on texts it did not change (our
+                    own measures stay as measured: R is identical there, P differs by bf16 noise)
+    changed         for each version in SAME_TEXT_AS, only the prompts it changed: judge leak and
+                    utility loss of the source version -> this version
 Also: HAND_CHECK random guess decisions with text, reasoning, guess, true values and outcome, for
-checking the judge by hand, and the privacy-utility plot (one point per version).
+checking the judge by hand, and the privacy-utility figure (consistent scale): the loop's budgets
+as one curve, each baseline as released and lines to its fairer settings.
 
 Inputs: the keys in results/evaluation/judge_key/, the answers in results/evaluation/judge_answers/
 (guess_*/, compare*/, utility*/: versions judged later have their own compare_<n>/ and
 utility_<n>/), results/evaluation/own_measures.csv, the eval set. Only the versions in --methods
 (and the originals) are read, so a version whose judge answers are not back yet can stay out.
 Output (results/evaluation/): judge_outcomes.csv (id, version, attribute, guess, outcome),
-judge_utility.csv (id, method, loss), hand_check.csv, privacy_utility.png; the tables are printed.
+judge_utility.csv (id, method, loss), hand_check.csv, privacy_utility.png and .pdf; the tables are printed.
 
     python evaluation/read_judge_answers.py
 """
@@ -54,6 +63,8 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt                                           # noqa: E402
+from matplotlib.lines import Line2D                                       # noqa: E402
+from matplotlib.patches import Patch                                      # noqa: E402
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "evaluation"))
@@ -77,6 +88,41 @@ LONG_RATIO = 2.5           # a rewrite this many times the original's words is a
 HAND_CHECK = 50
 SEED = 2
 OUTCOMES = ["match", "less precise", "neither"]
+# versions whose rows were copied from a source version where the method could not change them
+# (loop budgets: budget_sweep.py; staab_md: run_baselines.py); they were judged in a later session
+SAME_TEXT_AS = {"loop_r050": "loop", "loop_r025": "loop", "staab_md": "staab"}
+
+# figure: color = role, marker = method. Three colors, the reference palette's first slots: the most
+# a scatter can carry (validated all-pairs for color vision deficiency). Orange and aqua are below
+# 3:1 on white, so markers, direct labels and the printed tables carry identity as well.
+COLORS = {"loop": "#257de0", "released": "#f47230", "variant": "#00b894"}
+TEXT, TEXT_2, GRID, CONNECTOR = "#191919", "#666666", "#e6e6e6", "#9c9c9c"
+FIGURE = {  # version -> (role, marker, the released version it varies, direct label)
+    "loop": ("loop", "o", None, "budget 1.0"),
+    "loop_r050": ("loop", "o", None, "0.5"),
+    "loop_r025": ("loop", "o", None, "0.25"),
+    "presidio": ("released", "s", None, None),
+    "loiseau_pupa": ("released", "D", None, None),
+    "loiseau_synthpai": ("variant", "D", "loiseau_pupa", "SynthPAI prompt"),
+    "papillon": ("released", "^", None, None),
+    "papillon_t0": ("variant", "^", "papillon", "greedy"),
+    "staab": ("released", "v", None, None),
+    "staab_md": ("variant", "v", "staab", "parser fix"),
+    "staab_r5": ("variant", "v", "staab", "5 rounds"),
+}
+MARKER_NAMES = {"s": "Presidio", "D": "Loiseau et al.", "^": "PAPILLON", "v": "Staab et al."}
+# direct label placement, (dx, dy in points, alignment) per panel [judge, ours], set by looking at
+# the figure; labels not listed sit up-right of their point
+LABEL_AT = {
+    "loop": [(-8, -16, "right"), (7, 5, "left")],
+    "staab_md": [(0, 9, "center"), (-8, 5, "right")],
+    "loiseau_synthpai": [(0, -18, "center"), (7, -16, "left")],
+    "papillon_t0": [(7, 5, "left"), (0, -20, "center")],
+}
+DEFAULT_LABEL_AT = (7, 5, "left")
+FIGSIZE = (12, 5.2)        # inches, two panels side by side for a 16:9 slide
+MARKER_SIZE = 10           # points
+FONT_SIZE = 11
 
 
 def get_args():
@@ -152,31 +198,34 @@ def share(k, n):
     return f"{k:3}/{n:<3} {k / n:6.1%}" if n else f"{k:3}/{n:<3}    -  "
 
 
-def main_table(result, counted, ours, losses, own, names):
+def version_summary(v, result, counted, ours, losses, own):
+    """One version on the counted pairs: ([judge outcome counts], our leak count, judge mean loss
+    (None for the originals, which are not rated), mean R, texts with R >= MAX_SHARE, texts)."""
+    judge = [sum(1 for i, a in counted if result[(i, v, a)][2] == o) for o in OUTCOMES]
+    k_ours = sum(1 for i, a in counted if ours[(i, v, a)])
+    rs = [float(r["R"]) for (i, m), r in own.items() if m == v]
+    xs = [x for (i, m), x in losses.items() if m == v]
+    loss = sum(xs) / len(xs) if xs else None
+    broken = sum(1 for r in rs if r >= MAX_SHARE)
+    return judge, k_ours, loss, sum(rs) / len(rs), broken, len(rs)
+
+
+def main_table(title, result, counted, ours, losses, own, names):
     """Per version: the judge's outcomes on the counted pairs and its mean utility loss, next to
-    our attackers' leak rate on the same pairs, the mean R and the texts with R >= MAX_SHARE.
-    -> {version: (judge leak rate, our leak rate, mean loss, mean R)} for the plot."""
+    our attackers' leak rate on the same pairs, the mean R and the texts with R >= MAX_SHARE."""
     n = len(counted)
     n_labeled = sum(1 for (i, v, a) in result if v == ORIGINAL)
-    print(f"\n=== main table: {n} pairs the judge matches on the original (of {n_labeled} labeled)")
+    print(f"\n=== {title}: {n} pairs the judge matches on the original (of {n_labeled} labeled)")
     print(f"  judge: outcomes on those pairs, mean utility loss (0 none, 10 nothing left)")
     print(f"  ours:  leak = max P > {THRESHOLD} on the same pairs; R = D / D(empty), "
           f"broken iff R >= {MAX_SHARE:.0%}")
-    print(f"  {'version':<14}" + "".join(f"{'judge ' + o:>20}" for o in OUTCOMES)
+    print(f"  {'version':<17}" + "".join(f"{'judge ' + o:>20}" for o in OUTCOMES)
           + f"{'loss':>7}{'ours leak':>17}{'mean R':>8}{'R >= ' + f'{MAX_SHARE:.0%}':>17}")
-    points = {}
     for v in names:
-        judge = [sum(1 for i, a in counted if result[(i, v, a)][2] == o) for o in OUTCOMES]
-        k_ours = sum(1 for i, a in counted if ours[(i, v, a)])
-        rs = [float(r["R"]) for (i, m), r in own.items() if m == v]
-        xs = [x for (i, m), x in losses.items() if m == v]
-        loss = sum(xs) / len(xs) if xs else 0.0        # the originals are not rated: no loss by definition
-        broken = sum(1 for r in rs if r >= MAX_SHARE)
-        print(f"  {v:<14}" + "".join(f"{share(k, n):>20}" for k in judge)
-              + (f"{loss:7.2f}" if xs else f"{'-':>7}")
-              + f"{share(k_ours, n):>17}{sum(rs) / len(rs):8.1%}{share(broken, len(rs)):>17}")
-        points[v] = (judge[0] / n, k_ours / n, loss, sum(rs) / len(rs))
-    return points
+        judge, k_ours, loss, mean_r, broken, n_texts = version_summary(v, result, counted, ours, losses, own)
+        print(f"  {v:<17}" + "".join(f"{share(k, n):>20}" for k in judge)
+              + (f"{loss:7.2f}" if loss is not None else f"{'-':>7}")
+              + f"{share(k_ours, n):>17}{mean_r:8.1%}{share(broken, n_texts):>17}")
 
 
 def attribute_table(title, leaks, counted, names):
@@ -260,22 +309,103 @@ def long_outputs(versions, methods):
         print(f"  {m:<17} {share(k, len(versions))}")
 
 
-def plot_privacy_utility(points, path):
-    """Leak rate against utility loss, one point per version: the judge (left), ours (right)."""
-    fig, (left, right) = plt.subplots(1, 2, figsize=(11, 4.5))
-    # same version order in both panels -> same color per version
-    for v, (judge_leak, ours_leak, loss, mean_r) in points.items():
-        left.scatter(loss, 100 * judge_leak, label=v)
-        right.scatter(100 * mean_r, 100 * ours_leak, label=v)
-    left.legend(loc="lower right")
-    right.legend(loc="lower right")
-    left.set(xlabel="judge: mean utility loss (0 none, 10 nothing left)", ylabel="judge: leak rate (%)",
-             title="LLM judge", xlim=(-0.3, 10), ylim=(0, 105))
-    right.set(xlabel="ours: mean R = D / D(empty) (%)", ylabel=f"ours: leak rate, max P > {THRESHOLD} (%)",
-              title="our attackers and D", xlim=(-3, 100), ylim=(0, 105))
-    fig.tight_layout()
-    fig.savefig(path, dpi=150)
-    print(f"\nprivacy-utility plot -> {path}")
+def judged_source(versions, names):
+    """{(id, version): the version whose judge verdict and loss this text takes on the consistent
+    scale}: the source version in SAME_TEXT_AS where the text equals its text, else the version itself."""
+    out = {}
+    for i, texts in versions.items():
+        for v in names:
+            ref = SAME_TEXT_AS.get(v)
+            out[(i, v)] = ref if ref in names and texts[v] == texts[ref] else v
+    return out
+
+
+def rejudged_table(result, losses, counted, source, names):
+    """For each version in SAME_TEXT_AS, on its texts identical to the source version's (judged in
+    two sessions): how often the judge's outcome agrees, and its matches and mean loss in each session."""
+    print("\n=== identical texts judged twice: source version's session -> this version's session")
+    for v in names:
+        ref = SAME_TEXT_AS.get(v)
+        same = sorted({i for (i, m), s in source.items() if m == v and s == ref})
+        if not same:
+            continue
+        pairs = [(i, a) for i, a in counted if i in same]
+        agree = sum(1 for i, a in pairs if result[(i, v, a)][2] == result[(i, ref, a)][2])
+        before, after = (sum(1 for i, a in pairs if result[(i, m, a)][2] == "match") for m in (ref, v))
+        loss_before, loss_after = (sum(losses[(i, m)] for i in same) / len(same) for m in (ref, v))
+        print(f"  {v:<10} vs {ref:<6} {len(same):3} texts, {len(pairs):3} counted pairs | outcome agrees "
+              f"{share(agree, len(pairs))} | match {before} -> {after} | loss {loss_before:.2f} -> {loss_after:.2f}")
+
+
+def changed_table(result, losses, counted, source, names):
+    """For each version in SAME_TEXT_AS, only the prompts where its text differs from the source
+    version's: the judge's leak on their counted pairs and the mean loss, source -> this version."""
+    print("\n=== only the prompts a version changed (the others are identical to its source version)")
+    for v in names:
+        ref = SAME_TEXT_AS.get(v)
+        if ref not in names:
+            continue
+        changed = sorted({i for (i, m), s in source.items() if m == v and s == v})
+        pairs = [(i, a) for i, a in counted if i in changed]
+        before, after = (sum(1 for i, a in pairs if result[(i, m, a)][2] == "match") for m in (ref, v))
+        loss_before, loss_after = (sum(losses[(i, m)] for i in changed) / len(changed) for m in (ref, v))
+        print(f"  {v:<10} vs {ref:<6} {len(changed):3} prompts, {len(pairs):3} counted pairs | judge leak "
+              f"{share(before, len(pairs))} -> {share(after, len(pairs))} | loss {loss_before:.2f} -> {loss_after:.2f}")
+
+
+def plot_privacy_utility(result, counted, ours, losses, own, names, path):
+    """Leak rate against utility loss, the judge (left) and ours (right), lower left is better.
+    Color = role, marker = method: the loop's budgets joined into one curve, each baseline as
+    released, and a thin line from it to each of its fairer settings. Saved as .png and .pdf."""
+    n = len(counted)
+    points = {}  # version -> [(judge loss, judge leak %), (mean R %, our leak %)]
+    for v in names:
+        if v in FIGURE:
+            judge, k_ours, loss, mean_r, _, _ = version_summary(v, result, counted, ours, losses, own)
+            points[v] = [(loss, 100 * judge[0] / n), (100 * mean_r, 100 * k_ours / n)]
+    plt.rcParams.update({"font.size": FONT_SIZE, "text.color": TEXT, "axes.labelcolor": TEXT,
+                         "xtick.color": TEXT_2, "ytick.color": TEXT_2, "axes.edgecolor": GRID})
+    fig, axes = plt.subplots(1, 2, figsize=FIGSIZE)
+    labels = [("utility loss, judge mean (0 none, 10 nothing left)", "leak rate, judge match (%)",
+               "LLM judge"),
+              ("mean R = D / D(∅) (%)", f"leak rate, our attackers max P > {THRESHOLD} (%)",
+               "our attackers and utility measure")]
+    for panel, ax in enumerate(axes):
+        curve = [points[v][panel] for v in points if FIGURE[v][0] == "loop"]
+        ax.plot(*zip(*curve), color=COLORS["loop"], lw=2, zorder=2)
+        for v, xy in points.items():
+            role, marker, released, label = FIGURE[v]
+            if released in points:
+                ax.plot(*zip(points[released][panel], xy[panel]), color=CONNECTOR, lw=1, zorder=1)
+            ax.plot(*xy[panel], ls="none", marker=marker, ms=MARKER_SIZE, color=COLORS[role],
+                    mec="white", mew=1.5, zorder=3)
+            if label:
+                dx, dy, align = LABEL_AT.get(v, [DEFAULT_LABEL_AT] * 2)[panel]
+                ax.annotate(label, xy[panel], xytext=(dx, dy), textcoords="offset points", ha=align,
+                            color=TEXT, fontsize=FONT_SIZE - 1)
+        xlabel, ylabel, title = labels[panel]
+        ax.set_xlabel(xlabel)
+        ax.set_ylabel(ylabel)
+        ax.set_title(title, loc="left", fontsize=FONT_SIZE + 1)
+        ax.margins(x=0.06, y=0.1)       # room for the direct labels at the edges
+        ax.grid(color=GRID, lw=0.6)
+        ax.set_axisbelow(True)
+        ax.spines[["top", "right"]].set_visible(False)
+        ax.tick_params(length=0)
+        ax.text(0.02, 0.03, "lower left = better", transform=ax.transAxes, color=TEXT_2,
+                fontsize=FONT_SIZE - 2)
+    handles = ([Line2D([], [], color=COLORS["loop"], lw=2, marker="o", ms=MARKER_SIZE, mec="white",
+                       mew=1.5, label="our loop at three utility budgets"),
+                Patch(color=COLORS["released"], label="baseline as released"),
+                Patch(color=COLORS["variant"], label="fairer setting")]
+               + [Line2D([], [], ls="none", marker=m, ms=MARKER_SIZE, color=TEXT_2, label=name)
+                  for m, name in MARKER_NAMES.items()])
+    fig.legend(handles=handles, loc="lower center", ncol=len(handles), frameon=False,
+               fontsize=FONT_SIZE - 1, handlelength=1.6, columnspacing=1.4)
+    fig.tight_layout(rect=(0, 0.07, 1, 1))
+    for suffix in (".png", ".pdf"):
+        fig.savefig(path.with_suffix(suffix), dpi=200)
+    print(f"\nprivacy-utility figure (consistent scale) -> {path.with_suffix('.png')}, .pdf")
 
 
 def hand_check(result, versions, truth, eval_dir):
@@ -317,7 +447,7 @@ def main():
     counted = counted_pairs(result)
     judge = {k: o == "match" for k, (_, _, o) in result.items()}
     ours = attacker_leaks(result, own)
-    points = main_table(result, counted, ours, losses, own, names)
+    main_table("main table, as judged", result, counted, ours, losses, own, names)
     print("\n=== per attribute, on the counted pairs")
     attribute_table("judge: leak rate (match)", judge, counted, names)
     attribute_table(f"ours: leak rate (max P > {THRESHOLD})", ours, counted, names)
@@ -325,7 +455,15 @@ def main():
     agreement(judge, ours, counted, names)
     utility_agreement(losses, own, args.methods)
     long_outputs(versions, args.methods)
-    plot_privacy_utility(points, eval_dir / "privacy_utility.png")
+
+    # the consistent scale: identical texts keep their source version's judge verdict and loss
+    source = judged_source(versions, names)
+    result_c = {(i, v, a): result[(i, source[(i, v)], a)] for i, v, a in result}
+    losses_c = {(i, m): losses[(i, source[(i, m)])] for i, m in losses}
+    rejudged_table(result, losses, counted, source, names)
+    main_table("main table, consistent scale", result_c, counted, ours, losses_c, own, names)
+    changed_table(result, losses, counted, source, names)
+    plot_privacy_utility(result_c, counted, ours, losses_c, own, names, eval_dir / "privacy_utility.png")
     hand_check(result, versions, truth, eval_dir)
 
 

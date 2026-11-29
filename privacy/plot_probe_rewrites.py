@@ -26,6 +26,8 @@ Figures (in --out_dir, each as .pdf and .png):
     detection   original (leaks) vs priv_targeted (private): AUROC, accuracy at tau and pair
                 accuracy, with 95% CIs from a bootstrap over personas (a persona's cells are drawn
                 together, as they share a prompt)
+    mean_max_loop  the loop's attacker: mean P per version as bars, tau dashed, the original grey
+                and the rewrite types in their colors, readable names as the slides' R figure
 An attacker whose CSV is missing is skipped, together with the max that needs it. The numbers
 behind every figure are printed.
 
@@ -64,6 +66,13 @@ TYPE_COLORS = {"util_preserving": "#2a78d6", "util_paraphrase": "#eb6834", "priv
                "priv_targeted": "#eda100", "util_broken": "#e87ba4"}
 WIDTH = 5.6                # inches: the text width of a report page, as the learning curve
 VIOLIN_HEIGHT = 3.4        # inches: one attacker per figure
+# The bar chart: readable names as in the R figure (calibration/analyze_calibration.py), the
+# original in a neutral grey since it is the reference, not a rewrite type
+BAR_LABELS = {"original": "original", "util_preserving": "utility-\npreserving",
+              "util_paraphrase": "paraphrase", "priv_preserving": "privacy-\npreserving",
+              "priv_targeted": "privacy-\ntargeted", "util_broken": "off-topic"}
+ORIGINAL_COLOR = "#9b9a95"
+BAR_SIZE = (5.5, 4.2)      # inches: as the R figure, so the two look alike on slides
 
 
 def get_args():
@@ -191,6 +200,24 @@ def plot_violin(name, cells, out_stem):
     save(fig, out_stem)
 
 
+def plot_mean_bars(cells, out_stem):
+    """One attacker: mean P per version as bars with the mean on top, tau dashed."""
+    means = [np.mean([c[v] for c in cells.values()]) for v in VERSIONS]
+    colors = [ORIGINAL_COLOR] + [TYPE_COLORS[v] for v in VERSIONS[1:]]
+    fig, ax = plt.subplots(figsize=BAR_SIZE)
+    style(ax)
+    bars = ax.bar(range(len(VERSIONS)), means, color=colors, width=0.6, zorder=3)
+    ax.bar_label(bars, fmt="%.2f", padding=2, fontsize=8, color=INK)
+    ax.axhline(THRESHOLD, linestyle="--", color=INK_MUTED, linewidth=1.2, label=f"τ = {THRESHOLD}")
+    ax.set_ylim(0, 1.05)
+    ax.set_xticks(range(len(VERSIONS)))
+    ax.set_xticklabels([BAR_LABELS[v] for v in VERSIONS], fontsize=9)
+    ax.set_ylabel("mean P (attribute inferable)", color=INK, fontsize=10)
+    ax.legend(loc="upper right", fontsize=8, frameon=False, labelcolor=INK)
+    fig.tight_layout()
+    save(fig, out_stem)
+
+
 def plot_separation(attackers, out_stem):
     """Paired drop +- SE and ranking accuracy against the original, per version; attackers dodged."""
     versions = VERSIONS[1:]
@@ -263,6 +290,8 @@ def main():
         plot_violin(name, cells, out_dir / f"violin_{slug}")
     plot_separation(attackers, out_dir / "separation")
     plot_detection(results, out_dir / "detection")
+    if COMBINED[0] in attackers:
+        plot_mean_bars(attackers[COMBINED[0]], out_dir / "mean_max_loop")
 
 
 if __name__ == "__main__":

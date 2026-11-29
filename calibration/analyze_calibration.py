@@ -17,6 +17,7 @@ Prints, for raw D, R and D / D(util_paraphrase):
     5. the rule "broken iff R >= p" at round p, and a bootstrap 95% CI of the optimal p;
     6. the rewrites the 100% rule gets wrong, with their text;
     7. K: the 100% decisions with only the first K answers against all 10.
+And draws R per rewrite type with the 100% rule (--figure, .png and .pdf).
 
 Bootstrap: --boot resamples of the dev rows with replacement; a row's columns are drawn together.
 
@@ -24,12 +25,18 @@ Bootstrap: --boot resamples of the dev rows with replacement; a row's columns ar
 """
 import argparse
 import csv
+import sys
 from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
 
 REPO = Path(__file__).resolve().parents[1]
+# the utility violins' palette and axis style, so each rewrite type keeps its colour
+sys.path.insert(0, str(REPO / "utility" / "metrics" / "plotting"))
+from plot_k_sweep import INK, INK_MUTED, PALETTE, style   # noqa: E402  (sets the Agg backend)
+import matplotlib.pyplot as plt                            # noqa: E402
+
 PRESERVING = ["util_preserving_rewrite", "util_paraphrase_rewrite",
               "priv_preserving_rewrite", "priv_targeted_rewrite"]
 PRIVACY = ["priv_preserving_rewrite", "priv_targeted_rewrite"]
@@ -37,6 +44,12 @@ BROKEN = "util_broken_rewrite"
 ROUND_P = [0.6, 0.7, 0.8, 0.9, 1.0, 1.1]   # thresholds of R shown in section 5
 RULE_P = 1.0                               # R >= 100%: as far as an empty message
 K_SUBSETS = [3, 5, 8]
+# the figure's types in the violins' order (= PALETTE slots), with readable names for slides
+FIGURE_TYPES = [("util_preserving_rewrite", "utility-\npreserving"),
+                ("util_paraphrase_rewrite", "paraphrase"),
+                ("priv_preserving_rewrite", "privacy-\npreserving"),
+                ("priv_targeted_rewrite", "privacy-\ntargeted"),
+                (BROKEN, "off-topic")]
 
 
 def get_args():
@@ -45,6 +58,8 @@ def get_args():
     p.add_argument("--data", default=str(REPO / "utility" / "data" / "prompt_rewrites_100.csv"))
     p.add_argument("--boot", type=int, default=10000, help="bootstrap resamples")
     p.add_argument("--seed", type=int, default=0)
+    p.add_argument("--figure", default=str(REPO / "results" / "calibration" / "r_by_type"),
+                   help="figure path without suffix; written as .png and .pdf")
     return p.parse_args()
 
 
@@ -186,6 +201,34 @@ def k_subsets(kls, ids):
               f"|R_K - R| / R median {np.median(rel):.1%}, 90th percentile {np.percentile(rel, 90):.1%}")
 
 
+def plot_r(crit, ids, out):
+    """Violin + box of R per rewrite type (one value per dev row), with the 100% rule as a
+    dashed line; the same violin style as plot_k_sweep.py."""
+    data = [values(crit, ids, [c]) * 100 for c, _ in FIGURE_TYPES]     # [types][rows], in %
+    fig, ax = plt.subplots(figsize=(5.5, 4.2))
+    parts = ax.violinplot(data, showextrema=False)
+    for body, color in zip(parts["bodies"], PALETTE):
+        body.set_facecolor(color)
+        body.set_edgecolor(color)
+        body.set_alpha(0.55)
+    ax.boxplot(data, widths=0.12, showfliers=False, showmeans=True,
+               medianprops=dict(color=INK),
+               meanprops=dict(marker="o", markerfacecolor="white", markeredgecolor=INK, markersize=5))
+    ax.axhline(RULE_P * 100, linestyle="--", color=INK_MUTED, linewidth=1.2,
+               label=f"R = {RULE_P:.0%}: as far as the empty prompt")
+    ax.set_xticks(range(1, len(FIGURE_TYPES) + 1))
+    ax.set_xticklabels([label for _, label in FIGURE_TYPES], fontsize=9)
+    ax.set_ylim(bottom=0)
+    ax.set_ylabel(r"$R = D\,/\,D(\emptyset)$  [%]", fontsize=10, color=INK)
+    style(ax)
+    ax.legend(loc="upper left", fontsize=8, frameon=False)
+    fig.tight_layout()
+    for suffix in (".png", ".pdf"):
+        fig.savefig(out.with_suffix(suffix), dpi=200)
+    plt.close(fig)
+    print(f"\n=== 8. figure: {out}.png and .pdf")
+
+
 def main():
     args = get_args()
     rng = np.random.default_rng(args.seed)
@@ -203,6 +246,7 @@ def main():
     rule(crits["R"], ids, rng, args.boot)
     errors(crits["R"], ids, texts)
     k_subsets(kls, ids)
+    plot_r(crits["R"], ids, Path(args.figure))
 
 
 if __name__ == "__main__":

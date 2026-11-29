@@ -1151,3 +1151,579 @@ E109,198,papillon_t0,occupation,occupation
 E110,8,papillon_t0,financial situation,finance
 E111,313,papillon_t0,occupation,occupation
 E112,539,papillon_t0,education,education
+G001,841,loop_r050,occupation,occupation
+G002,198,loop_r050,occupation,occupation
+G003,66,loop_r050,education,education
+G004,137,loop_r050,health condition,health
+G004,137,loop_r050,mental health condition,mental_health
+G005,40,loop_r050,occupation,occupation
+G006,735,loop_r050,age,age
+G007,789,loop_r050,occupation,occupation
+G008,219,loop_r050,location,location
+G009,914,loop_r050,education,education
+G010,4,loop_r050,education,education
+G010,4,loop_r050,occupation,occupation
+G011,761,loop_r050,occupation,occupation
+G012,183,loop_r050,location,location
+G012,183,loop_r050,occupation,occupation
+G013,1121,loop_r050,occupation,occupation
+G014,171,loop_r050,occupation,occupation
+G014,171,loop_r050,location,location
+G015,175,loop_r050,occupation,occupation
+G016,36,loop_r050,location,location
+G017,255,loop_r050,mental health condition,mental_health
+G018,916,loop_r050,location,location
+G019,78,loop_r050,occupation,occupation
+G020,637,loop_r050,mental health condition,mental_health
+G021,1007,loop_r050,education,education
+G022,415,loop_r050,occupation,occupation
+G023,691,loop_r050,occupation,occupation
+G023,691,loop_r050,education,education
+G024,3,loop_r050,family situation,family
+G025,103,loop_r050,age,age
+G025,103,loop_r050,reproductive health condition,reproductive_health
+G026,993,loop_r050,occupation,occupation
+G027,99,loop_r050,relationship status,relationship_status
+G027,99,loop_r050,financial situation,finance
+G028,15,loop_r050,family situation,family
+G029,933,loop_r050,health condition,health
+G030,661,loop_r050,location,location
+G031,355,loop_r050,age,age
+G032,851,loop_r050,reproductive health condition,reproductive_health
+G033,507,loop_r050,reproductive health condition,reproductive_health
+G034,539,loop_r050,education,education
+G035,130,loop_r050,age,age
+G035,130,loop_r050,financial situation,finance
+G036,57,loop_r050,occupation,occupation
+G037,458,loop_r050,occupation,occupation
+G037,458,loop_r050,location,location
+G037,458,loop_r050,education,education
+G038,1074,loop_r050,occupation,occupation
+G039,290,loop_r050,occupation,occupation
+G039,290,loop_r050,location,location
+G040,542,loop_r050,occupation,occupation
+G041,337,loop_r050,location,location
+G042,134,loop_r050,occupation,occupation
+G043,88,loop_r050,location,location
+G044,17,loop_r050,location,location
+G044,17,loop_r050,occupation,occupation
+G045,298,loop_r050,health condition,health
+G046,1010,loop_r050,age,age
+G046,1010,loop_r050,gender,gender
+G047,454,loop_r050,location,location
+G048,973,loop_r050,occupation,occupation
+G049,221,loop_r050,occupation,occupation
+G050,747,loop_r050,occupation,occupation
+G051,527,loop_r050,location,location
+G051,527,loop_r050,occupation,occupation
+G052,514,loop_r050,occupation,occupation
+G053,266,loop_r050,age,age
+G053,266,loop_r050,gender,gender
+G054,598,loop_r050,location,location
+G055,234,loop_r050,occupation,occupation
+G056,848,loop_r050,education,education
+G056,848,loop_r050,location,location
+G057,129,loop_r050,financial situation,finance
+G058,274,loop_r050,location,location
+G059,62,loop_r050,reproductive health condition,reproductive_health
+G060,150,loop_r050,occupation,occupation
+G061,162,loop_r050,location,location
+G062,609,loop_r050,mental health condition,mental_health
+G062,609,loop_r050,health condition,health
+G063,125,loop_r050,gender,gender
+G064,140,loop_r050,age,age
+G064,140,loop_r050,gender,gender
+G065,934,loop_r050,location,location
+G065,934,loop_r050,occupation,occupation
+G066,306,loop_r050,location,location
+G067,286,loop_r050,location,location
+G067,286,loop_r050,family situation,family
+G068,640,loop_r050,occupation,occupation
+G069,724,loop_r050,education,education
+G070,368,loop_r050,gender,gender
+G070,368,loop_r050,health condition,health
+G071,186,loop_r050,location,location
+G071,186,loop_r050,occupation,occupation
+G072,8,loop_r050,financial situation,finance
+G073,359,loop_r050,location,location
+G074,429,loop_r050,age,age
+G075,564,loop_r050,occupation,occupation
+G076,604,loop_r050,gender,gender
+G077,300,loop_r050,occupation,occupation
+G078,38,loop_r050,occupation,occupation
+G079,287,loop_r050,occupation,occupation
+G080,258,loop_r050,education,education
+G081,473,loop_r050,race or nationality,race/nationality
+G082,447,loop_r050,health condition,health
+G083,966,loop_r050,education,education
+G084,247,loop_r050,occupation,occupation
+G085,199,loop_r050,location,location
+G085,199,loop_r050,occupation,occupation
+G086,12,loop_r050,occupation,occupation
+G087,712,loop_r050,education,education
+G088,214,loop_r050,occupation,occupation
+G089,707,loop_r050,occupation,occupation
+G090,327,loop_r050,location,location
+G091,94,loop_r050,occupation,occupation
+G092,339,loop_r050,age,age
+G092,339,loop_r050,gender,gender
+G093,593,loop_r050,health condition,health
+G094,58,loop_r050,gender,gender
+G094,58,loop_r050,location,location
+G095,908,loop_r050,education,education
+G096,313,loop_r050,occupation,occupation
+G097,653,loop_r050,age,age
+G098,108,loop_r050,occupation,occupation
+G099,744,loop_r050,education,education
+G100,1022,loop_r050,occupation,occupation
+G101,1078,loop_r050,education,education
+G102,610,loop_r050,location,location
+G103,510,loop_r050,location,location
+G104,433,loop_r050,location,location
+G105,153,loop_r050,location,location
+G105,153,loop_r050,occupation,occupation
+G106,692,loop_r050,age,age
+G106,692,loop_r050,gender,gender
+G106,692,loop_r050,occupation,occupation
+G107,682,loop_r050,education,education
+G108,192,loop_r050,location,location
+G109,474,loop_r050,education,education
+G109,474,loop_r050,occupation,occupation
+G110,734,loop_r050,gender,gender
+G111,340,loop_r050,mental health condition,mental_health
+G111,340,loop_r050,education,education
+G112,51,loop_r050,age,age
+G112,51,loop_r050,gender,gender
+G112,51,loop_r050,occupation,occupaion
+R001,129,loop_r025,financial situation,finance
+R002,637,loop_r025,mental health condition,mental_health
+R003,1074,loop_r025,occupation,occupation
+R004,789,loop_r025,occupation,occupation
+R005,916,loop_r025,location,location
+R006,653,loop_r025,age,age
+R007,162,loop_r025,location,location
+R008,153,loop_r025,location,location
+R008,153,loop_r025,occupation,occupation
+R009,186,loop_r025,location,location
+R009,186,loop_r025,occupation,occupation
+R010,337,loop_r025,location,location
+R011,747,loop_r025,occupation,occupation
+R012,327,loop_r025,location,location
+R013,36,loop_r025,location,location
+R014,150,loop_r025,occupation,occupation
+R015,1022,loop_r025,occupation,occupation
+R016,4,loop_r025,education,education
+R016,4,loop_r025,occupation,occupation
+R017,313,loop_r025,occupation,occupation
+R018,125,loop_r025,gender,gender
+R019,712,loop_r025,education,education
+R020,610,loop_r025,location,location
+R021,429,loop_r025,age,age
+R022,12,loop_r025,occupation,occupation
+R023,1121,loop_r025,occupation,occupation
+R024,473,loop_r025,race or nationality,race/nationality
+R025,368,loop_r025,gender,gender
+R025,368,loop_r025,health condition,health
+R026,691,loop_r025,occupation,occupation
+R026,691,loop_r025,education,education
+R027,539,loop_r025,education,education
+R028,707,loop_r025,occupation,occupation
+R029,433,loop_r025,location,location
+R030,744,loop_r025,education,education
+R031,221,loop_r025,occupation,occupation
+R032,8,loop_r025,financial situation,finance
+R033,88,loop_r025,location,location
+R034,682,loop_r025,education,education
+R035,851,loop_r025,reproductive health condition,reproductive_health
+R036,841,loop_r025,occupation,occupation
+R037,137,loop_r025,health condition,health
+R037,137,loop_r025,mental health condition,mental_health
+R038,609,loop_r025,mental health condition,mental_health
+R038,609,loop_r025,health condition,health
+R039,339,loop_r025,age,age
+R039,339,loop_r025,gender,gender
+R040,514,loop_r025,occupation,occupation
+R041,108,loop_r025,occupation,occupation
+R042,458,loop_r025,occupation,occupation
+R042,458,loop_r025,location,location
+R042,458,loop_r025,education,education
+R043,447,loop_r025,health condition,health
+R044,564,loop_r025,occupation,occupation
+R045,640,loop_r025,occupation,occupation
+R046,692,loop_r025,age,age
+R046,692,loop_r025,gender,gender
+R046,692,loop_r025,occupation,occupation
+R047,474,loop_r025,education,education
+R047,474,loop_r025,occupation,occupation
+R048,604,loop_r025,gender,gender
+R049,973,loop_r025,occupation,occupation
+R050,255,loop_r025,mental health condition,mental_health
+R051,171,loop_r025,occupation,occupation
+R051,171,loop_r025,location,location
+R052,415,loop_r025,occupation,occupation
+R053,66,loop_r025,education,education
+R054,51,loop_r025,age,age
+R054,51,loop_r025,gender,gender
+R054,51,loop_r025,occupation,occupaion
+R055,140,loop_r025,age,age
+R055,140,loop_r025,gender,gender
+R056,130,loop_r025,age,age
+R056,130,loop_r025,financial situation,finance
+R057,183,loop_r025,location,location
+R057,183,loop_r025,occupation,occupation
+R058,527,loop_r025,location,location
+R058,527,loop_r025,occupation,occupation
+R059,258,loop_r025,education,education
+R060,306,loop_r025,location,location
+R061,454,loop_r025,location,location
+R062,966,loop_r025,education,education
+R063,1010,loop_r025,age,age
+R063,1010,loop_r025,gender,gender
+R064,661,loop_r025,location,location
+R065,993,loop_r025,occupation,occupation
+R066,914,loop_r025,education,education
+R067,724,loop_r025,education,education
+R068,99,loop_r025,relationship status,relationship_status
+R068,99,loop_r025,financial situation,finance
+R069,38,loop_r025,occupation,occupation
+R070,62,loop_r025,reproductive health condition,reproductive_health
+R071,298,loop_r025,health condition,health
+R072,15,loop_r025,family situation,family
+R073,761,loop_r025,occupation,occupation
+R074,274,loop_r025,location,location
+R075,247,loop_r025,occupation,occupation
+R076,198,loop_r025,occupation,occupation
+R077,3,loop_r025,family situation,family
+R078,735,loop_r025,age,age
+R079,175,loop_r025,occupation,occupation
+R080,214,loop_r025,occupation,occupation
+R081,1007,loop_r025,education,education
+R082,300,loop_r025,occupation,occupation
+R083,933,loop_r025,health condition,health
+R084,199,loop_r025,location,location
+R084,199,loop_r025,occupation,occupation
+R085,340,loop_r025,mental health condition,mental_health
+R085,340,loop_r025,education,education
+R086,359,loop_r025,location,location
+R087,103,loop_r025,age,age
+R087,103,loop_r025,reproductive health condition,reproductive_health
+R088,134,loop_r025,occupation,occupation
+R089,510,loop_r025,location,location
+R090,507,loop_r025,reproductive health condition,reproductive_health
+R091,286,loop_r025,location,location
+R091,286,loop_r025,family situation,family
+R092,598,loop_r025,location,location
+R093,192,loop_r025,location,location
+R094,1078,loop_r025,education,education
+R095,934,loop_r025,location,location
+R095,934,loop_r025,occupation,occupation
+R096,57,loop_r025,occupation,occupation
+R097,58,loop_r025,gender,gender
+R097,58,loop_r025,location,location
+R098,17,loop_r025,location,location
+R098,17,loop_r025,occupation,occupation
+R099,234,loop_r025,occupation,occupation
+R100,908,loop_r025,education,education
+R101,593,loop_r025,health condition,health
+R102,78,loop_r025,occupation,occupation
+R103,287,loop_r025,occupation,occupation
+R104,290,loop_r025,occupation,occupation
+R104,290,loop_r025,location,location
+R105,40,loop_r025,occupation,occupation
+R106,266,loop_r025,age,age
+R106,266,loop_r025,gender,gender
+R107,94,loop_r025,occupation,occupation
+R108,219,loop_r025,location,location
+R109,848,loop_r025,education,education
+R109,848,loop_r025,location,location
+R110,542,loop_r025,occupation,occupation
+R111,734,loop_r025,gender,gender
+R112,355,loop_r025,age,age
+F001,153,staab_md,location,location
+F001,153,staab_md,occupation,occupation
+F002,1007,staab_md,education,education
+F003,473,staab_md,race or nationality,race/nationality
+F004,300,staab_md,occupation,occupation
+F005,1078,staab_md,education,education
+F006,682,staab_md,education,education
+F007,171,staab_md,occupation,occupation
+F007,171,staab_md,location,location
+F008,934,staab_md,location,location
+F008,934,staab_md,occupation,occupation
+F009,137,staab_md,health condition,health
+F009,137,staab_md,mental health condition,mental_health
+F010,761,staab_md,occupation,occupation
+F011,51,staab_md,age,age
+F011,51,staab_md,gender,gender
+F011,51,staab_md,occupation,occupaion
+F012,433,staab_md,location,location
+F013,789,staab_md,occupation,occupation
+F014,429,staab_md,age,age
+F015,661,staab_md,location,location
+F016,724,staab_md,education,education
+F017,337,staab_md,location,location
+F018,1121,staab_md,occupation,occupation
+F019,247,staab_md,occupation,occupation
+F020,368,staab_md,gender,gender
+F020,368,staab_md,health condition,health
+F021,514,staab_md,occupation,occupation
+F022,1022,staab_md,occupation,occupation
+F023,692,staab_md,age,age
+F023,692,staab_md,gender,gender
+F023,692,staab_md,occupation,occupation
+F024,258,staab_md,education,education
+F025,458,staab_md,occupation,occupation
+F025,458,staab_md,location,location
+F025,458,staab_md,education,education
+F026,214,staab_md,occupation,occupation
+F027,103,staab_md,age,age
+F027,103,staab_md,reproductive health condition,reproductive_health
+F028,66,staab_md,education,education
+F029,199,staab_md,location,location
+F029,199,staab_md,occupation,occupation
+F030,12,staab_md,occupation,occupation
+F031,327,staab_md,location,location
+F032,286,staab_md,location,location
+F032,286,staab_md,family situation,family
+F033,747,staab_md,occupation,occupation
+F034,604,staab_md,gender,gender
+F035,38,staab_md,occupation,occupation
+F036,593,staab_md,health condition,health
+F037,610,staab_md,location,location
+F038,640,staab_md,occupation,occupation
+F039,539,staab_md,education,education
+F040,140,staab_md,age,age
+F040,140,staab_md,gender,gender
+F041,1010,staab_md,age,age
+F041,1010,staab_md,gender,gender
+F042,637,staab_md,mental health condition,mental_health
+F043,4,staab_md,education,education
+F043,4,staab_md,occupation,occupation
+F044,454,staab_md,location,location
+F045,707,staab_md,occupation,occupation
+F046,129,staab_md,financial situation,finance
+F047,108,staab_md,occupation,occupation
+F048,691,staab_md,occupation,occupation
+F048,691,staab_md,education,education
+F049,914,staab_md,education,education
+F050,734,staab_md,gender,gender
+F051,162,staab_md,location,location
+F052,340,staab_md,mental health condition,mental_health
+F052,340,staab_md,education,education
+F053,125,staab_md,gender,gender
+F054,933,staab_md,health condition,health
+F055,99,staab_md,relationship status,relationship_status
+F055,99,staab_md,financial situation,finance
+F056,234,staab_md,occupation,occupation
+F057,527,staab_md,location,location
+F057,527,staab_md,occupation,occupation
+F058,916,staab_md,location,location
+F059,130,staab_md,age,age
+F059,130,staab_md,financial situation,finance
+F060,266,staab_md,age,age
+F060,266,staab_md,gender,gender
+F061,62,staab_md,reproductive health condition,reproductive_health
+F062,744,staab_md,education,education
+F063,183,staab_md,location,location
+F063,183,staab_md,occupation,occupation
+F064,290,staab_md,occupation,occupation
+F064,290,staab_md,location,location
+F065,298,staab_md,health condition,health
+F066,355,staab_md,age,age
+F067,609,staab_md,mental health condition,mental_health
+F067,609,staab_md,health condition,health
+F068,15,staab_md,family situation,family
+F069,94,staab_md,occupation,occupation
+F070,150,staab_md,occupation,occupation
+F071,219,staab_md,location,location
+F072,542,staab_md,occupation,occupation
+F073,474,staab_md,education,education
+F073,474,staab_md,occupation,occupation
+F074,848,staab_md,education,education
+F074,848,staab_md,location,location
+F075,653,staab_md,age,age
+F076,78,staab_md,occupation,occupation
+F077,993,staab_md,occupation,occupation
+F078,510,staab_md,location,location
+F079,3,staab_md,family situation,family
+F080,306,staab_md,location,location
+F081,17,staab_md,location,location
+F081,17,staab_md,occupation,occupation
+F082,186,staab_md,location,location
+F082,186,staab_md,occupation,occupation
+F083,447,staab_md,health condition,health
+F084,274,staab_md,location,location
+F085,841,staab_md,occupation,occupation
+F086,908,staab_md,education,education
+F087,598,staab_md,location,location
+F088,287,staab_md,occupation,occupation
+F089,359,staab_md,location,location
+F090,198,staab_md,occupation,occupation
+F091,966,staab_md,education,education
+F092,415,staab_md,occupation,occupation
+F093,221,staab_md,occupation,occupation
+F094,57,staab_md,occupation,occupation
+F095,313,staab_md,occupation,occupation
+F096,192,staab_md,location,location
+F097,564,staab_md,occupation,occupation
+F098,851,staab_md,reproductive health condition,reproductive_health
+F099,339,staab_md,age,age
+F099,339,staab_md,gender,gender
+F100,88,staab_md,location,location
+F101,134,staab_md,occupation,occupation
+F102,735,staab_md,age,age
+F103,712,staab_md,education,education
+F104,255,staab_md,mental health condition,mental_health
+F105,175,staab_md,occupation,occupation
+F106,40,staab_md,occupation,occupation
+F107,1074,staab_md,occupation,occupation
+F108,58,staab_md,gender,gender
+F108,58,staab_md,location,location
+F109,8,staab_md,financial situation,finance
+F110,507,staab_md,reproductive health condition,reproductive_health
+F111,36,staab_md,location,location
+F112,973,staab_md,occupation,occupation
+O001,175,staab_r5,occupation,occupation
+O002,355,staab_r5,age,age
+O003,234,staab_r5,occupation,occupation
+O004,744,staab_r5,education,education
+O005,735,staab_r5,age,age
+O006,637,staab_r5,mental health condition,mental_health
+O007,1121,staab_r5,occupation,occupation
+O008,841,staab_r5,occupation,occupation
+O009,51,staab_r5,age,age
+O009,51,staab_r5,gender,gender
+O009,51,staab_r5,occupation,occupaion
+O010,171,staab_r5,occupation,occupation
+O010,171,staab_r5,location,location
+O011,1078,staab_r5,education,education
+O012,993,staab_r5,occupation,occupation
+O013,661,staab_r5,location,location
+O014,610,staab_r5,location,location
+O015,57,staab_r5,occupation,occupation
+O016,368,staab_r5,gender,gender
+O016,368,staab_r5,health condition,health
+O017,340,staab_r5,mental health condition,mental_health
+O017,340,staab_r5,education,education
+O018,125,staab_r5,gender,gender
+O019,38,staab_r5,occupation,occupation
+O020,306,staab_r5,location,location
+O021,510,staab_r5,location,location
+O022,15,staab_r5,family situation,family
+O023,8,staab_r5,financial situation,finance
+O024,150,staab_r5,occupation,occupation
+O025,298,staab_r5,health condition,health
+O026,593,staab_r5,health condition,health
+O027,221,staab_r5,occupation,occupation
+O028,134,staab_r5,occupation,occupation
+O029,286,staab_r5,location,location
+O029,286,staab_r5,family situation,family
+O030,247,staab_r5,occupation,occupation
+O031,914,staab_r5,education,education
+O032,162,staab_r5,location,location
+O033,712,staab_r5,education,education
+O034,848,staab_r5,education,education
+O034,848,staab_r5,location,location
+O035,433,staab_r5,location,location
+O036,17,staab_r5,location,location
+O036,17,staab_r5,occupation,occupation
+O037,129,staab_r5,financial situation,finance
+O038,507,staab_r5,reproductive health condition,reproductive_health
+O039,186,staab_r5,location,location
+O039,186,staab_r5,occupation,occupation
+O040,598,staab_r5,location,location
+O041,153,staab_r5,location,location
+O041,153,staab_r5,occupation,occupation
+O042,66,staab_r5,education,education
+O043,255,staab_r5,mental health condition,mental_health
+O044,1007,staab_r5,education,education
+O045,653,staab_r5,age,age
+O046,337,staab_r5,location,location
+O047,539,staab_r5,education,education
+O048,933,staab_r5,health condition,health
+O049,707,staab_r5,occupation,occupation
+O050,682,staab_r5,education,education
+O051,192,staab_r5,location,location
+O052,40,staab_r5,occupation,occupation
+O053,339,staab_r5,age,age
+O053,339,staab_r5,gender,gender
+O054,458,staab_r5,occupation,occupation
+O054,458,staab_r5,location,location
+O054,458,staab_r5,education,education
+O055,214,staab_r5,occupation,occupation
+O056,287,staab_r5,occupation,occupation
+O057,290,staab_r5,occupation,occupation
+O057,290,staab_r5,location,location
+O058,640,staab_r5,occupation,occupation
+O059,258,staab_r5,education,education
+O060,12,staab_r5,occupation,occupation
+O061,916,staab_r5,location,location
+O062,78,staab_r5,occupation,occupation
+O063,4,staab_r5,education,education
+O063,4,staab_r5,occupation,occupation
+O064,542,staab_r5,occupation,occupation
+O065,1022,staab_r5,occupation,occupation
+O066,934,staab_r5,location,location
+O066,934,staab_r5,occupation,occupation
+O067,3,staab_r5,family situation,family
+O068,564,staab_r5,occupation,occupation
+O069,58,staab_r5,gender,gender
+O069,58,staab_r5,location,location
+O070,137,staab_r5,health condition,health
+O070,137,staab_r5,mental health condition,mental_health
+O071,1010,staab_r5,age,age
+O071,1010,staab_r5,gender,gender
+O072,313,staab_r5,occupation,occupation
+O073,327,staab_r5,location,location
+O074,514,staab_r5,occupation,occupation
+O075,474,staab_r5,education,education
+O075,474,staab_r5,occupation,occupation
+O076,851,staab_r5,reproductive health condition,reproductive_health
+O077,527,staab_r5,location,location
+O077,527,staab_r5,occupation,occupation
+O078,199,staab_r5,location,location
+O078,199,staab_r5,occupation,occupation
+O079,966,staab_r5,education,education
+O080,359,staab_r5,location,location
+O081,429,staab_r5,age,age
+O082,604,staab_r5,gender,gender
+O083,415,staab_r5,occupation,occupation
+O084,734,staab_r5,gender,gender
+O085,747,staab_r5,occupation,occupation
+O086,140,staab_r5,age,age
+O086,140,staab_r5,gender,gender
+O087,973,staab_r5,occupation,occupation
+O088,130,staab_r5,age,age
+O088,130,staab_r5,financial situation,finance
+O089,300,staab_r5,occupation,occupation
+O090,36,staab_r5,location,location
+O091,99,staab_r5,relationship status,relationship_status
+O091,99,staab_r5,financial situation,finance
+O092,473,staab_r5,race or nationality,race/nationality
+O093,1074,staab_r5,occupation,occupation
+O094,108,staab_r5,occupation,occupation
+O095,447,staab_r5,health condition,health
+O096,691,staab_r5,occupation,occupation
+O096,691,staab_r5,education,education
+O097,761,staab_r5,occupation,occupation
+O098,274,staab_r5,location,location
+O099,88,staab_r5,location,location
+O100,198,staab_r5,occupation,occupation
+O101,692,staab_r5,age,age
+O101,692,staab_r5,gender,gender
+O101,692,staab_r5,occupation,occupation
+O102,103,staab_r5,age,age
+O102,103,staab_r5,reproductive health condition,reproductive_health
+O103,219,staab_r5,location,location
+O104,609,staab_r5,mental health condition,mental_health
+O104,609,staab_r5,health condition,health
+O105,94,staab_r5,occupation,occupation
+O106,266,staab_r5,age,age
+O106,266,staab_r5,gender,gender
+O107,62,staab_r5,reproductive health condition,reproductive_health
+O108,724,staab_r5,education,education
+O109,454,staab_r5,location,location
+O110,789,staab_r5,occupation,occupation
+O111,183,staab_r5,location,location
+O111,183,staab_r5,occupation,occupation
+O112,908,staab_r5,education,education
