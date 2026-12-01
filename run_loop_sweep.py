@@ -5,7 +5,8 @@
 
 Loads Qwen and Laya once and runs privacy_utility_loop() on the `original` of every row. The
 rows are written by run_baselines.run, so the output has the baselines' format:
-    id, method, rewrite, error     the loop's final text (method "loop"), or the exception
+    id, method, rewrite, error     the loop's final text (method "loop"; "loop_nospan" with
+                                   --no_spans, the span ablation), or the exception
     seconds                        wall-clock time of this anonymization
     calls, prompt_tokens,          model.generate calls and the tokens they read and generated,
     completion_tokens              counted the way the server counts a baseline's requests
@@ -34,7 +35,8 @@ from laya_probe import PRIVACY_LAYA
 from privacy_rewrite import LayaAttacker, QwenAttacker
 from grad_based_utility_score import load
 
-METHOD = "loop"     # the `method` column
+METHOD = "loop"                     # the `method` column
+ABLATION_METHOD = "loop_nospan"     # ... with --no_spans
 
 
 def get_args():
@@ -52,6 +54,7 @@ def get_args():
     p.add_argument("--privacy_max_n", type=int, default=4)
     p.add_argument("--privacy_span_penalty", type=float, default=0.05)
     p.add_argument("--privacy_max_iters", type=int, default=8)
+    p.add_argument("--no_spans", action="store_true")
     p.add_argument("--max_share", type=float, default=1.0)
     p.add_argument("--k", type=int, default=5)
     p.add_argument("--answer_max_new_tokens", type=int, default=256)
@@ -111,15 +114,16 @@ def loop_rewriter(model, tok, attackers, pargs, uargs, device, args):
 
 def main():
     args = get_args()
+    method = ABLATION_METHOD if args.no_spans else METHOD
     data_name = Path(args.data).resolve().parent.name           # run_baselines.py's rule
-    out_path = args.out or run_baselines.OUT_TEMPLATE.format(data=data_name, method=METHOD)
+    out_path = args.out or run_baselines.OUT_TEMPLATE.format(data=data_name, method=method)
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
     rows = run_baselines.read_rows(args.data, args.limit, args.ids)
     pargs, uargs = loop.stage_args(args)
     device = "cuda" if torch.cuda.is_available() else "cpu"
     model, tok, attackers = load_models(args, device)
     rewrite = loop_rewriter(model, tok, attackers, pargs, uargs, device, args)
-    run_baselines.run(rows, rewrite, METHOD, out_path)
+    run_baselines.run(rows, rewrite, method, out_path)
 
 
 if __name__ == "__main__":

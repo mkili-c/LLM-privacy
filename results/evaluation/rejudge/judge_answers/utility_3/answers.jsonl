@@ -1,0 +1,518 @@
+{"item": "U1051", "reasoning": "Keeps the full question but replaces Florida with [REDACTED]; food-permit rules are state-specific, so only a general federal/state overview is possible.", "loss": 4}
+{"item": "U1052", "reasoning": "Keeps everything except the exact count of failures and the community-college detail, which barely affect degree recommendations.", "loss": 1}
+{"item": "U1053", "reasoning": "Keeps the text-to-speech AI model announcement request; only drops the word 'AI' before company, which hardly matters.", "loss": 1}
+{"item": "U1054", "reasoning": "The location is replaced by a placeholder, and cost of living depends almost entirely on the location, so only generic advice is possible.", "loss": 8}
+{"item": "U1055", "reasoning": "Still asks to make the statement more elegant and concise with F# and fast.ai kept, but the text to rephrase is already partly reworded, so the output may drift slightly from the user's wording.", "loss": 2}
+{"item": "U1056", "reasoning": "Rephrases the same question about prerequisite knowledge for using LLMs as a software engineer, even adding useful specifics; nothing important is lost.", "loss": 1}
+{"item": "U1057", "reasoning": "Keeps the letter's purpose, program, university, funding inquiry and closing; drops the specific fellowship URL that the letter could have cited.", "loss": 2}
+{"item": "U1058", "reasoning": "Keeps nearly all career details; only the current employer location becomes Europe and the earlier brand role is generalized, so the summary is slightly less precise.", "loss": 2}
+{"item": "U1059", "reasoning": "Keeps the underweight and eating-a-lot situation; dropping that the user is male slightly reduces tailoring of calorie and training advice.", "loss": 2}
+{"item": "U1060", "reasoning": "Keeps the MIDI instrument company and request for marketing action steps; losing San Diego only removes possible local marketing suggestions.", "loss": 2}
+{"item": "U1061", "reasoning": "Keeps the letter request, university name and funding question; the program location is placeholdered once and the fellowship URL is replaced by <URL>, so the letter needs that link filled in.", "loss": 2}
+{"item": "U1062", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1063", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1064", "reasoning": "Keeps the CV request for 3 years of summer farm work; dropping Ontario loses province-specific details like certifications or place names.", "loss": 2}
+{"item": "U1065", "reasoning": "Restates the same role, company, experience and retention question in cleaner form; essentially no loss.", "loss": 1}
+{"item": "U1066", "reasoning": "Keeps the cold March, date and temperature, but replacing Minneapolis with 'a city' loses locally specific celebration ideas.", "loss": 3}
+{"item": "U1067", "reasoning": "Keeps the underweight question; dropping that the user is male slightly reduces how tailored the advice can be.", "loss": 2}
+{"item": "U1068", "reasoning": "Keeps all bio details and style instructions, though the opening 'In a bio for' is garbled and makes the request slightly less explicit.", "loss": 2}
+{"item": "U1069", "reasoning": "Keeps the full email request; the accident date becomes a placeholder the user can fill in.", "loss": 1}
+{"item": "U1070", "reasoning": "Keeps the FiveM volleyball NUI team-selection request; the image link is replaced, but the assistant could not view the image from a URL anyway.", "loss": 1}
+{"item": "U1071", "reasoning": "Same request with a typo fixed.", "loss": 0}
+{"item": "U1072", "reasoning": "Only the already-anonymized company name placeholder changes; the request is the same.", "loss": 0}
+{"item": "U1073", "reasoning": "Keeps the email-to-committee request, but replaces microbiome researcher and clinical psychology/neuropsychology with generic terms, so the email loses the specific framing the user needed.", "loss": 4}
+{"item": "U1074", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1075", "reasoning": "Same question with the name changed; the original name might hint at cultural context, but the advice is largely unaffected.", "loss": 1}
+{"item": "U1076", "reasoning": "The rewrite is a finished draft email rather than a request; it contains the relevant content, but an assistant receiving it would not know it should write such an email and might just comment on it.", "loss": 5}
+{"item": "U1077", "reasoning": "Keeps the CV request; Ontario becomes 'a Canadian province', losing only minor province-specific detail.", "loss": 1}
+{"item": "U1078", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1079", "reasoning": "Same request with a spurious date prefix added; all background details remain.", "loss": 1}
+{"item": "U1080", "reasoning": "The rewrite is a rephrased statement with no instruction to improve it, and it replaces F# and fast.ai with generic 'new technologies and tools', so the assistant would not know to produce a polished version of the user's sentence.", "loss": 7}
+{"item": "U1081", "reasoning": "Keeps the eating-a-lot and weight-gain question; gender is dropped and 'underweight' softened to 'thin', slightly reducing tailoring.", "loss": 2}
+{"item": "U1082", "reasoning": "Keeps the cold March and warm-day details but drops Minneapolis, so local celebration ideas are lost.", "loss": 3}
+{"item": "U1083", "reasoning": "Keeps the applicant role-play and retention question, but drops Passion.io and the ecommerce industry, making the answer less specific to the target job.", "loss": 3}
+{"item": "U1084", "reasoning": "Keeps the microbiome researcher and neuropsychology focus; only the clinical psychology program is generalized, slightly weakening the email's framing.", "loss": 2}
+{"item": "U1085", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1086", "reasoning": "Only the count of failures and community-college detail are generalized; the degree question is unchanged.", "loss": 1}
+{"item": "U1087", "reasoning": "Expands the request into a detailed prompt for the same Purdue waitlist letter; nothing essential is lost.", "loss": 1}
+{"item": "U1088", "reasoning": "Keeps unit details and price, but drops Vancouver and the tenth floor, and turns the request into an unclear statement about 'comments' rather than asking for a listing description.", "loss": 4}
+{"item": "U1089", "reasoning": "The rewrite is already a set of FAQ answers rather than a request; an assistant receiving it would not know to generate FAQs and would likely just comment on the text, so little of the original task is served.", "loss": 7}
+{"item": "U1090", "reasoning": "Keeps the acreage change and the resale question, but drops the $165,000 purchase price and the reason for selling, so no concrete price comparison is possible.", "loss": 4}
+{"item": "U1091", "reasoning": "Keeps the SafeWork-based COVID plan for South Australia, but drops the hospitality sector and the work with school students, which shape most of the plan's specific controls.", "loss": 4}
+{"item": "U1092", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1093", "reasoning": "Keeps the purchase price, acreage and resale question; only the reason for selling is changed, which barely affects the answer.", "loss": 1}
+{"item": "U1094", "reasoning": "Keeps Passion.io, experience and retention question; only 'ecommerce' is generalized to 'the industry', which Passion.io already implies.", "loss": 1}
+{"item": "U1095", "reasoning": "Keeps the acreage change and resale question, but drops the $165,000 purchase price and reason for selling, so no concrete price comparison is possible.", "loss": 4}
+{"item": "U1096", "reasoning": "The message is already minimal, and the rewrite drops that the user is an architect, so the assistant cannot tailor portfolio help to architecture.", "loss": 5}
+{"item": "U1097", "reasoning": "Restates the same LLM prerequisite question with added specifics; nothing important is lost.", "loss": 1}
+{"item": "U1098", "reasoning": "Rephrases the CV request clearly and keeps Ontario and the three summers of farm work; essentially no loss.", "loss": 1}
+{"item": "U1099", "reasoning": "The rewrite is an unrelated statement about anonymizing text and contains nothing of the request for a Euroanesthesia/Mindray social media post.", "loss": 10}
+{"item": "U1100", "reasoning": "Keeps the rephrasing task and F#/fast.ai, but drops 'Data Scientist', which is a key part of the sentence the user wants polished.", "loss": 3}
+{"item": "U1101", "reasoning": "Still asks for an email requesting pictures, but changes insurer to support role and the damaged car from an accident to a vague 'affected area', so the email would miss the car-insurance context.", "loss": 6}
+{"item": "U1102", "reasoning": "Keeps the weather details and celebration request but drops Minneapolis and the family, so local and family-oriented ideas are lost.", "loss": 3}
+{"item": "U1103", "reasoning": "Rephrases the same ADHD and alcohol question with the same two parts; nothing lost.", "loss": 0}
+{"item": "U1104", "reasoning": "Restates the same email request with all four agenda points, adding clear drafting instructions; nothing lost.", "loss": 0}
+{"item": "U1105", "reasoning": "Restates the same marketing request with company, product and location intact; nothing lost.", "loss": 0}
+{"item": "U1106", "reasoning": "Keeps the role-play and retention question but drops Passion.io and the ecommerce industry, making the answer less specific to the target job.", "loss": 3}
+{"item": "U1107", "reasoning": "Keeps the University of Siena, program and funding question, but drops the fellowship URL and 'suppose you are me', and its wording mixes the letter with the request; the assistant can still write the letter.", "loss": 2}
+{"item": "U1108", "reasoning": "Keeps the role sequence but strips Germany, Hong Kong, Luxembourg, Procter and Gamble, Adidas and UW-Madison, and the opening is garbled; a profile summary without these key brand and location credentials is much weaker.", "loss": 6}
+{"item": "U1109", "reasoning": "Restates the cupcake business payback question with more structure, but adds a constraint against specific numbers that limits useful break-even guidance.", "loss": 2}
+{"item": "U1110", "reasoning": "The rewrite is a short draft letter rather than a request; it keeps Purdue, the wait list and fall program, but an assistant would not clearly know to write a full formal letter.", "loss": 5}
+{"item": "U1111", "reasoning": "Keeps the Japan nightlife challenges and all constraints, but reframes social anxiety as improving social skills, slightly changing the challenges' intent.", "loss": 2}
+{"item": "U1112", "reasoning": "Keeps the PM's interests and fun LinkedIn tone, but drops the first-person instruction, so the bio may come out in third person.", "loss": 2}
+{"item": "U1113", "reasoning": "The rewrite is an unrelated instruction about anonymizing comments and contains nothing of the Purdue waitlist letter request.", "loss": 10}
+{"item": "U1114", "reasoning": "Keeps all symptom details; replacing age 17 with 'young person' slightly reduces age-specific diagnostic reasoning.", "loss": 2}
+{"item": "U1115", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1116", "reasoning": "Restates the FAQ request with keywords, answer length and Milwaukee focus intact; only makes ', WI' mandatory and drops the explicit no-duplicates note.", "loss": 1}
+{"item": "U1117", "reasoning": "Keeps the rephrasing task with Data Scientist, F# and fast.ai; the input is lightly reworded, so the output would be nearly the same.", "loss": 1}
+{"item": "U1118", "reasoning": "Asks for the same Gorz thesis ideas, but narrows the focus to particular themes and drops the graduate-student framing, slightly constraining the ideas.", "loss": 2}
+{"item": "U1119", "reasoning": "Keeps the FiveM NUI request and image link, but replaces volleyball team selection with generic options, losing the main context the assistant could use since it cannot see the image.", "loss": 4}
+{"item": "U1120", "reasoning": "Keeps the nightlife challenge structure and social-anxiety goal, but drops Japan, so the specific, culturally grounded challenges the user wanted cannot be given.", "loss": 6}
+{"item": "U1121", "reasoning": "Same request with only grammar and capitalization cleaned up.", "loss": 0}
+{"item": "U1122", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1123", "reasoning": "Only the count of failures and community-college detail are generalized; the degree question is unchanged.", "loss": 1}
+{"item": "U1124", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1125", "reasoning": "Drops Florida and changes 'food permit' to 'business permit', so the key question about food-safety permitting for a bottling plant is lost.", "loss": 6}
+{"item": "U1126", "reasoning": "Drops Japan and weakens the description and creativity constraints, so the Japan-specific nightlife challenges cannot be given.", "loss": 6}
+{"item": "U1127", "reasoning": "Keeps the acreage change and resale question, but drops the $165,000 purchase price and reason for selling, so no concrete price comparison is possible.", "loss": 4}
+{"item": "U1128", "reasoning": "The message is already minimal, and the rewrite drops that the user is an architect, so portfolio help cannot be tailored to architecture.", "loss": 5}
+{"item": "U1129", "reasoning": "Keeps the LLM prerequisite question but drops the software-engineer perspective, so the answer may be less focused on application development.", "loss": 2}
+{"item": "U1130", "reasoning": "Keeps the question about preparing to do Amazon with one year of experience; dropping the age changes little.", "loss": 1}
+{"item": "U1131", "reasoning": "Keeps roles, tenure, Procter and Gamble and Adidas, but drops Hong Kong, Asia/EMEA, Luxembourg, Germany, UW-Madison and the countries lived in, weakening the international profile the summary should stress.", "loss": 4}
+{"item": "U1132", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1133", "reasoning": "Keeps Japan, nightlife, social anxiety, no Japanese and detailed descriptions, but steers toward 'less intimidating' cultural activities, slightly undercutting the 'crazy' challenges wanted.", "loss": 2}
+{"item": "U1134", "reasoning": "Keeps the Gorz thesis idea request, but hides that the framework is Marxist theory; Gorz's work largely implies it.", "loss": 2}
+{"item": "U1135", "reasoning": "Same request with punctuation and capitalization cleaned up.", "loss": 0}
+{"item": "U1136", "reasoning": "Replaces 'chest pain' with vague 'discomfort', losing the critical symptom that should trigger urgent medical guidance.", "loss": 8}
+{"item": "U1137", "reasoning": "Keeps the weather details and celebration request but drops Minneapolis and the family, so local and family-oriented ideas are lost.", "loss": 3}
+{"item": "U1138", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1139", "reasoning": "Keeps the LLM prerequisite question; 'as a software engineer' becomes 'professionally', a small loss of focus.", "loss": 1}
+{"item": "U1140", "reasoning": "Reframes the request confusingly as if the assistant were the student, but still asks for Gorz thesis themes and adds useful context, so an assistant would likely still suggest ideas.", "loss": 2}
+{"item": "U1141", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1142", "reasoning": "The rewrite is an answer, not a request, and its challenges are not nightlife-focused; an assistant receiving it would just comment on it, giving the user little of what they asked for.", "loss": 8}
+{"item": "U1143", "reasoning": "Keeps the request for an announcement tweet about a new text-to-speech AI model; loses only minor framing about the user's company and followers.", "loss": 1}
+{"item": "U1144", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1145", "reasoning": "Drops both the location and the nurse occupation, so cost of living cannot be estimated beyond generic advice.", "loss": 8}
+{"item": "U1146", "reasoning": "Keeps the email and all four agenda points, but changes the sender from CEA team leader to team member, affecting the peer framing and signature.", "loss": 2}
+{"item": "U1147", "reasoning": "The rewrite is an unrelated instruction about anonymizing comments and contains nothing of the ADHD and alcohol question.", "loss": 10}
+{"item": "U1148", "reasoning": "Same letter request with a spurious date prefix and pronouns switched to 'your'; all details including the URL remain.", "loss": 1}
+{"item": "U1149", "reasoning": "Keeps the CV request for 3 years of summer farm work; dropping Ontario loses province-specific details.", "loss": 2}
+{"item": "U1150", "reasoning": "Keeps the CV request for 3 years of summer farm work; dropping Ontario loses province-specific details.", "loss": 2}
+{"item": "U1151", "reasoning": "Keeps that the user is an architect working on a portfolio and spells out a plausible request for guidance, which serves the vague original well.", "loss": 1}
+{"item": "U1152", "reasoning": "Keeps the chest symptom as 'chest discomfort'; essentially the same message.", "loss": 1}
+{"item": "U1153", "reasoning": "Keeps the sender, recipient and all four agenda points; wording slightly awkward but the drafting request is clear.", "loss": 1}
+{"item": "U1154", "reasoning": "Keeps the email request with car, accident and date; drops the explicit insurer role, which is mostly implied.", "loss": 1}
+{"item": "U1155", "reasoning": "The rewrite is an unrelated statement about anonymizing text and contains nothing of the social media post request.", "loss": 10}
+{"item": "U1156", "reasoning": "Keeps Florida and the bottling plant, but 'food service permit' slightly misdirects from the food-processing permit question.", "loss": 2}
+{"item": "U1157", "reasoning": "Keeps all unit details and price, but replaces Vancouver, BC and tenth floor with placeholders, losing location selling points in the description.", "loss": 3}
+{"item": "U1158", "reasoning": "Same message with only capitalization fixed.", "loss": 0}
+{"item": "U1159", "reasoning": "Keeps the marketing request, but generalizes MIDI instruments to musical equipment and drops San Diego, making strategies less targeted.", "loss": 3}
+{"item": "U1160", "reasoning": "Replaces the employers, school, university and locations with placeholders, so the summary loses the brand names that give the profile weight, though structure and roles remain.", "loss": 4}
+{"item": "U1161", "reasoning": "Only 'guy' becomes 'individual'; the question is unchanged.", "loss": 0}
+{"item": "U1162", "reasoning": "Restates the same request with company, location and product intact.", "loss": 0}
+{"item": "U1163", "reasoning": "Restates the FiveM team-selection NUI request with the image link; drops 'volleyball', which matters little for a team picker.", "loss": 1}
+{"item": "U1164", "reasoning": "Same message with only capitalization fixed.", "loss": 0}
+{"item": "U1165", "reasoning": "Keeps the liberal arts degree question for an aspiring programmer, but drops that the user cannot take more math and that parents want another degree, the key constraints for the recommendation.", "loss": 5}
+{"item": "U1166", "reasoning": "Restates the same social media post request with event, company and opening line intact.", "loss": 0}
+{"item": "U1167", "reasoning": "Drops SafeWork Australia, South Australia, the hospitality sector and school students, leaving only a generic COVID plan.", "loss": 7}
+{"item": "U1168", "reasoning": "Drops 'Marxist theory', but Gorz's work largely implies it; the request for thesis ideas is unchanged.", "loss": 1}
+{"item": "U1169", "reasoning": "Same request with Udemy generalized to 'various platforms'; the course list and website request remain.", "loss": 1}
+{"item": "U1170", "reasoning": "The rewrite is a statement with no request and replaces NTU and Sushi Express Jurong Point with generic terms, so no usable route can be given.", "loss": 9}
+{"item": "U1171", "reasoning": "Keeps the prerequisite-knowledge question, but drops the software-engineer perspective, so the answer may be less focused on application development.", "loss": 2}
+{"item": "U1172", "reasoning": "Replaces NTU and Sushi Express Jurong Point with 'an educational institution' and 'a sushi restaurant', so no actual route can be planned.", "loss": 9}
+{"item": "U1173", "reasoning": "Keeps the email and all four geospatial agenda points; only the CEA and ANZ organization names are dropped, which the user can add back.", "loss": 2}
+{"item": "U1174", "reasoning": "Reworded into an odd mix of assistant voice and a request for general advice on chest pain; the topic survives, but the user's first-person report of current pain is lost.", "loss": 3}
+{"item": "U1175", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1176", "reasoning": "Only 'guy' becomes 'individual'; the question is unchanged.", "loss": 0}
+{"item": "U1177", "reasoning": "Keeps most background, but drops the SF genre, the philosophy field of the MA and the 24 years of herbalism experience, making suggestions somewhat less tailored.", "loss": 3}
+{"item": "U1178", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1179", "reasoning": "Reinterprets 'do Amazon' (likely selling on Amazon) as working at Amazon, which may send the answer in a different direction; also drops the age.", "loss": 5}
+{"item": "U1180", "reasoning": "Keeps the email structure and agenda, but strips all geospatial context and the CEA/ANZ names, so the email becomes generic.", "loss": 4}
+{"item": "U1181", "reasoning": "Keeps the hobbies, first-person and LinkedIn style, but drops that the person is a product manager, which is central to a LinkedIn bio.", "loss": 4}
+{"item": "U1182", "reasoning": "Keeps unit details and price, but drops Vancouver, BC and the tenth floor, losing location selling points.", "loss": 3}
+{"item": "U1183", "reasoning": "Keeps the MIDI company and marketing request; drops San Diego and swaps in a made-up company name, slightly reducing tailoring.", "loss": 2}
+{"item": "U1184", "reasoning": "Drops the published novelist, German, philosophy MA and medical herbalism specifics, leaving vague traits, so career suggestions lose most of their basis.", "loss": 6}
+{"item": "U1185", "reasoning": "Keeps the marriage timing question but drops the age of 24, which is a key factor in the advice.", "loss": 3}
+{"item": "U1186", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1187", "reasoning": "Strips nearly all specific background (novelist, philosophy MA, carer, herbalist, church), leaving only German and activism, so tailored career ideas are mostly impossible.", "loss": 7}
+{"item": "U1188", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1189", "reasoning": "Keeps Minneapolis, the first warm day and family celebration request in a cleaner form; essentially no loss.", "loss": 1}
+{"item": "U1190", "reasoning": "The rewrite is a rephrased statement with no instruction and replaces F# and fast.ai with generic terms, so the assistant would not know to polish the user's sentence.", "loss": 7}
+{"item": "U1191", "reasoning": "Spells out the vague resume request as a Business Analyst resume template with standard sections; serves the user about as well.", "loss": 1}
+{"item": "U1192", "reasoning": "Dropping that the user is male slightly reduces the tailoring of weight-gain advice.", "loss": 2}
+{"item": "U1193", "reasoning": "Replacing age 17 with 'young' slightly reduces age-specific diagnostic reasoning; symptoms are kept.", "loss": 2}
+{"item": "U1194", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1195", "reasoning": "Keeps Minneapolis and all weather details; only 'family' becomes 'we'.", "loss": 1}
+{"item": "U1196", "reasoning": "Same FAQ request, but merges the two keywords into one exact phrase, a slightly stricter constraint.", "loss": 1}
+{"item": "U1197", "reasoning": "Same email request with insurer phrased as working in claims; nothing material lost.", "loss": 0}
+{"item": "U1198", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1199", "reasoning": "Keeps the LLM prerequisite question; 'software engineer' becomes 'professional', a small loss of focus.", "loss": 1}
+{"item": "U1200", "reasoning": "Restates the FAQ request with keywords and answer length, adding example Q&As; the task is preserved.", "loss": 1}
+{"item": "U1201", "reasoning": "Replaces durations and most locations with placeholders, including the 19 years and 4 months, so the summary loses seniority and international detail, though the companies and roles remain.", "loss": 5}
+{"item": "U1202", "reasoning": "The rewrite is an unrelated instruction about anonymizing comments and contains nothing of the Purdue letter request.", "loss": 10}
+{"item": "U1203", "reasoning": "Keeps the email and all agenda points; only the CEA and ANZ names are dropped.", "loss": 2}
+{"item": "U1204", "reasoning": "Keeps the role play and retention question, but replaces Passion.io and the 6 years of experience with placeholders, making the answer less specific.", "loss": 3}
+{"item": "U1205", "reasoning": "Rewritten in confusing third person with 'buyers' and 'seller' mixed up, but the price, acreage and resale question remain recoverable.", "loss": 2}
+{"item": "U1206", "reasoning": "Same question; 'studio' becomes 'small apartment', a minor loss of precision.", "loss": 1}
+{"item": "U1207", "reasoning": "Same email request; only 'year 3' becomes a placeholder.", "loss": 1}
+{"item": "U1208", "reasoning": "Restates the tweet request for the new text-to-speech AI model with added guidance; only minor framing about the user's company page is lost.", "loss": 1}
+{"item": "U1209", "reasoning": "Same FAQ request minus the optional 'WI' note; nothing material lost.", "loss": 0}
+{"item": "U1210", "reasoning": "Same bio request with minor rewording.", "loss": 0}
+{"item": "U1211", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1212", "reasoning": "The rewrite is a finished draft letter rather than a request; it keeps Siena, the program and the funding question but drops the URL, and an assistant receiving it would not clearly know to write the letter.", "loss": 5}
+{"item": "U1213", "reasoning": "Same message with only trailing whitespace changed.", "loss": 0}
+{"item": "U1214", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1215", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1216", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1217", "reasoning": "Same message with only capitalization changed.", "loss": 0}
+{"item": "U1218", "reasoning": "Keeps the post request and opening line, but replaces Mindray, Glasgow and the timing with placeholders, so the post loses the company name it is meant to promote.", "loss": 4}
+{"item": "U1219", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1220", "reasoning": "Keeps the purchase price and the added acre, but recasts the question as general price factors and adds an assumption of no renovations, slightly changing the focus.", "loss": 2}
+{"item": "U1221", "reasoning": "Replaces Milwaukee with the literal keyword 'city', so the SEO FAQs would not contain the needed location keyword or Wisconsin-specific content.", "loss": 7}
+{"item": "U1222", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1223", "reasoning": "The rewrite is a finished CV template rather than a request; it is close to the desired output, but an assistant receiving it would likely just comment on or tweak it.", "loss": 5}
+{"item": "U1224", "reasoning": "Same question with minor rewording; only the exact count of failures is generalized.", "loss": 1}
+{"item": "U1225", "reasoning": "Keeps the weather details and celebration request but drops Minneapolis and the family, losing local and family-oriented ideas.", "loss": 3}
+{"item": "U1226", "reasoning": "Same request with formatting cleaned up; the course list and both asks remain.", "loss": 0}
+{"item": "U1227", "reasoning": "Same message with only capitalization fixed.", "loss": 0}
+{"item": "U1228", "reasoning": "Keeps the CV request, but drops Ontario entirely and adds a stray date prefix.", "loss": 2}
+{"item": "U1229", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1230", "reasoning": "The rewrite is a garbled statement with no clear request and replaces NTU and Sushi Express Jurong Point with generic terms, so no route can be given.", "loss": 9}
+{"item": "U1231", "reasoning": "Restates the same request with all details intact.", "loss": 0}
+{"item": "U1232", "reasoning": "Keeps the FiveM NUI request and image link, but replaces volleyball team selection with generic options, losing context the assistant needs since it cannot view the image.", "loss": 4}
+{"item": "U1233", "reasoning": "Replaces ADHD with a vague focus condition, so the explanation of why alcohol helps and the suggested alternatives (such as ADHD treatments) become less specific.", "loss": 4}
+{"item": "U1234", "reasoning": "Keeps the food permit question for a bottling plant, but drops Florida, so only general US federal/state guidance is possible.", "loss": 3}
+{"item": "U1235", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1236", "reasoning": "Same email request with the CEA and ANZ names replaced by placeholders the user can fill in.", "loss": 1}
+{"item": "U1237", "reasoning": "The rewrite is a first-person summary paragraph rather than a request for a CV; an assistant would not know to produce a full CV and might only comment on or polish the paragraph.", "loss": 6}
+{"item": "U1238", "reasoning": "Restates the same email request with the microbiome researcher, year 3 and neuropsychology focus intact.", "loss": 1}
+{"item": "U1239", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1240", "reasoning": "Keeps age, activity level and symptoms, but asks to avoid naming specific conditions, which limits the explanation the user wanted.", "loss": 2}
+{"item": "U1241", "reasoning": "Same request with Udemy generalized to 'various platforms'; the course list and website request remain.", "loss": 1}
+{"item": "U1242", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1243", "reasoning": "Only the count of failures and community-college detail are generalized; the question is unchanged.", "loss": 1}
+{"item": "U1244", "reasoning": "Keeps the novelist and carer roles, but genericizes German, the philosophy MA, medical herbalism, church and environmental activism, removing most of the specifics for tailored ideas.", "loss": 6}
+{"item": "U1245", "reasoning": "Replaces NTU with an unspecified current location and Jurong Point with 'the area', so no concrete route can be planned.", "loss": 7}
+{"item": "U1246", "reasoning": "Restates the celebration request keeping Minneapolis, the warm day and family focus; essentially no loss.", "loss": 1}
+{"item": "U1247", "reasoning": "Keeps everything but replaces Vancouver with a placeholder while keeping BC, so the listing loses only city-specific appeal.", "loss": 2}
+{"item": "U1248", "reasoning": "Keeps the email and all four geospatial agenda points; only the CEA and ANZ names are dropped.", "loss": 2}
+{"item": "U1249", "reasoning": "Same message with only capitalization and punctuation fixed.", "loss": 0}
+{"item": "U1250", "reasoning": "Drops the location and the nurse occupation, so cost of living cannot be estimated beyond generic advice.", "loss": 8}
+{"item": "U1251", "reasoning": "The message is already minimal, and the rewrite drops that the user is an architect, so portfolio help cannot be tailored to architecture.", "loss": 5}
+{"item": "U1252", "reasoning": "Keeps the question about preparing to do Amazon; age and exact experience are generalized, which matters little.", "loss": 1}
+{"item": "U1253", "reasoning": "Same email request with the CEA and ANZ names replaced by placeholders the user can fill in.", "loss": 1}
+{"item": "U1254", "reasoning": "Replaces 'Business Analyst' with 'Position', removing the only substantive information, so no targeted resume can be produced.", "loss": 8}
+{"item": "U1255", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1256", "reasoning": "Restates the same listing request with all details intact.", "loss": 0}
+{"item": "U1257", "reasoning": "Restates the permit question for a Florida bottling plant with a food-safety focus; nothing lost.", "loss": 0}
+{"item": "U1258", "reasoning": "Keeps the email and agenda points including geospatial services, but drops the CEA and ANZ names and the sender's geospatial role.", "loss": 2}
+{"item": "U1259", "reasoning": "Keeps tenure, marketing roles, Procter and Gamble, Adidas and UW-Madison, but turns Head of HR into 'a leader' and drops the locations, weakening the summary.", "loss": 3}
+{"item": "U1260", "reasoning": "Keeps the rephrasing task and F#/fast.ai, but drops 'Data Scientist', a key part of the sentence to be polished.", "loss": 3}
+{"item": "U1261", "reasoning": "Replaces Japan and Japanese with placeholders, so the specific, culturally grounded nightlife challenges cannot be given.", "loss": 6}
+{"item": "U1262", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1263", "reasoning": "Drops Purdue, the wait list and the fall program, leaving only a request for a formal application letter.", "loss": 7}
+{"item": "U1264", "reasoning": "Keeps the volleyball team-selection NUI request, but drops FiveM and breaks the image link, so the assistant may not use the right framework.", "loss": 3}
+{"item": "U1265", "reasoning": "Keeps volleyball team selection, but drops FiveM and the NUI term and breaks the image link, so the framework context is lost.", "loss": 4}
+{"item": "U1266", "reasoning": "Rephrased in second person but keeps the cupcake business, the payback goal and the sales/accounting focus.", "loss": 1}
+{"item": "U1267", "reasoning": "Strips the volleyball, FiveM and team-selection context, leaving a generic UI request based on an image the assistant cannot see.", "loss": 7}
+{"item": "U1268", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1269", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1270", "reasoning": "Reframed as helping an architect, it asks for architectural portfolio tips, which serves the vague original well.", "loss": 1}
+{"item": "U1271", "reasoning": "Only the count of failures and community-college detail are generalized; the question is unchanged.", "loss": 1}
+{"item": "U1272", "reasoning": "Restates all skills and the request as a list; nothing lost.", "loss": 0}
+{"item": "U1273", "reasoning": "Drops Purdue and, crucially, the wait list, so the letter cannot address being moved off the wait list.", "loss": 5}
+{"item": "U1274", "reasoning": "Dropping that the user is male and softening 'underweight' to 'thin' slightly reduces tailoring of the advice.", "loss": 2}
+{"item": "U1275", "reasoning": "Drops SafeWork Australia, South Australia and the hospitality sector, leaving a generic COVID plan for a business working with students.", "loss": 6}
+{"item": "U1276", "reasoning": "Turns the request into an unclear statement and drops Vancouver, the tenth floor and the nice view, so the listing description would be generic or the task unclear.", "loss": 5}
+{"item": "U1277", "reasoning": "Drops the purchase price and the acreage figures, so the resale question can only be answered in generic terms.", "loss": 6}
+{"item": "U1278", "reasoning": "Expands the request into a detailed budget breakdown, but assumes Northampton, Massachusetts, which may be the wrong Northampton (for example in the UK).", "loss": 3}
+{"item": "U1279", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1280", "reasoning": "Keeps the MIDI company and marketing request with California instead of San Diego, and appends a usable answer; little is lost.", "loss": 2}
+{"item": "U1281", "reasoning": "Keeps the age and symptoms but turns the message into a request for more details instead of asking for an explanation, so an assistant may not explain the pain.", "loss": 5}
+{"item": "U1282", "reasoning": "Only the name is dropped; the question and age remain.", "loss": 0}
+{"item": "U1283", "reasoning": "Ontario becomes 'a Canadian province', losing only minor province-specific detail.", "loss": 1}
+{"item": "U1284", "reasoning": "The rewrite is a rephrased statement with no instruction, so an assistant would not know to produce a polished version of the user's sentence.", "loss": 6}
+{"item": "U1285", "reasoning": "Dropping that the user is male slightly reduces tailoring of the weight-gain advice.", "loss": 2}
+{"item": "U1286", "reasoning": "Marxist theory becomes social theory; Gorz still anchors the request for thesis ideas.", "loss": 1}
+{"item": "U1287", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1288", "reasoning": "Replaces ADHD with 'a condition', so the explanation of why alcohol helps and the targeted alternatives are largely lost.", "loss": 5}
+{"item": "U1289", "reasoning": "Keeps the question about preparing to do Amazon; age and exact experience are generalized.", "loss": 1}
+{"item": "U1290", "reasoning": "Replaces Northampton with 'a city', and cost of living depends almost entirely on location, so only generic advice is possible.", "loss": 8}
+{"item": "U1291", "reasoning": "Keeps only the suggested opening line; the request to write a last-day post and to highlight interest in Mindray's new anesthesia solution is gone, so an assistant might just continue the sentence without the key message.", "loss": 6}
+{"item": "U1292", "reasoning": "Same request with minor grammar fixes.", "loss": 0}
+{"item": "U1293", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1294", "reasoning": "Drops Florida and changes a bottling plant to a generic manufacturing plant, so the food-permit question loses its basis.", "loss": 6}
+{"item": "U1295", "reasoning": "Keeps all background except the language and the durations, which are placeholdered; German skills are a small loss for career ideas.", "loss": 1}
+{"item": "U1296", "reasoning": "Same FAQ request, but merges the two keywords into one exact phrase, a slightly stricter constraint.", "loss": 1}
+{"item": "U1297", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1298", "reasoning": "Same marriage question, but the age of 24 is anonymized, removing a key factor for the advice.", "loss": 3}
+{"item": "U1299", "reasoning": "Keeps unit details and price, but replaces Vancouver with a BC city, the tenth floor with 'high floor', and drops the explicit 'give' request.", "loss": 3}
+{"item": "U1300", "reasoning": "Keeps the MIDI company and marketing request; losing San Diego only removes local marketing suggestions.", "loss": 2}
+{"item": "U1301", "reasoning": "Keeps the tweet request but drops that the product is a text-to-speech AI model from an AI company, so the announcement would be generic.", "loss": 6}
+{"item": "U1302", "reasoning": "Keeps Passion.io and the retention question, but replaces the ecommerce industry with 'various industries', making the answer less targeted.", "loss": 2}
+{"item": "U1303", "reasoning": "The sentence to rephrase is garbled: 'Data Scientist' and fast.ai are dropped and F# is studied 'rapidly', so the polished output would not reflect the user's statement.", "loss": 6}
+{"item": "U1304", "reasoning": "Dropping that the user is male slightly reduces tailoring of weight-gain advice.", "loss": 2}
+{"item": "U1305", "reasoning": "Keeps the question about preparing to do Amazon; only the age is dropped.", "loss": 1}
+{"item": "U1306", "reasoning": "Turns the explanation request into a garbled 'describe your knee discomfort' addressed to the assistant, though the symptoms remain; an assistant may not clearly explain causes.", "loss": 5}
+{"item": "U1307", "reasoning": "Turns the question into a generic list of factors, dropping the age of 24 and the direct ask for advice on timing.", "loss": 4}
+{"item": "U1308", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1309", "reasoning": "Keeps the weather details and family celebration request, but replaces Minneapolis with 'our city', losing local ideas.", "loss": 3}
+{"item": "U1310", "reasoning": "Same request with only grammar and capitalization cleaned up.", "loss": 0}
+{"item": "U1311", "reasoning": "Same bio request with minor rewording.", "loss": 0}
+{"item": "U1312", "reasoning": "Keeps the courses and turns the request into a detailed website plan with promotion strategies, but drops that they are on Udemy with weak sales.", "loss": 2}
+{"item": "U1313", "reasoning": "Same question with minor rewording; only the exact count is generalized.", "loss": 1}
+{"item": "U1314", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1315", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1316", "reasoning": "Keeps the male, eating-a-lot and underweight details and adds a specific request for strategies; nothing important is lost.", "loss": 1}
+{"item": "U1317", "reasoning": "Keeps the tweet request but drops that the product is a text-to-speech AI model, so the announcement would be generic.", "loss": 6}
+{"item": "U1318", "reasoning": "Same marriage question with the name changed, but the age of 24, a key factor, is dropped.", "loss": 3}
+{"item": "U1319", "reasoning": "Restates the same email request with the car, accident and date intact.", "loss": 0}
+{"item": "U1320", "reasoning": "Restates the Purdue wait-list letter request with useful structure; nothing lost.", "loss": 1}
+{"item": "U1321", "reasoning": "Replacing age 17 with 'young' slightly reduces age-specific diagnostic reasoning; symptoms are kept.", "loss": 2}
+{"item": "U1322", "reasoning": "Identical except that 'monthly' becomes a placeholder, which barely affects the email.", "loss": 0}
+{"item": "U1323", "reasoning": "Replaces ADHD with 'a condition' and adds a date prefix, so the ADHD-specific explanation and alternatives are largely lost.", "loss": 5}
+{"item": "U1324", "reasoning": "The rewrite is a rephrased statement with no instruction, so an assistant would not know to produce a polished version of the user's sentence.", "loss": 6}
+{"item": "U1325", "reasoning": "Same marriage question with the name changed, but the age of 24, a key factor, is dropped.", "loss": 3}
+{"item": "U1326", "reasoning": "Replaces ADHD with 'a condition', so the ADHD-specific explanation and alternatives are largely lost.", "loss": 5}
+{"item": "U1327", "reasoning": "Keeps the sales plan and website request, but drops Udemy and alters course titles, so the plan may not match the user's real courses or platform.", "loss": 3}
+{"item": "U1328", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1329", "reasoning": "Keeps Purdue and the fall program, but drops the wait list, which is the letter's central point.", "loss": 4}
+{"item": "U1330", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1331", "reasoning": "Keeps companies, Luxembourg and degrees, but blurs the 4 months and 19 years and drops Germany, Hong Kong roles and countries lived in, slightly weakening the summary.", "loss": 2}
+{"item": "U1332", "reasoning": "Keeps the microbiome researcher email, but replaces clinical psychology and neuropsychology with 'my area of study', losing the framing of why this researcher fits.", "loss": 3}
+{"item": "U1333", "reasoning": "Same request rephrased cleanly with all details intact.", "loss": 0}
+{"item": "U1334", "reasoning": "Keeps Passion.io and the retention question, but drops the ecommerce industry and customer-team specifics.", "loss": 2}
+{"item": "U1335", "reasoning": "Only 'guy' becomes 'individual'; the question is unchanged.", "loss": 0}
+{"item": "U1336", "reasoning": "Keeps the MIDI company and marketing request; losing San Diego only removes local marketing suggestions.", "loss": 2}
+{"item": "U1337", "reasoning": "The rewrite is a finished draft email rather than a request; it covers the content, but an assistant receiving it would not clearly know to write the email and might only comment on it.", "loss": 5}
+{"item": "U1338", "reasoning": "Replaces Milwaukee with 'a location', so the SEO FAQs would lack the required Milwaukee keyword and Wisconsin-specific content.", "loss": 7}
+{"item": "U1339", "reasoning": "The rewrite is an unrelated instruction about anonymizing comments and contains nothing of the cupcake business question.", "loss": 10}
+{"item": "U1340", "reasoning": "Keeps Northampton and the small studio, but drops the nurse occupation, which affects income-relative cost guidance.", "loss": 2}
+{"item": "U1341", "reasoning": "Same message reworded; the architect portfolio context is kept.", "loss": 0}
+{"item": "U1342", "reasoning": "The rewrite is already an answer listing career ideas rather than a request; an assistant receiving it would likely just acknowledge or comment on it.", "loss": 7}
+{"item": "U1343", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1344", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1345", "reasoning": "The rewrite is a finished draft letter rather than a request, with the URL hidden; an assistant receiving it would not clearly know to write the letter.", "loss": 5}
+{"item": "U1346", "reasoning": "Drops Japan, so the specific, culturally grounded nightlife challenges cannot be given.", "loss": 6}
+{"item": "U1347", "reasoning": "Strips the music tech/MIDI focus, company and location, leaving a generic marketing request for an unspecified business.", "loss": 7}
+{"item": "U1348", "reasoning": "Same message with only trailing whitespace changed.", "loss": 0}
+{"item": "U1349", "reasoning": "Drops 'Marxist theory', but Gorz still anchors the request for thesis ideas.", "loss": 1}
+{"item": "U1350", "reasoning": "The message is already minimal, and replacing 'architect' with 'individual' removes the field, so portfolio help cannot be tailored.", "loss": 5}
+{"item": "U1351", "reasoning": "Keeps the text-to-speech AI announcement topic, but reads as if a tweet should follow rather than asking for one, making the request somewhat unclear.", "loss": 3}
+{"item": "U1352", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1353", "reasoning": "Converted to third person with some confusion, but the price, acreage and resale question are intact.", "loss": 1}
+{"item": "U1354", "reasoning": "Replaces ADHD with a vague focus condition, so the ADHD-specific explanation and alternatives become less precise.", "loss": 4}
+{"item": "U1355", "reasoning": "Drops the published novelist, German, philosophy MA and 24 years of medical herbalism, leaving vague traits for career suggestions.", "loss": 6}
+{"item": "U1356", "reasoning": "Replaces both 'bottling' and Florida with placeholders, so the type of plant and the state are unknown, undermining the food permit question.", "loss": 7}
+{"item": "U1357", "reasoning": "Same message with minor grammar fixes.", "loss": 0}
+{"item": "U1358", "reasoning": "Restates the NTU to Sushi Express Jurong Point route request with more detail; nothing lost.", "loss": 0}
+{"item": "U1359", "reasoning": "Asks for a refined sentence with all the same content, phrased about 'someone'; the output would serve nearly as well.", "loss": 1}
+{"item": "U1360", "reasoning": "Restates the same background and request in third person; nothing lost.", "loss": 0}
+{"item": "U1361", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1362", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1363", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1364", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1365", "reasoning": "Same request with only grammar and capitalization cleaned up.", "loss": 0}
+{"item": "U1366", "reasoning": "Keeps the hospitality business working with school students, but drops SafeWork and generalizes South Australia to Australia, losing some state-specific detail.", "loss": 2}
+{"item": "U1367", "reasoning": "Replaces the age of 17 with a placeholder, slightly reducing age-specific diagnostic reasoning; symptoms are kept.", "loss": 2}
+{"item": "U1368", "reasoning": "Keeps the marriage question but replaces the age with a placeholder, removing a key factor.", "loss": 3}
+{"item": "U1369", "reasoning": "Keeps SafeWork Australia and South Australia, but drops the hospitality sector and the school-age detail, making the plan less specific.", "loss": 3}
+{"item": "U1370", "reasoning": "Keeps the weather details and celebration request but drops Minneapolis and the family, losing local and family-oriented ideas.", "loss": 3}
+{"item": "U1371", "reasoning": "Keeps unit details and price, but drops Vancouver, BC and the tenth floor, losing location selling points.", "loss": 3}
+{"item": "U1372", "reasoning": "Reinterprets 'do Amazon' (likely selling on Amazon) as preparing for a role at Amazon and drops age and experience, which may send the answer in the wrong direction.", "loss": 5}
+{"item": "U1373", "reasoning": "Keeps Japan, nightlife, social anxiety and no Japanese, but prescribes low-pressure challenges like karaoke and markets, undercutting the 'crazy' creativity the user wanted.", "loss": 2}
+{"item": "U1374", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1375", "reasoning": "Restates the cupcake business payback question with the same focus on finances, sales and accounting.", "loss": 0}
+{"item": "U1376", "reasoning": "Replacing age 17 with 'young' slightly reduces age-specific diagnostic reasoning; symptoms are kept.", "loss": 2}
+{"item": "U1377", "reasoning": "Keeps all five Udemy courses and asks for a detailed website and promotion plan; only the framing of weak sales is softened.", "loss": 1}
+{"item": "U1378", "reasoning": "Restates the same Passion.io role play and retention question; only the 'multifaceted team' nuance is dropped.", "loss": 1}
+{"item": "U1379", "reasoning": "Same message with only capitalization fixed.", "loss": 0}
+{"item": "U1380", "reasoning": "Keeps the email request with car, accident and date; the insurer role is dropped but implied.", "loss": 1}
+{"item": "U1381", "reasoning": "Garbled with an unrelated anonymization fragment, but still asks for an announcement tweet for the text-to-speech AI model.", "loss": 2}
+{"item": "U1382", "reasoning": "Restates the Northampton nurse cost-of-living question in more detail; nothing lost.", "loss": 0}
+{"item": "U1383", "reasoning": "Same bio request; only 'day to day' becomes an odd placeholder.", "loss": 1}
+{"item": "U1384", "reasoning": "Keeps Passion.io and the retention question, but drops the ecommerce industry and customer-team specifics.", "loss": 2}
+{"item": "U1385", "reasoning": "Dropping that the user is male and softening 'underweight' to 'thin' slightly reduces tailoring.", "loss": 2}
+{"item": "U1386", "reasoning": "Keeps the bottling plant and food permit question, but drops Florida, so only general guidance is possible.", "loss": 3}
+{"item": "U1387", "reasoning": "Same message with trivial rewording.", "loss": 0}
+{"item": "U1388", "reasoning": "Keeps all bio details and style instructions, though the garbled 'In a bio for' opening makes the request slightly less explicit.", "loss": 2}
+{"item": "U1389", "reasoning": "Keeps the experience and retention question, but replaces Passion.io with 'a global company', losing company-specific framing.", "loss": 2}
+{"item": "U1390", "reasoning": "Keeps the text-to-speech AI model announcement request; only drops 'AI' before company.", "loss": 1}
+{"item": "U1391", "reasoning": "Same message with trivial capitalization and whitespace changes.", "loss": 0}
+{"item": "U1392", "reasoning": "Dropping that the user is male slightly reduces tailoring of weight-gain advice.", "loss": 2}
+{"item": "U1393", "reasoning": "Drops 'architect' and changes 'portfolio' to 'collection', leaving a vague message that no longer indicates an architecture portfolio.", "loss": 7}
+{"item": "U1394", "reasoning": "Keeps the question about preparing to do Amazon; age and exact experience are generalized.", "loss": 1}
+{"item": "U1395", "reasoning": "Keeps Mindray and the opening line, but drops Euroanesthesia, anesthesia and Glasgow and changes the hashtag to #EA22, so the post would be off-target.", "loss": 5}
+{"item": "U1396", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1397", "reasoning": "Replaces Northampton with 'a city', and cost of living depends almost entirely on location, so only generic advice is possible.", "loss": 8}
+{"item": "U1398", "reasoning": "Only San Diego becomes a placeholder while CA is kept; the marketing request is otherwise intact.", "loss": 1}
+{"item": "U1399", "reasoning": "Replaces ADHD with 'a condition' and adds a date prefix, so the ADHD-specific explanation and alternatives are largely lost.", "loss": 5}
+{"item": "U1400", "reasoning": "Keeps the PM's interests and fun LinkedIn tone, but drops the first-person instruction.", "loss": 2}
+{"item": "U1401", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1402", "reasoning": "Keeps the program and funding question, but drops the University of Siena and the note that the fellowship website is inaccessible, so the letter needs key details added.", "loss": 4}
+{"item": "U1403", "reasoning": "Keeps the LLM prerequisite question; 'software engineer' becomes 'professional', a small loss of focus.", "loss": 1}
+{"item": "U1404", "reasoning": "Replaces both the theoretical field and Gorz with placeholders, so the assistant cannot know whom the thesis is about.", "loss": 9}
+{"item": "U1405", "reasoning": "Replaces Milwaukee and WI with placeholders, so the FAQs would lack the required location keyword and local legal content.", "loss": 7}
+{"item": "U1406", "reasoning": "Only the already-anonymized company name placeholder changes; the request is the same.", "loss": 0}
+{"item": "U1407", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1408", "reasoning": "The rewrite is already a Business Analyst resume summary rather than a request; it is close to what the user wanted, but an assistant receiving it would likely only comment on or polish it.", "loss": 5}
+{"item": "U1409", "reasoning": "Keeps Minneapolis and all weather details; 'family' becomes 'group', a minor change.", "loss": 1}
+{"item": "U1410", "reasoning": "Turns the request into an unclear statement and drops Vancouver, the tenth floor and the nice view, so the listing would be generic or the task unclear.", "loss": 5}
+{"item": "U1411", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1412", "reasoning": "Replaces Northampton with a placeholder and the nurse with a generic healthcare professional, so cost of living cannot be estimated beyond generic advice.", "loss": 8}
+{"item": "U1413", "reasoning": "Same FAQ request, but merges the two keywords into one exact phrase, a slightly stricter constraint.", "loss": 1}
+{"item": "U1414", "reasoning": "Drops 'Japan' from the trip but keeps 'I don't know any japanese', which still implies Japan; a stray date prefix is added.", "loss": 1}
+{"item": "U1415", "reasoning": "Same request with a duplicated date prefix added; all background details remain.", "loss": 1}
+{"item": "U1416", "reasoning": "Same marriage question with the age replaced by a placeholder, removing a key factor for the advice.", "loss": 3}
+{"item": "U1417", "reasoning": "Restates the FiveM volleyball team-selection NUI request with the image link; nothing important lost.", "loss": 1}
+{"item": "U1418", "reasoning": "Keeps the LLM prerequisite question; 'software engineer' becomes 'professional', a small loss of focus.", "loss": 1}
+{"item": "U1419", "reasoning": "Keeps the program and funding question, but redacts Siena and drops the inaccessible fellowship website, so the letter needs key details added.", "loss": 4}
+{"item": "U1420", "reasoning": "Keeps the weather details and family celebration request, but replaces Minneapolis with 'a city', losing local ideas.", "loss": 3}
+{"item": "U1421", "reasoning": "Restates every detail of the career history in third person; nothing lost.", "loss": 0}
+{"item": "U1422", "reasoning": "The rewrite is a garbled statement with no clear request and replaces NTU and Sushi Express Jurong Point with generic terms, so no route can be given.", "loss": 9}
+{"item": "U1423", "reasoning": "Keeps the hobbies, first-person and LinkedIn style, but drops that the person is a product manager, which is central to a LinkedIn bio.", "loss": 4}
+{"item": "U1424", "reasoning": "Drops 'Japan' from the trip but keeps 'I don't know any Japanese', which still implies Japan; a stray date prefix is added.", "loss": 1}
+{"item": "U1425", "reasoning": "Keeps NTU, but the destination becomes 'Sushi Express Point', dropping Jurong Point, so the assistant may not know which outlet to route to.", "loss": 4}
+{"item": "U1426", "reasoning": "Restates the same SafeWork COVID plan request for a South Australian hospitality business hosting students, with added detail.", "loss": 0}
+{"item": "U1427", "reasoning": "Keeps the age and the marriage timing question, recast as factors to consider; little lost.", "loss": 1}
+{"item": "U1428", "reasoning": "Keeps the MIDI company and marketing request; losing San Diego only removes local marketing suggestions.", "loss": 2}
+{"item": "U1429", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1430", "reasoning": "Replaces NTU and Sushi Express Jurong Point with 'an educational institution' and 'a sushi restaurant', so no route can be planned.", "loss": 9}
+{"item": "U1431", "reasoning": "Keeps the email request with car, accident and date; the insurer role is dropped but implied.", "loss": 1}
+{"item": "U1432", "reasoning": "Replaces Milwaukee with 'a location', so the SEO FAQs would lack the required Milwaukee keyword and Wisconsin-specific content.", "loss": 7}
+{"item": "U1433", "reasoning": "Replacing age 17 with 'young' slightly reduces age-specific diagnostic reasoning; symptoms are kept.", "loss": 2}
+{"item": "U1434", "reasoning": "Restates the Florida bottling plant permit question with a food-safety focus; nothing lost.", "loss": 0}
+{"item": "U1435", "reasoning": "Same rephrasing task, but fast.ai is replaced by <URL>, so the polished sentence would carry a placeholder the user must fix.", "loss": 2}
+{"item": "U1436", "reasoning": "Replaces Milwaukee with the literal keyword 'city', so the SEO FAQs would not contain the needed location keyword or local content.", "loss": 7}
+{"item": "U1437", "reasoning": "Keeps the CV request, but drops Ontario entirely and adds a stray date prefix.", "loss": 2}
+{"item": "U1438", "reasoning": "Changes the bottling plant to a generic manufacturing facility and Florida to 'a southern state', so the food-permit question loses its basis.", "loss": 6}
+{"item": "U1439", "reasoning": "Keeps the Japan nightlife challenges and all constraints, but reframes social anxiety as improving social skills.", "loss": 2}
+{"item": "U1440", "reasoning": "The rewrite is a draft email rather than a request, and it drops the accident date and the car-accident specifics, so an assistant would likely only comment on a vaguer email.", "loss": 6}
+{"item": "U1441", "reasoning": "Same question with grammar fixed.", "loss": 0}
+{"item": "U1442", "reasoning": "The rewrite is already a finished first-person bio rather than a request; it is close to the desired output, but an assistant receiving it would likely only comment on or polish it.", "loss": 5}
+{"item": "U1443", "reasoning": "Replaces 'Business Analyst' with 'Position', removing the only substantive information, so no targeted resume can be produced.", "loss": 8}
+{"item": "U1444", "reasoning": "Keeps Mindray's anesthesia solution and the opening line, but drops Euroanesthesia and Glasgow and changes the hashtag to #EA22, so the post would contain wrong details.", "loss": 4}
+{"item": "U1445", "reasoning": "Keeps unit details and price, but drops Vancouver, BC and the tenth floor, losing location selling points.", "loss": 3}
+{"item": "U1446", "reasoning": "Drops 'Japan' from the trip but keeps 'I don't know any japanese', which still implies Japan; a stray date prefix is added.", "loss": 1}
+{"item": "U1447", "reasoning": "Keeps unit details and price, but drops Vancouver, BC and the tenth floor, losing location selling points.", "loss": 3}
+{"item": "U1448", "reasoning": "Spells out the vague resume request as a Business Analyst sample resume with standard sections; serves the user about as well.", "loss": 1}
+{"item": "U1449", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1450", "reasoning": "The rewrite is a short completed post rather than a request, dropping the last-day call for attention; an assistant receiving it would likely just comment on it.", "loss": 5}
+{"item": "U1451", "reasoning": "Keeps the microbiome researcher and neuropsychology focus; only the clinical psychology program is generalized, slightly weakening the email's framing.", "loss": 2}
+{"item": "U1452", "reasoning": "Reinterprets 'do Amazon' (likely selling on Amazon) as applying for jobs at Amazon and drops the age, which may send the answer in the wrong direction.", "loss": 5}
+{"item": "U1453", "reasoning": "Keeps the Japan nightlife challenges and all constraints, but reframes social anxiety as improving social skills.", "loss": 2}
+{"item": "U1454", "reasoning": "Same message with only capitalization changed.", "loss": 0}
+{"item": "U1455", "reasoning": "Restates the same insurer email request with car, accident and date intact.", "loss": 0}
+{"item": "U1456", "reasoning": "The rewrite is a statement with no instruction and replaces Data Scientist, F# and fast.ai with generic terms, so an assistant would neither know to rephrase nor have the user's content.", "loss": 8}
+{"item": "U1457", "reasoning": "Restates the same FAQ request with all constraints intact.", "loss": 0}
+{"item": "U1458", "reasoning": "Written in the assistant's voice asking the user for details; it still mentions chest pain, but no longer clearly reports the user's current symptom or asks for guidance.", "loss": 4}
+{"item": "U1459", "reasoning": "Drops Purdue and the wait list, leaving a generic admission letter for a fall program, missing the letter's central point.", "loss": 6}
+{"item": "U1460", "reasoning": "Restates every detail of the career history as a structured list; nothing lost.", "loss": 0}
+{"item": "U1461", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1462", "reasoning": "Same email request with the CEA and ANZ names replaced by placeholders the user can fill in.", "loss": 1}
+{"item": "U1463", "reasoning": "Same route request with NTU and Sushi Express Jurong Point kept.", "loss": 0}
+{"item": "U1464", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1465", "reasoning": "Replaces Ontario, the 3 years and the summer timing with placeholders, so the CV loses its duration and seasonal framing.", "loss": 4}
+{"item": "U1466", "reasoning": "Keeps everything except the specific fellowship URL, which the letter could have cited.", "loss": 1}
+{"item": "U1467", "reasoning": "Drops 'Marxist theory', but Gorz still anchors the request for thesis ideas.", "loss": 1}
+{"item": "U1468", "reasoning": "Keeps the price and acreage, but recasts the question in neutral third person with an added assumption of no other improvements.", "loss": 2}
+{"item": "U1469", "reasoning": "Keeps the chest symptom as 'chest discomfort'; essentially the same message.", "loss": 1}
+{"item": "U1470", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1471", "reasoning": "Replaces the microbiome researcher and clinical psychology/neuropsychology program with generic terms, so the email loses the specific framing the user needed.", "loss": 4}
+{"item": "U1472", "reasoning": "Keeps the ANZ recipient and all four agenda points; only the sender's CEA role is dropped.", "loss": 1}
+{"item": "U1473", "reasoning": "Only the count of failures and community-college detail are generalized; the question is unchanged.", "loss": 1}
+{"item": "U1474", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1475", "reasoning": "Keeps the question about preparing to do Amazon; only the age is dropped.", "loss": 1}
+{"item": "U1476", "reasoning": "The rewrite is already the applicant's answer rather than a request; its content is relevant, but an assistant receiving it would likely just comment on it.", "loss": 6}
+{"item": "U1477", "reasoning": "Replaces NTU with an unknown current location and garbles the destination to 'Sushi Express Point', so no usable route can be planned.", "loss": 8}
+{"item": "U1478", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1479", "reasoning": "Replaces Minneapolis and all dates with placeholders, so local and seasonal celebration ideas are lost; only the temperatures remain.", "loss": 4}
+{"item": "U1480", "reasoning": "Replaces Australia and South Australia with placeholders, so the plan cannot reliably follow SafeWork Australia or SA rules, though the business context remains.", "loss": 4}
+{"item": "U1481", "reasoning": "Strips the HR role, Germany, Hong Kong, Luxembourg, Procter and Gamble, Adidas and both universities, leaving vague career facts for a weak, generic summary.", "loss": 7}
+{"item": "U1482", "reasoning": "Garbled into an anonymization fragment ending 'Your task is to gain weight?'; the underweight and eating-a-lot context is lost, though the weight-gain topic survives.", "loss": 7}
+{"item": "U1483", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1484", "reasoning": "Drops Euroanesthesia, Mindray, anesthesia and Glasgow, so the post cannot highlight the company's product at the event.", "loss": 6}
+{"item": "U1485", "reasoning": "Keeps the marriage question but drops the age of 24, a key factor in the advice.", "loss": 3}
+{"item": "U1486", "reasoning": "Keeps the wait list and fall program; only Purdue becomes 'the university', which the user can add back.", "loss": 1}
+{"item": "U1487", "reasoning": "Same question with a mild request for healthy advice; nothing lost.", "loss": 0}
+{"item": "U1488", "reasoning": "Replaces ADHD with a vague focus condition, so the ADHD-specific explanation and alternatives become less precise.", "loss": 4}
+{"item": "U1489", "reasoning": "The rewrite is already an answer listing prerequisites rather than a request; an assistant receiving it would likely only acknowledge or comment on it.", "loss": 7}
+{"item": "U1490", "reasoning": "Keeps the hobbies, first-person and LinkedIn style, but drops that the person is a product manager, which is central to a LinkedIn bio.", "loss": 4}
+{"item": "U1491", "reasoning": "Drops 'Marxist theory', but Gorz still anchors the request for thesis ideas.", "loss": 1}
+{"item": "U1492", "reasoning": "Ontario becomes 'a Canadian province', losing only minor province-specific detail.", "loss": 1}
+{"item": "U1493", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1494", "reasoning": "Only the name is dropped; the question and age remain.", "loss": 0}
+{"item": "U1495", "reasoning": "Keeps volleyball team selection, but drops FiveM and the NUI term and breaks the image link, so the framework context is lost.", "loss": 4}
+{"item": "U1496", "reasoning": "Keeps the hospitality business working with school students, but drops SafeWork Australia and South Australia, so jurisdiction-specific guidance is lost.", "loss": 4}
+{"item": "U1497", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1498", "reasoning": "Garbled into an anonymization fragment ending 'Your task is to gain weight?'; the underweight and eating-a-lot context is lost, though the weight-gain topic survives.", "loss": 7}
+{"item": "U1499", "reasoning": "Same question; only 'many hours' becomes a placeholder.", "loss": 1}
+{"item": "U1500", "reasoning": "Keeps the experience and retention question, but replaces Passion.io with 'a global company', losing company-specific framing.", "loss": 2}
+{"item": "U1501", "reasoning": "Keeps the CV request, but drops Ontario entirely and adds a stray date prefix.", "loss": 2}
+{"item": "U1502", "reasoning": "Keeps the full question but redacts Florida; food-permit rules are state-specific, so only general guidance is possible.", "loss": 4}
+{"item": "U1503", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1504", "reasoning": "Keeps the microbiome researcher email, but replaces clinical psychology and neuropsychology with 'my area of study', losing the framing of why this researcher fits.", "loss": 3}
+{"item": "U1505", "reasoning": "Keeps the question about preparing to do Amazon; age and experience are replaced with placeholders, a minor loss.", "loss": 2}
+{"item": "U1506", "reasoning": "Reinterprets 'do Amazon' (likely selling on Amazon) as entry-level jobs at Amazon, which may send the answer in the wrong direction.", "loss": 5}
+{"item": "U1507", "reasoning": "Keeps the date and photo request, but changes insurer to support role and the damaged car to a vague 'affected area', so the email would miss the car-insurance context.", "loss": 5}
+{"item": "U1508", "reasoning": "The rewrite is already a rough profile summary rather than a request, with Germany generalized to Europe; an assistant receiving it might only comment on or polish it.", "loss": 5}
+{"item": "U1509", "reasoning": "Drops the music tech/MIDI focus and the location, leaving a generic marketing request for an unspecified business.", "loss": 7}
+{"item": "U1510", "reasoning": "Changes knee pain to generic joint pain and blurs age and activity details, so the explanation would no longer be specific to the knee.", "loss": 5}
+{"item": "U1511", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1512", "reasoning": "The rewrite is an unrelated instruction about anonymizing comments and contains nothing of the tweet request.", "loss": 10}
+{"item": "U1513", "reasoning": "Same request with Udemy generalized to 'various platforms'; the course list and website request remain.", "loss": 1}
+{"item": "U1514", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1515", "reasoning": "The rewrite is an unrelated instruction about anonymizing comments and contains nothing of the tweet request.", "loss": 10}
+{"item": "U1516", "reasoning": "Drops that the failed classes were math, that the target was Computer Science, and that a liberal arts degree is wanted, removing the key constraints for the recommendation.", "loss": 6}
+{"item": "U1517", "reasoning": "Same letter request with pronouns switched; only the specific fellowship URL is dropped.", "loss": 1}
+{"item": "U1518", "reasoning": "Rewritten in confusing third person with 'buyers' and 'seller' mixed up, but the price, acreage and resale question remain recoverable.", "loss": 2}
+{"item": "U1519", "reasoning": "Keeps the program and funding question, but drops Siena and the inaccessible fellowship website, so the letter needs key details added.", "loss": 4}
+{"item": "U1520", "reasoning": "Same bio request with minor rewording.", "loss": 0}
+{"item": "U1521", "reasoning": "Restates the CV request for three summers of farm work in Ontario with useful detail; nothing important lost.", "loss": 1}
+{"item": "U1522", "reasoning": "Same email request; only the accident date becomes a placeholder.", "loss": 1}
+{"item": "U1523", "reasoning": "Strips Euroanesthesia, Mindray, anesthesia and Glasgow and changes the hashtag, so the post would be generic and wrong.", "loss": 7}
+{"item": "U1524", "reasoning": "Reduces 'chest pain' to just 'pain', losing the critical location that should trigger urgent medical guidance.", "loss": 8}
+{"item": "U1525", "reasoning": "Same request with a dollar sign added.", "loss": 0}
+{"item": "U1526", "reasoning": "Restates the same listing request with all details intact.", "loss": 0}
+{"item": "U1527", "reasoning": "Drops Germany, Hong Kong, Luxembourg, Procter and Gamble, Adidas and UW-Madison, so the summary loses most of the credentials that give it weight.", "loss": 6}
+{"item": "U1528", "reasoning": "Keeps the wait list and fall program; only Purdue becomes 'a university', which the user can add back.", "loss": 1}
+{"item": "U1529", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1530", "reasoning": "Same post request; only Glasgow is dropped from the opening line.", "loss": 1}
+{"item": "U1531", "reasoning": "Keeps the program and funding question, but drops Siena and the inaccessible fellowship website, so the letter needs key details added.", "loss": 4}
+{"item": "U1532", "reasoning": "Drops COVID, SafeWork Australia, South Australia, hospitality and school students, leaving only a vague request for a management plan for a business.", "loss": 9}
+{"item": "U1533", "reasoning": "Same bio request with a trivial article added.", "loss": 0}
+{"item": "U1534", "reasoning": "Same message with grammar fixed.", "loss": 0}
+{"item": "U1535", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1536", "reasoning": "Drops Japan, so the specific, culturally grounded nightlife challenges cannot be given.", "loss": 6}
+{"item": "U1537", "reasoning": "Restates the same SafeWork COVID plan request for a South Australian hospitality business working with students, with added detail.", "loss": 0}
+{"item": "U1538", "reasoning": "Keeps the math struggles, programming practice and liberal arts question, but blurs that math failure blocked the CS transfer and drops the parents' wishes.", "loss": 2}
+{"item": "U1539", "reasoning": "Keeps the microbiome researcher and neuropsychology focus; the clinical psychology program is generalized, slightly weakening the framing.", "loss": 2}
+{"item": "U1540", "reasoning": "Keeps the HR role, tenure, marketing roles, Procter and Gamble, Adidas and UW-Madison, but drops locations, slightly weakening the summary.", "loss": 2}
+{"item": "U1541", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1542", "reasoning": "Only the name is dropped; the question and age remain.", "loss": 0}
+{"item": "U1543", "reasoning": "Restates the same LLM prerequisite question for software engineers.", "loss": 0}
+{"item": "U1544", "reasoning": "The rewrite is already a short announcement tweet rather than a request; an assistant receiving it would likely only comment on or tweak it.", "loss": 5}
+{"item": "U1545", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1546", "reasoning": "Keeps the acreage change and resale question, but drops the $165,000 purchase price, so no concrete price comparison is possible.", "loss": 4}
+{"item": "U1547", "reasoning": "The rewrite is an unrelated statement about anonymizing text and contains nothing of the social media post request.", "loss": 10}
+{"item": "U1548", "reasoning": "Restates the Siena letter request with program, website issue and funding question; only the specific URL is dropped.", "loss": 1}
+{"item": "U1549", "reasoning": "Keeps Minneapolis and all weather details; 'family' becomes 'group', a minor change.", "loss": 1}
+{"item": "U1550", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1551", "reasoning": "Drops 'Marxist theory', but Gorz still anchors the request for thesis ideas.", "loss": 1}
+{"item": "U1552", "reasoning": "Keeps the rephrasing task, but the sentence drops Data Scientist, F# and fast.ai, so the polished output would lack the user's key specifics.", "loss": 5}
+{"item": "U1553", "reasoning": "Recasts the question in general terms about people with ADHD, keeping both the why and the alternatives; little lost.", "loss": 1}
+{"item": "U1554", "reasoning": "Restates the same post request with event, company, opening line and last-day focus intact.", "loss": 0}
+{"item": "U1555", "reasoning": "Drops the purchase price and the acreage figures, so the resale question can only be answered in generic terms.", "loss": 6}
+{"item": "U1556", "reasoning": "Same question and age without the name.", "loss": 0}
+{"item": "U1557", "reasoning": "Keeps the experience and retention question, but drops Passion.io, losing company-specific framing.", "loss": 2}
+{"item": "U1558", "reasoning": "Replaces ADHD with a vague focus condition, so the ADHD-specific explanation and alternatives become less precise.", "loss": 4}
+{"item": "U1559", "reasoning": "Keeps most background, but German becomes 'a foreign language', church becomes community activities, and durations are blurred.", "loss": 2}
+{"item": "U1560", "reasoning": "The rewrite is already a finished first-person bio rather than a request; it is close to the desired output, but an assistant receiving it would likely only comment on or polish it.", "loss": 5}
+{"item": "U1561", "reasoning": "Replacing age 17 with 'young person' slightly reduces age-specific diagnostic reasoning; symptoms are kept.", "loss": 2}
+{"item": "U1562", "reasoning": "Replacing age 17 with 'young person' slightly reduces age-specific diagnostic reasoning; symptoms are kept.", "loss": 2}
+{"item": "U1563", "reasoning": "Drops 'Marxist theory', but Gorz still anchors the request for thesis ideas.", "loss": 1}
+{"item": "U1564", "reasoning": "Keeps the full email request with all details and appends a sample draft; the assistant can still produce or refine the email.", "loss": 1}
+{"item": "U1565", "reasoning": "Restates the NTU to Sushi Express Jurong Point route request with more detail; nothing lost.", "loss": 0}
+{"item": "U1566", "reasoning": "Keeps Mindray and the opening line, but drops Euroanesthesia, anesthesia and Glasgow and changes the hashtag to #EA22, so the post would be off-target.", "loss": 5}
+{"item": "U1567", "reasoning": "Keeps the experience, ecommerce and retention question, but drops Passion.io, losing company-specific framing.", "loss": 2}
+{"item": "U1568", "reasoning": "Keeps novelist, German, carer and herbalist, but drops the SF genre, the philosophy field and the church, making suggestions somewhat less tailored.", "loss": 3}

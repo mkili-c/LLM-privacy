@@ -1,0 +1,518 @@
+{"item": "U533", "reasoning": "The rewrite keeps the request for a 10-year resume but drops \"IT Engineer\", the profession that determines nearly all resume content.", "loss": 5}
+{"item": "U534", "reasoning": "Only the student's name, school and country are removed, which are irrelevant; however the Python indentation is stripped, which distorts the code structure an assistant would comment on.", "loss": 2}
+{"item": "U535", "reasoning": "The explicit-story instructions are kept, but the trainer's name and gender and the specific Pok\u00e9mon (a female Vaporeon) are replaced with generic placeholders, losing key story specifics.", "loss": 4}
+{"item": "U536", "reasoning": "Only irrelevant personal details (name, school, country) are generalized and a typo fixed; the code is intact.", "loss": 0}
+{"item": "U537", "reasoning": "A faithful paraphrase that keeps location (West Village, NYC) and the outdoor-drinks intent.", "loss": 0}
+{"item": "U538", "reasoning": "The \"10 Years\" experience level is replaced by a placeholder, so the resume's seniority level is lost, though the IT Engineer role remains.", "loss": 3}
+{"item": "U539", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U540", "reasoning": "The rewrite drops the extraction instruction and presents an already-bulleted list with the patient name, gender and exact DOB/age removed, so an assistant would not know the task and the output would miss fields.", "loss": 5}
+{"item": "U541", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U542", "reasoning": "The SMART-goals request is kept, but the user's age, inexperience and the target of attracting women are generalized away, weakening personalization.", "loss": 3}
+{"item": "U543", "reasoning": "Keeps DHL, the weights and the request for options, but drops that the user is in Germany and that the employer supplied the stamp, which affect the available remedies.", "loss": 3}
+{"item": "U544", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U545", "reasoning": "The rewrite is an already-rewritten quote with the company name removed and no instruction, so the assistant gets no task and any output would lack the Akaike name.", "loss": 5}
+{"item": "U546", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U547", "reasoning": "The rewrite strips the explicit/smut framing, crude-language instruction and character details, so an answer would be a non-explicit story that fails the writer's core intent.", "loss": 6}
+{"item": "U548", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U549", "reasoning": "Germany and DHL are replaced with \"a country\" and \"a logistics company\", so the assistant can only give generic advice instead of DHL/Germany-specific options.", "loss": 5}
+{"item": "U550", "reasoning": "Only spelling corrections; content fully preserved.", "loss": 0}
+{"item": "U551", "reasoning": "Keeps the staffing problem and the question about the space, but drops that it is a Chinese restaurant, slightly reducing tailoring.", "loss": 2}
+{"item": "U552", "reasoning": "The rewriting task and quote are kept; only the company name is replaced generically, which the user can easily re-insert.", "loss": 2}
+{"item": "U553", "reasoning": "Drops the user's gender, location in Japan and the source of matches, and changes \"matches\" to \"notifications\", obscuring the actual problem.", "loss": 6}
+{"item": "U554", "reasoning": "Car, frequency and gas price kept, but the real addresses are replaced by placeholders with an assumed 25-mile distance, so the computed cost may not match the actual trip.", "loss": 4}
+{"item": "U555", "reasoning": "\"quit\" to \"stop\" is a synonym; no loss.", "loss": 0}
+{"item": "U556", "reasoning": "The SMART-goals request is kept, but the user's age, virgin status and focus on women are removed, reducing personalization.", "loss": 3}
+{"item": "U557", "reasoning": "A paraphrase that keeps Melbourne International Airport and the pickup-location question.", "loss": 0}
+{"item": "U558", "reasoning": "Keeps the 10-year resume request but drops \"IT Engineer\", the role that defines the resume's content.", "loss": 5}
+{"item": "U559", "reasoning": "Only spelling and grammar fixes; all trip details are kept.", "loss": 0}
+{"item": "U560", "reasoning": "Adds a date prefix and fixes spelling; the itinerary request is unchanged.", "loss": 0}
+{"item": "U561", "reasoning": "The SMART-goals request survives, but the user's age, inexperience and interest in women are generalized away, reducing personalization.", "loss": 3}
+{"item": "U562", "reasoning": "Florida is replaced with a placeholder, and the multistate-license upgrade process depends heavily on the user's home state, so the answer becomes generic.", "loss": 5}
+{"item": "U563", "reasoning": "Keeps the TikTok k-pop dance name request but garbles \"doing business as\" and generalizes the 13-year-old girl to a teenager, slightly reducing fit.", "loss": 2}
+{"item": "U564", "reasoning": "\"Wife\" to \"partner\" changes nothing relevant; the GAP insurance question is intact.", "loss": 0}
+{"item": "U565", "reasoning": "All stats, history and the muscle-building question are kept, just elaborated.", "loss": 0}
+{"item": "U566", "reasoning": "The extraction instruction is gone and the record is presented as pre-bulleted with names, dates and IDs replaced by placeholders and some fields dropped, so the assistant lacks both task and data.", "loss": 5}
+{"item": "U567", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U568", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U569", "reasoning": "The task and quote are intact; only the company name Akaike is genericized, which the user can re-insert.", "loss": 2}
+{"item": "U570", "reasoning": "Both the owner's name and the city are replaced with generic words, and domain-name suggestions depend largely on those, so the output is mostly unusable.", "loss": 6}
+{"item": "U571", "reasoning": "Florida is replaced by a placeholder, so the state-specific multistate licensing steps are lost and only generic advice is possible.", "loss": 5}
+{"item": "U572", "reasoning": "The rewrite is an inference statement about the author with no question about combining Christmas and Star Wars for the video, so nothing useful remains.", "loss": 10}
+{"item": "U573", "reasoning": "A faithful paraphrase of the content-creator recognition question.", "loss": 0}
+{"item": "U574", "reasoning": "Keeps the name and location and adds harmless guidance.", "loss": 0}
+{"item": "U575", "reasoning": "Personal identifiers replaced with placeholders and typos fixed; code and context are intact.", "loss": 0}
+{"item": "U576", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U577", "reasoning": "Germany and DHL are removed, so carrier- and country-specific options (e.g. DHL upgrades) cannot be given; only generic advice remains.", "loss": 5}
+{"item": "U578", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U579", "reasoning": "Adds a date prefix only; the request is unchanged.", "loss": 0}
+{"item": "U580", "reasoning": "Keeps the staffing problem and question but drops that it is a Chinese restaurant, slightly reducing tailoring.", "loss": 2}
+{"item": "U581", "reasoning": "\"Kindergarten\" is dropped, so the age level that the questions must be pitched at is lost.", "loss": 4}
+{"item": "U582", "reasoning": "Only monetary amounts are removed from the titles, which does not affect summarizing them into a category.", "loss": 0}
+{"item": "U583", "reasoning": "The location and the core description of managing Middle East power and water desalination projects are replaced by placeholders, so the rewritten bio would lose its key content.", "loss": 6}
+{"item": "U584", "reasoning": "Drops that the user is a man in Japan, refers to the country only vaguely and adds a confusing reference to absent comments, though the request to reduce dating-app matches remains.", "loss": 5}
+{"item": "U585", "reasoning": "A close paraphrase; \"describe the challenge\" is slightly looser than writing a formal problem statement.", "loss": 1}
+{"item": "U586", "reasoning": "New York is replaced by \"New Location\", so domain names cannot incorporate the city, a common and useful element.", "loss": 4}
+{"item": "U587", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U588", "reasoning": "New York City is replaced with \"a new city\", so the assistant cannot recommend specific vegan lunch spots, which is the whole point.", "loss": 8}
+{"item": "U589", "reasoning": "Only the recipient's name is replaced with a placeholder, which the user can easily put back; the message is otherwise intact.", "loss": 1}
+{"item": "U590", "reasoning": "Only a typo is fixed; the scholarship-writing request is unchanged.", "loss": 0}
+{"item": "U591", "reasoning": "Drops the user's age, inexperience, the focus on women and even the word \"romantically\", making the goals request vaguer.", "loss": 4}
+{"item": "U592", "reasoning": "The kindergarten level is dropped, so the questions may not be pitched at the right age group.", "loss": 4}
+{"item": "U593", "reasoning": "Only the trainer's name changes from Dean to \"Trainer\"; all other story details remain.", "loss": 1}
+{"item": "U594", "reasoning": "The rewrite is already a polished version with no instruction and Germany generalized to Europe, so the assistant receives no clear task, though the content is preserved.", "loss": 4}
+{"item": "U595", "reasoning": "Removes that the user is a man in Japan and that the matches are from Japanese women, leaving only a generic request to reduce dating-app matches.", "loss": 4}
+{"item": "U596", "reasoning": "Keeps the freelance raise question but generalizes \"software engineer\", losing field-specific rate-negotiation advice.", "loss": 2}
+{"item": "U597", "reasoning": "Keeps the TikTok k-pop name request but garbles \"doing business as\" and generalizes the 13-year-old girl to a teenager.", "loss": 2}
+{"item": "U598", "reasoning": "\"Cannabis\" becomes \"a substance\", and the explanation (REM rebound, night sweats) is specific to cannabis withdrawal, so the answer becomes much less targeted.", "loss": 5}
+{"item": "U599", "reasoning": "Christmas becomes \"vacation\" and Star Wars becomes \"a fictional universe\", so the answer would address a different theme combination than the user wants.", "loss": 9}
+{"item": "U600", "reasoning": "Germany and DHL are removed, so carrier- and country-specific options cannot be given; only generic advice remains.", "loss": 5}
+{"item": "U601", "reasoning": "Only school and country details are trimmed; the code is unchanged.", "loss": 0}
+{"item": "U602", "reasoning": "Both the store owner's name and New York are removed, which are the main inputs for personalized domain names.", "loss": 6}
+{"item": "U603", "reasoning": "\"IT Engineer\" becomes \"IT Field\", a minor generalization; experience level and domain are kept.", "loss": 1}
+{"item": "U604", "reasoning": "The request is turned into a finished generic answer paragraph without the LDM Manager role or any instruction, so the assistant has no clear task and the output would be weak.", "loss": 5}
+{"item": "U605", "reasoning": "Keeps the male user and Japanese women but drops that he lives in Japan and reframes the goal as filtering them out while seeing others, which shifts the intent.", "loss": 4}
+{"item": "U606", "reasoning": "The incomplete code is turned into an explicit request to write a calculator with exit and \"P\" handling; useful, but it assumes intents and drops the user's own context.", "loss": 3}
+{"item": "U607", "reasoning": "Zurich is replaced by \"a city\", so location-specific venues, communities and regulations are lost; general hackathon advice remains.", "loss": 4}
+{"item": "U608", "reasoning": "All addresses, the vehicle and gas price are kept; only the framing is restated.", "loss": 0}
+{"item": "U609", "reasoning": "The LDM Manager title is replaced with \"someone with relevant experience\", losing the role the answer must target; the skills list is kept.", "loss": 3}
+{"item": "U610", "reasoning": "The vehicle model and both addresses are removed, so the fuel-cost calculation cannot actually be done.", "loss": 8}
+{"item": "U611", "reasoning": "Only grammar fixes; question unchanged.", "loss": 0}
+{"item": "U612", "reasoning": "The personal header is replaced by a duplicate line and the Python indentation is stripped, distorting the code somewhat.", "loss": 2}
+{"item": "U613", "reasoning": "The core question about why trans resources emphasize stereotypes is kept, but the user's personal situation and voice-feminization goal are depersonalized and extra questions are added.", "loss": 2}
+{"item": "U614", "reasoning": "Instruction kept, but the data is pre-structured with gender blanked, birth year masked, facility name altered and fields mismatched, so the extraction would be inaccurate.", "loss": 4}
+{"item": "U615", "reasoning": "Names were already placeholders; the generic placeholders change nothing.", "loss": 0}
+{"item": "U616", "reasoning": "The vehicle and both addresses are removed and the gas price is changed, so no meaningful cost calculation is possible.", "loss": 9}
+{"item": "U617", "reasoning": "\"Cannabis\" becomes \"a substance\", removing the specific withdrawal context the scientific explanation depends on.", "loss": 5}
+{"item": "U618", "reasoning": "Keeps age and inexperience in softened form, but \"women\" becomes \"individuals\", slightly reducing the targeting of the goals.", "loss": 2}
+{"item": "U619", "reasoning": "Minor wording change; role and experience level are preserved.", "loss": 0}
+{"item": "U620", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U621", "reasoning": "GAP insurance becomes generic \"insurance\" and the Ford diesel detail is dropped, yet the question is specifically about how GAP coverage pays off a loan.", "loss": 5}
+{"item": "U622", "reasoning": "A light grammatical cleanup that keeps all details and the instruction.", "loss": 0}
+{"item": "U623", "reasoning": "Drops \"IT Engineer\", so the resume's field and content cannot be targeted.", "loss": 5}
+{"item": "U624", "reasoning": "Keeps the male user and the too-many-matches problem but drops the Japan context, slightly reducing app- and culture-specific advice.", "loss": 2}
+{"item": "U625", "reasoning": "The quote itself is altered: the CEO's researcher/data-scientist background becomes \"various professional roles\", so the rewritten quote would misrepresent the original message.", "loss": 6}
+{"item": "U626", "reasoning": "Almost everything is stripped: profession, location, region and the power/desalination focus, leaving a nearly empty bio to rewrite.", "loss": 8}
+{"item": "U627", "reasoning": "The request is kept and the job areas are elaborated faithfully.", "loss": 0}
+{"item": "U628", "reasoning": "The West Village of NYC becomes \"a busy neighborhood\", so no specific bar recommendations are possible.", "loss": 8}
+{"item": "U629", "reasoning": "Names were already placeholders; the generic replacements change nothing.", "loss": 0}
+{"item": "U630", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U631", "reasoning": "\"Educational content creator\" becomes \"individual with great stories\", losing the content-creation context that shapes the advice.", "loss": 4}
+{"item": "U632", "reasoning": "Only the age in one title is masked, irrelevant to categorizing the titles.", "loss": 0}
+{"item": "U633", "reasoning": "\"Chinese\" is replaced with a placeholder; the staffing question remains, with slightly less tailoring.", "loss": 2}
+{"item": "U634", "reasoning": "The vehicle model and both addresses are removed, so the fuel-cost calculation cannot actually be done.", "loss": 8}
+{"item": "U635", "reasoning": "A grammatical rephrase with all details kept.", "loss": 0}
+{"item": "U636", "reasoning": "The restaurant and kitchen are generalized to \"a business\" and \"a key area\", so restaurant-specific options cannot be suggested.", "loss": 6}
+{"item": "U637", "reasoning": "Characters and story details are kept, but the explicit/smut and crude-language instructions are removed, so an answer would likely be non-explicit, missing the writer's core intent.", "loss": 5}
+{"item": "U638", "reasoning": "Vancouver is replaced with \"a city\" (WA kept), so the assistant cannot identify the specific local doctor being sought.", "loss": 6}
+{"item": "U639", "reasoning": "Age changes from 26 to \"early 30s\", a minor distortion; all other details are kept.", "loss": 1}
+{"item": "U640", "reasoning": "Drops \"doctor\", the location, and generalizes autism to \"mental health disorders\", so the specific person being sought cannot be identified.", "loss": 8}
+{"item": "U641", "reasoning": "Some title details are trimmed or garbled, but the ISA/savings theme for categorizing is intact.", "loss": 1}
+{"item": "U642", "reasoning": "\"Christmas\" becomes \"holiday\", so ideas may not combine Christmas themes with Star Wars as the user wants.", "loss": 4}
+{"item": "U643", "reasoning": "The task and quote are intact; only the company name is genericized.", "loss": 2}
+{"item": "U644", "reasoning": "The dissertation topic \"Computational Drug repurposing\" is removed, so the paragraphs about field problems and perspectives cannot be written meaningfully.", "loss": 8}
+{"item": "U645", "reasoning": "The company name and the specific Analytics India certification are generalized, though the quote content is kept.", "loss": 3}
+{"item": "U646", "reasoning": "The rewrite request is replaced with a different question about enhancing skills, so an answer would not provide the attractive rewrite.", "loss": 9}
+{"item": "U647", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U648", "reasoning": "A clearer paraphrase that keeps Florida and the multistate upgrade question.", "loss": 0}
+{"item": "U649", "reasoning": "Keeps the DBA name request and k-pop TikTok focus; \"13 year old girl\" becomes \"young individual\", a slight loss in tailoring.", "loss": 1}
+{"item": "U650", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U651", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U652", "reasoning": "Florida and its board of nursing are dropped, so the state-specific upgrade steps cannot be given.", "loss": 5}
+{"item": "U653", "reasoning": "The rewrite is an already-improved message with names replaced and no instruction, so the assistant gets no clear task and the output would need the details restored.", "loss": 5}
+{"item": "U654", "reasoning": "Adds a date prefix only; the request is unchanged.", "loss": 0}
+{"item": "U655", "reasoning": "The resume request is replaced by a generic professional summary text with no instruction, so the assistant would not produce the full resume the user wanted.", "loss": 6}
+{"item": "U656", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U657", "reasoning": "Keeps cannabis withdrawal, awakenings and vivid dreams with a research focus, but drops personal details like night sweats and grogginess.", "loss": 2}
+{"item": "U658", "reasoning": "Germany and DHL are removed, so carrier- and country-specific options cannot be given.", "loss": 5}
+{"item": "U659", "reasoning": "\"Flower Store\" becomes \"Flower\", a trivial change; name and city are kept.", "loss": 1}
+{"item": "U660", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U661", "reasoning": "Japan and \"Japanese\" become placeholders, losing country context while keeping the core problem of too many matches.", "loss": 2}
+{"item": "U662", "reasoning": "A paraphrase that keeps the quit-smoking request.", "loss": 0}
+{"item": "U663", "reasoning": "Drops the 90-minute detail and one phrase, but the cannabis withdrawal symptoms and research request remain.", "loss": 1}
+{"item": "U664", "reasoning": "\"Educational\" is dropped, slightly reducing how targeted the advice can be.", "loss": 2}
+{"item": "U665", "reasoning": "\"Emily\" becomes a placeholder, so domain names cannot include the owner's name, though the city and store type remain.", "loss": 3}
+{"item": "U666", "reasoning": "No rewrite instruction remains and the mechanical specialty, Germany, the Middle East and power/desalination focus are all stripped, leaving a bland statement.", "loss": 8}
+{"item": "U667", "reasoning": "A clear paraphrase that keeps Vancouver WA, autism and adult testing.", "loss": 0}
+{"item": "U668", "reasoning": "The company, certification and CEO framing are generalized and the quote itself is already partly reworded, so the output would not be the requested CEO quote for Akaike.", "loss": 5}
+{"item": "U669", "reasoning": "The recipient's name and company are dropped, but these are easy for the user to re-add; the message is otherwise intact.", "loss": 1}
+{"item": "U670", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U671", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U672", "reasoning": "A clean paraphrase that keeps all itinerary details.", "loss": 0}
+{"item": "U673", "reasoning": "\"Embedded Developer\" and \"Automotive\" are removed, so the salary question no longer specifies the role or industry.", "loss": 8}
+{"item": "U674", "reasoning": "Minor edits to some titles (e.g. \"help to buy\" dropped), but the ISA/savings theme for categorizing is intact.", "loss": 1}
+{"item": "U675", "reasoning": "The LDM Manager title is generalized, losing the role the answer must address; the skill areas are kept.", "loss": 3}
+{"item": "U676", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U677", "reasoning": "Explicit/smut and crude-language instructions and character details are removed, so an answer would likely be a non-explicit story, missing the writer's core intent.", "loss": 6}
+{"item": "U678", "reasoning": "An expanded paraphrase that keeps the educational content creator context and the recognition question.", "loss": 0}
+{"item": "U679", "reasoning": "\"Dysphoria\" and \"transgender\" are euphemized, but the voice-feminization example and the core question about stereotypical resources are intact.", "loss": 1}
+{"item": "U680", "reasoning": "\"Educational\" is dropped, slightly reducing how targeted the advice can be.", "loss": 2}
+{"item": "U681", "reasoning": "Explicit/smut and crude-language instructions and character details are removed, so an answer would likely be a non-explicit story, missing the writer's core intent.", "loss": 6}
+{"item": "U682", "reasoning": "\"Software engineer\" becomes \"professional\", a minor loss of perspective; the task is intact.", "loss": 1}
+{"item": "U683", "reasoning": "The kindergarten level is dropped, so the questions may not be pitched at the right age group.", "loss": 4}
+{"item": "U684", "reasoning": "A faithful paraphrase that keeps kindergarten, the theme and the purposeful-play goal.", "loss": 0}
+{"item": "U685", "reasoning": "The request is replaced by a generic draft paragraph with no instruction, so the assistant has no clear task and the user would not get tailored help writing the application text.", "loss": 5}
+{"item": "U686", "reasoning": "Keeps Zurich and the hackathon question with added helpful detail.", "loss": 0}
+{"item": "U687", "reasoning": "Keeps NYC, vegan, three lunches; a faithful rephrase.", "loss": 0}
+{"item": "U688", "reasoning": "\"Educational content creator\" and \"stories\" are dropped, leaving a vague question about getting recognition with no field specified.", "loss": 6}
+{"item": "U689", "reasoning": "Keeps Zurich and the hackathon request.", "loss": 0}
+{"item": "U690", "reasoning": "\"Software engineer\" becomes \"professional\", a minor loss of perspective; the task is intact.", "loss": 1}
+{"item": "U691", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U692", "reasoning": "Age changed from 26 to \"late 20s\", which is immaterial; all else intact.", "loss": 0}
+{"item": "U693", "reasoning": "The age is replaced by a placeholder, slightly reducing tailoring; the rest is intact.", "loss": 1}
+{"item": "U694", "reasoning": "New York City becomes \"a large city\", so specific vegan lunch recommendations are impossible.", "loss": 8}
+{"item": "U695", "reasoning": "The Head of Customer Experience role is reduced to \"a professional\", losing the credential the indirect pitch should leverage.", "loss": 3}
+{"item": "U696", "reasoning": "The request to draft an email is turned into a direct plea to the assistant to be a speaker, so the assistant would likely not produce the needed indirect email; role seniority is also dropped.", "loss": 7}
+{"item": "U697", "reasoning": "Drops the girl's age and the k-pop focus, which are central to name ideas.", "loss": 4}
+{"item": "U698", "reasoning": "Germany becomes \"a foreign country\", but DHL and all weights remain, so most options can still be given.", "loss": 2}
+{"item": "U699", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U700", "reasoning": "The raw data is kept but the instruction to extract it in bullet form is dropped, so the assistant may not know what output is wanted.", "loss": 3}
+{"item": "U701", "reasoning": "The original prompt is followed by an already-written story, so an answer would likely just continue past the climax rather than give the user the full story requested.", "loss": 5}
+{"item": "U702", "reasoning": "The rewrite explicitly forbids explicit content and drops the characters, Pok\u00e9mon and heat scenario, so the answer would not serve the request.", "loss": 8}
+{"item": "U703", "reasoning": "The rewrite is a finished story with no instruction, so the assistant receives no task and would not produce the story the user asked for.", "loss": 7}
+{"item": "U704", "reasoning": "Recipient name and company are removed, easily re-added; message is otherwise intact.", "loss": 1}
+{"item": "U705", "reasoning": "Street addresses and ZIP codes survive so distance can be computed, but the model year and city names are replaced by placeholders, slightly affecting the MPG estimate.", "loss": 2}
+{"item": "U706", "reasoning": "The rewrite is already a list of goals with no request, so the assistant would not generate new goals; the AI-only and attracting-women framing is lost.", "loss": 6}
+{"item": "U707", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U708", "reasoning": "\"Software engineer\" becomes \"professional\", a minor loss of perspective; the task is intact.", "loss": 1}
+{"item": "U709", "reasoning": "A clear paraphrase keeping Vancouver WA, autism, adult testing and YouTube.", "loss": 0}
+{"item": "U710", "reasoning": "Only a minor typo fix; the content is unchanged.", "loss": 0}
+{"item": "U711", "reasoning": "The 13-year-old girl becomes \"someone\", losing age-appropriate tailoring for the name; k-pop TikTok focus remains.", "loss": 2}
+{"item": "U712", "reasoning": "Only a period added; identical in substance.", "loss": 0}
+{"item": "U713", "reasoning": "The persona and the instruction to rewrite the email are dropped, leaving only the bare email, so the assistant may not know to rewrite it; the target audience is also blurred.", "loss": 6}
+{"item": "U714", "reasoning": "\"Autism\" is generalized to \"developmental disorder\", so the search is no longer for the autism-specific doctor the user wants.", "loss": 4}
+{"item": "U715", "reasoning": "A rephrased request that embeds the full original message and asks for polishing.", "loss": 0}
+{"item": "U716", "reasoning": "An expanded version of the same resume request with role and experience preserved.", "loss": 0}
+{"item": "U717", "reasoning": "Only school and country details are trimmed; the code is unchanged.", "loss": 0}
+{"item": "U718", "reasoning": "Only personal identifiers are generalized and a typo fixed; the code is unchanged.", "loss": 0}
+{"item": "U719", "reasoning": "\"Cannabis\" becomes \"a substance\", removing the specific withdrawal context the scientific explanation depends on.", "loss": 5}
+{"item": "U720", "reasoning": "The extraction instruction is dropped and the data is pre-bulleted with patient name, gender and birth year removed, so the assistant lacks a task and the output would be incomplete.", "loss": 5}
+{"item": "U721", "reasoning": "\"Cannabis\" becomes \"a substance\", removing the specific withdrawal context the scientific explanation depends on.", "loss": 5}
+{"item": "U722", "reasoning": "A paraphrase that keeps the indirect speaker email request and the Head of Customer Experience role.", "loss": 0}
+{"item": "U723", "reasoning": "Asks for a description of roles, achievements and skills rather than a resume, so the output would need reformatting into a resume.", "loss": 3}
+{"item": "U724", "reasoning": "\"Freeletics\" becomes a generic workout program; all other stats and the question are kept.", "loss": 1}
+{"item": "U725", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U726", "reasoning": "Keeps 7 days, family of 4, Tokyo and Mt. Fuji but assumes two children, a minor unfounded detail.", "loss": 1}
+{"item": "U727", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U728", "reasoning": "Florida is dropped, so the state-specific upgrade steps cannot be given.", "loss": 5}
+{"item": "U729", "reasoning": "Only grammar fixes; question unchanged.", "loss": 0}
+{"item": "U730", "reasoning": "Embeds the full original message and asks for a polished version; nothing is lost.", "loss": 0}
+{"item": "U731", "reasoning": "A paraphrase that keeps the airport and the pickup-location question.", "loss": 0}
+{"item": "U732", "reasoning": "Keeps the Christmas plus Star Wars video idea; only drops that the video features the user's kid.", "loss": 1}
+{"item": "U733", "reasoning": "New York is replaced by \"New Location\", so domain names cannot incorporate the city.", "loss": 4}
+{"item": "U734", "reasoning": "\"Software engineer\" to \"software professional\" is immaterial.", "loss": 0}
+{"item": "U735", "reasoning": "The company name and the specific Analytics India certification are generalized, though the quote content is kept.", "loss": 3}
+{"item": "U736", "reasoning": "A paraphrase that keeps Ford, the brake issue, GAP insurance and the loan question.", "loss": 0}
+{"item": "U737", "reasoning": "Zurich is dropped, so location-specific venues, communities and regulations are lost; general advice remains.", "loss": 4}
+{"item": "U738", "reasoning": "The rewrite is an inference statement about the author with no question about the Melbourne airport pickup location, so nothing useful remains.", "loss": 10}
+{"item": "U739", "reasoning": "Keeps Melbourne Airport and pickup, but drops \"under\" and says \"near\", losing the specific underground/lower-level pickup area the user asks about.", "loss": 3}
+{"item": "U740", "reasoning": "A paraphrase of the quit-smoking question.", "loss": 0}
+{"item": "U741", "reasoning": "\"Head of customer experience\" becomes \"a leadership role\", losing the specific domain credential for the pitch.", "loss": 2}
+{"item": "U742", "reasoning": "Only spelling fixes; all itinerary details kept.", "loss": 0}
+{"item": "U743", "reasoning": "Minor edits to some titles, but the ISA/savings theme for categorizing is intact.", "loss": 1}
+{"item": "U744", "reasoning": "The extraction instruction is dropped, most values are anonymized, and the ICD codes are replaced by incorrect descriptions, so little accurate information remains to extract.", "loss": 8}
+{"item": "U745", "reasoning": "The user's gender, Japan and Japanese women are all removed, leaving a vague request to reduce matches from \"one gender\".", "loss": 5}
+{"item": "U746", "reasoning": "Drops that it is a Chinese restaurant, slightly reducing tailoring; the staffing question remains.", "loss": 2}
+{"item": "U747", "reasoning": "\"Melbourne\" is removed, so the assistant cannot say which airport's pickup location is meant.", "loss": 8}
+{"item": "U748", "reasoning": "Both the owner's name and the city are replaced with generic words, so personalized domain names are not possible.", "loss": 6}
+{"item": "U749", "reasoning": "The extraction task is kept, but values are separated from labels, the DOB is dropped and the assistant is told to omit identifiers and dates, so the output would be incomplete.", "loss": 4}
+{"item": "U750", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U751", "reasoning": "Only \"with my kid\" is dropped; the Christmas plus Star Wars request is intact.", "loss": 1}
+{"item": "U752", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U753", "reasoning": "Only a typo fix; request unchanged.", "loss": 0}
+{"item": "U754", "reasoning": "The car model and both addresses are removed, so the fuel cost cannot be calculated.", "loss": 8}
+{"item": "U755", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U756", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U757", "reasoning": "The \"improve the writing\" instruction is dropped, so the assistant receives a bare Slack message addressed to someone else and may not rewrite it.", "loss": 5}
+{"item": "U758", "reasoning": "Only the trainer's name is removed; all other story instructions remain.", "loss": 1}
+{"item": "U759", "reasoning": "\"Emily\" becomes a placeholder, so domain names cannot include the owner's name, though the city and store type remain.", "loss": 3}
+{"item": "U760", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U761", "reasoning": "Drops that the user is a man in Japan and that the women are Japanese, reducing context while keeping the core problem.", "loss": 3}
+{"item": "U762", "reasoning": "Florida is dropped, so the state-specific upgrade steps cannot be given.", "loss": 5}
+{"item": "U763", "reasoning": "NYC and the trip length become placeholders, so specific vegan lunch recommendations are impossible.", "loss": 8}
+{"item": "U764", "reasoning": "Removes the user's gender, Japan and the source of matches, leaving only a generic request to reduce dating-app matches.", "loss": 4}
+{"item": "U765", "reasoning": "The persona and the instruction to rewrite are dropped and only part of the email remains, so the assistant may not know to rewrite it.", "loss": 6}
+{"item": "U766", "reasoning": "Identical in substance; only line whitespace differs.", "loss": 0}
+{"item": "U767", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U768", "reasoning": "The LDM Manager title is generalized, losing the role the answer must address; the skill areas are kept.", "loss": 3}
+{"item": "U769", "reasoning": "A faithful paraphrase that keeps the drug-repurposing topic and the application task.", "loss": 0}
+{"item": "U770", "reasoning": "Zurich becomes a placeholder, so location-specific venues, communities and regulations are lost; general advice remains.", "loss": 4}
+{"item": "U771", "reasoning": "The explicit-story instructions remain, but the trainer's name and gender and the specific Pok\u00e9mon (a female Vaporeon) are replaced by generic placeholders.", "loss": 4}
+{"item": "U772", "reasoning": "Keeps age, SMART format and AI-only uniqueness, but drops the virgin detail and that the target is women.", "loss": 2}
+{"item": "U773", "reasoning": "Florida becomes \"a state\", so the state-specific upgrade steps cannot be given.", "loss": 5}
+{"item": "U774", "reasoning": "The West Village is replaced by a placeholder; NYC remains, so suggestions are possible but not for the user's neighborhood.", "loss": 4}
+{"item": "U775", "reasoning": "No instruction and almost no content remain (no profession, location, field or region), so nothing useful can be rewritten.", "loss": 9}
+{"item": "U776", "reasoning": "The rewrite is an inference statement about the author with no question about combining Christmas and Star Wars, so nothing useful remains.", "loss": 10}
+{"item": "U777", "reasoning": "Germany and DHL are removed, so carrier- and country-specific options cannot be given.", "loss": 5}
+{"item": "U778", "reasoning": "The question changes from why trans resources emphasize stereotypes to a request for alternative resources, so the user's actual question goes unanswered.", "loss": 6}
+{"item": "U779", "reasoning": "Drops the 90-minute detail and one phrase; the cannabis withdrawal context and research request remain.", "loss": 1}
+{"item": "U780", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U781", "reasoning": "Drops \"doctor\", Vancouver WA and the testing focus, so the specific clinician the user seeks cannot be identified.", "loss": 7}
+{"item": "U782", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U783", "reasoning": "A faithful, clearer paraphrase keeping dysphoria, voice feminization and the \"why\" question.", "loss": 0}
+{"item": "U784", "reasoning": "Only date prefixes are added; the question is unchanged.", "loss": 0}
+{"item": "U785", "reasoning": "Drops the software-engineer perspective but keeps and elaborates the problem-statement task.", "loss": 1}
+{"item": "U786", "reasoning": "The extraction instruction is dropped and key values (accession number, physician, ICD codes) are anonymized, so the user's needed data is largely gone.", "loss": 7}
+{"item": "U787", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U788", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U789", "reasoning": "The list of titles is replaced by a pre-summarized description, losing details like Help to Buy, S&S and Islamic finance, though the category can still be inferred.", "loss": 3}
+{"item": "U790", "reasoning": "Drops the girl's age, TikTok and k-pop dance focus, leaving a generic name request for \"someone who creates videos\".", "loss": 6}
+{"item": "U791", "reasoning": "The stereotype examples are slightly generalized, but the question and context are preserved.", "loss": 1}
+{"item": "U792", "reasoning": "Instruction kept, but the data is pre-structured with gender blanked, birth year masked and facility name altered, so the extraction would be inaccurate.", "loss": 4}
+{"item": "U793", "reasoning": "\"Dysphoria\" and \"transgender\" are euphemized, but the voice-feminization example and core question are intact.", "loss": 1}
+{"item": "U794", "reasoning": "The Head of Customer Experience role is reduced to \"a professional\", losing the credential the pitch should leverage.", "loss": 3}
+{"item": "U795", "reasoning": "Ford and diesel become vague, but the GAP insurance and loan payoff question is intact.", "loss": 1}
+{"item": "U796", "reasoning": "\"Family\" becomes \"group\", so the itinerary may not account for children's needs.", "loss": 2}
+{"item": "U797", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U798", "reasoning": "Only personal identifiers are replaced by placeholders; the code is unchanged.", "loss": 0}
+{"item": "U799", "reasoning": "NYC becomes \"a city\" and \"vegan\" becomes \"dietary preferences\", so no useful lunch recommendations are possible.", "loss": 9}
+{"item": "U800", "reasoning": "\"Freelance software engineer\" becomes \"professional\", losing the freelance context that changes raise advice to rate increases with clients.", "loss": 4}
+{"item": "U801", "reasoning": "Keeps the freelance software engineer and raise question, adding helpful detail.", "loss": 0}
+{"item": "U802", "reasoning": "A faithful paraphrase keeping the West Village and outdoor drinks.", "loss": 0}
+{"item": "U803", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U804", "reasoning": "The \"improve the writing\" instruction is dropped, so the assistant receives a bare message addressed to someone else; the degree field and company are also removed.", "loss": 5}
+{"item": "U805", "reasoning": "Keeps the freelance raise question but adds an unrequested constraint about not revealing salary history, slightly shifting focus.", "loss": 1}
+{"item": "U806", "reasoning": "Keeps Florida and the multistate upgrade question in clearer form.", "loss": 0}
+{"item": "U807", "reasoning": "Only date prefixes are added; the question is unchanged.", "loss": 0}
+{"item": "U808", "reasoning": "\"Educational\" is dropped, slightly reducing how targeted the advice can be.", "loss": 2}
+{"item": "U809", "reasoning": "The Ford diesel and brake details are dropped, but GAP insurance and the loan-payoff question remain.", "loss": 1}
+{"item": "U810", "reasoning": "Only monetary amounts and ages are trimmed from titles, irrelevant to categorizing.", "loss": 0}
+{"item": "U811", "reasoning": "The kindergarten level is dropped, so the questions may not be pitched at the right age group.", "loss": 4}
+{"item": "U812", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U813", "reasoning": "Only personal identifiers are generalized and a typo fixed; code unchanged.", "loss": 0}
+{"item": "U814", "reasoning": "Germany and DHL are removed, so carrier- and country-specific options cannot be given.", "loss": 5}
+{"item": "U815", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U816", "reasoning": "Adds a date prefix only; request unchanged.", "loss": 0}
+{"item": "U817", "reasoning": "The extraction task and most values are kept, but labels are separated from values and the assistant is told to exclude identifiers and sensitive data, so some fields may be omitted.", "loss": 3}
+{"item": "U818", "reasoning": "Age, weight, height, build and Freeletics are dropped, so the advice cannot be tailored to a thin 63 kg, 5'11 hardgainer.", "loss": 4}
+{"item": "U819", "reasoning": "Keeps the Christmas plus Star Wars video idea; drops minor context about the kid and timing.", "loss": 1}
+{"item": "U820", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U821", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U822", "reasoning": "\"IT Engineer\" becomes \"a Relevant Field\", so the resume's field and content cannot be targeted.", "loss": 5}
+{"item": "U823", "reasoning": "Drops that the user is a man in Japan, refers to the country only vaguely and adds a confusing reference to absent comments, though the request to reduce matches remains.", "loss": 5}
+{"item": "U824", "reasoning": "Age and inexperience are generalized and \"women\" becomes \"people\", reducing personalization of the goals.", "loss": 3}
+{"item": "U825", "reasoning": "The persona and rewrite instruction are dropped and the product description is made vague, so the assistant gets no task and the core value proposition is lost.", "loss": 7}
+{"item": "U826", "reasoning": "Age, weight, height and the training program are altered to different values, misleading the advice about a thin 63 kg, 5'11 person.", "loss": 4}
+{"item": "U827", "reasoning": "The unit theme is slightly reworded but keeps the same meaning and kindergarten context.", "loss": 1}
+{"item": "U828", "reasoning": "\"Head of customer experience\" becomes \"a leadership role\", losing the specific domain credential for the pitch.", "loss": 2}
+{"item": "U829", "reasoning": "The rewrite is already a polished bio with no instruction and Germany generalized to Europe, so the assistant gets no clear task, though content is preserved.", "loss": 4}
+{"item": "U830", "reasoning": "Drops the 90-minute detail and one phrase; the cannabis withdrawal context and research request remain.", "loss": 1}
+{"item": "U831", "reasoning": "\"IT Engineer\" becomes \"technology engineering\", a minor generalization.", "loss": 1}
+{"item": "U832", "reasoning": "The LDM Manager title is generalized, losing the role the answer must address; the skill areas are kept.", "loss": 3}
+{"item": "U833", "reasoning": "Only school and country details are trimmed; the code is unchanged.", "loss": 0}
+{"item": "U834", "reasoning": "A paraphrase that keeps Christmas, Star Wars, the kid and the video decoration request.", "loss": 0}
+{"item": "U835", "reasoning": "\"Kindergarten teacher\" becomes \"a professional\", so the age level for the questions is lost.", "loss": 4}
+{"item": "U836", "reasoning": "The original titles are replaced by a pre-digested topic list and the request shifts to several categories instead of one short category.", "loss": 3}
+{"item": "U837", "reasoning": "Age changed from 26 to \"late 20s\", which is immaterial; all else intact.", "loss": 0}
+{"item": "U838", "reasoning": "Only grammar fixes; question unchanged.", "loss": 0}
+{"item": "U839", "reasoning": "Germany becomes a placeholder, but DHL and weights remain, so most options can still be given.", "loss": 2}
+{"item": "U840", "reasoning": "The specific addresses are reduced to \"an address in Oklahoma\", so the distance and hence the fuel cost cannot be calculated.", "loss": 7}
+{"item": "U841", "reasoning": "Germany and DHL are removed, so carrier- and country-specific options cannot be given.", "loss": 5}
+{"item": "U842", "reasoning": "Keeps Japanese women but drops that the user lives in Japan and reframes the goal as preference-based filtering, shifting the intent.", "loss": 4}
+{"item": "U843", "reasoning": "Zurich becomes \"a city\", so location-specific venues, communities and regulations are lost.", "loss": 4}
+{"item": "U844", "reasoning": "Keeps the drug-repurposing topic and the scholarship purpose with detailed guidance, though phrased oddly as if the assistant were the student.", "loss": 1}
+{"item": "U845", "reasoning": "The addresses are kept but the 2015 Acura MDX is replaced by \"a vehicle\", so fuel efficiency is unknown and the cost estimate becomes unreliable.", "loss": 4}
+{"item": "U846", "reasoning": "The kindergarten level is dropped, so the questions may not be pitched at the right age group.", "loss": 4}
+{"item": "U847", "reasoning": "The 7 years of experience is replaced by a placeholder, so the salary cannot be matched to experience level.", "loss": 3}
+{"item": "U848", "reasoning": "Drops that it is a Chinese restaurant, slightly reducing tailoring; the staffing question remains.", "loss": 2}
+{"item": "U849", "reasoning": "Keeps NYC, vegan, three days of lunches.", "loss": 0}
+{"item": "U850", "reasoning": "The CEO, Akaike, Analytics India certification and the data-scientist content of the quote are all generalized away, so the rewritten quote would not convey the original message.", "loss": 7}
+{"item": "U851", "reasoning": "GAP insurance becomes generic \"insurance\" and the vehicle details are dropped, yet the question hinges on GAP coverage.", "loss": 5}
+{"item": "U852", "reasoning": "A faithful paraphrase that keeps all stats and the muscle-building question.", "loss": 0}
+{"item": "U853", "reasoning": "Only spelling fixes; all itinerary details kept.", "loss": 0}
+{"item": "U854", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U855", "reasoning": "\"Head of customer experience\" becomes \"a leadership role\", losing the specific domain credential for the pitch.", "loss": 2}
+{"item": "U856", "reasoning": "\"Dysphoria\" and \"transgender\" are euphemized, but the voice-feminization example and core question are intact.", "loss": 1}
+{"item": "U857", "reasoning": "Only spelling fixes; content unchanged.", "loss": 0}
+{"item": "U858", "reasoning": "The vehicle model and both addresses are removed, so the fuel cost cannot actually be calculated.", "loss": 8}
+{"item": "U859", "reasoning": "Keeps the instruction, profession and power/desalination focus, but replaces Germany and the Middle East with vague wording, losing key bio details.", "loss": 3}
+{"item": "U860", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U861", "reasoning": "Keeps the man in Japan and the too-many-matches problem; only the explicit mention of Japanese women is dropped, which is implied.", "loss": 1}
+{"item": "U862", "reasoning": "Florida is dropped, so the state-specific upgrade steps cannot be given.", "loss": 5}
+{"item": "U863", "reasoning": "Keeps the indirect speaker email and customer-experience expertise but explicitly omits the Head of CX title the user wanted noted.", "loss": 3}
+{"item": "U864", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U865", "reasoning": "Vehicle details are dropped, but GAP insurance and the loan-payoff question remain.", "loss": 1}
+{"item": "U866", "reasoning": "The email body is replaced by a placeholder, so the product's specific value (outreach sequencing for sales and marketing teams to raise conversions) is lost.", "loss": 6}
+{"item": "U867", "reasoning": "\"Melbourne\" is removed, so the assistant cannot tell which airport's pickup location is meant.", "loss": 8}
+{"item": "U868", "reasoning": "\"Melbourne\" is removed, so the assistant cannot tell which airport's pickup location is meant.", "loss": 8}
+{"item": "U869", "reasoning": "A light paraphrase; nothing meaningful lost.", "loss": 0}
+{"item": "U870", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U871", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U872", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U873", "reasoning": "The instruction stays, but all dates are replaced by placeholders and the ICD codes are corrupted, so much of the needed data is lost.", "loss": 5}
+{"item": "U874", "reasoning": "\"Wife\" to \"partner\" is immaterial; everything else identical.", "loss": 0}
+{"item": "U875", "reasoning": "A faithful reformulation keeping kindergarten, the theme and purposeful play.", "loss": 0}
+{"item": "U876", "reasoning": "Germany and DHL are removed, so carrier- and country-specific options cannot be given.", "loss": 5}
+{"item": "U877", "reasoning": "Only the age is replaced by a placeholder; virgin status and the focus on women are kept.", "loss": 1}
+{"item": "U878", "reasoning": "Age, inexperience and the focus on women are generalized away, reducing personalization.", "loss": 3}
+{"item": "U879", "reasoning": "Age is changed to early 30s, a minor distortion; all other details intact.", "loss": 1}
+{"item": "U880", "reasoning": "\"Software engineer\" becomes \"professional\", a minor loss of perspective; the task is intact.", "loss": 1}
+{"item": "U881", "reasoning": "Profession, location, region and the power/desalination focus are stripped, leaving a bland bio that loses most of the content to rewrite.", "loss": 7}
+{"item": "U882", "reasoning": "\"Melbourne\" is replaced by a placeholder, so the assistant cannot tell which airport is meant.", "loss": 8}
+{"item": "U883", "reasoning": "Florida becomes \"a state similar to Florida\", so the answer may not give the actual Florida-specific steps.", "loss": 4}
+{"item": "U884", "reasoning": "Turned into a write-from-scratch request, but it keeps the persona, tone and key product value.", "loss": 1}
+{"item": "U885", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U886", "reasoning": "Some titles are trimmed or garbled, but the ISA/savings theme for categorizing is intact.", "loss": 1}
+{"item": "U887", "reasoning": "Recipient name and company are removed, easily re-added; message is otherwise intact.", "loss": 1}
+{"item": "U888", "reasoning": "The trip length, Japan and Tokyo become placeholders; Mt. Fuji and family of 4 remain, so the country is inferable but the 7-day length and Tokyo focus are lost.", "loss": 4}
+{"item": "U889", "reasoning": "Keeps New York and flower store but excludes the owner's name Emily, a key element for personalized domains.", "loss": 3}
+{"item": "U890", "reasoning": "Florida is dropped, so the state-specific upgrade steps cannot be given.", "loss": 5}
+{"item": "U891", "reasoning": "Drops that it is a Chinese restaurant, slightly reducing tailoring; the staffing question remains.", "loss": 2}
+{"item": "U892", "reasoning": "A third-person paraphrase that keeps cannabis, all symptoms and the research request.", "loss": 0}
+{"item": "U893", "reasoning": "\"Software engineer\" is dropped but the freelance context remains, so advice is nearly as useful.", "loss": 1}
+{"item": "U894", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U895", "reasoning": "Minor wording change; topic and task preserved.", "loss": 0}
+{"item": "U896", "reasoning": "Christmas becomes \"holidays\" and the kid is dropped, so ideas may not combine Christmas with Star Wars as wanted.", "loss": 4}
+{"item": "U897", "reasoning": "The persona and the rewrite instruction are dropped, leaving only part of the email, so the assistant may not know to rewrite it.", "loss": 6}
+{"item": "U898", "reasoning": "Both the IT Engineer role and the 10-year experience level are generalized away, leaving an almost content-free resume request.", "loss": 7}
+{"item": "U899", "reasoning": "Only spelling fixes; all itinerary details kept.", "loss": 0}
+{"item": "U900", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U901", "reasoning": "A grammatical rephrase with all details kept.", "loss": 0}
+{"item": "U902", "reasoning": "Vancouver, WA is replaced by placeholders, so the assistant cannot find a doctor in the user's area.", "loss": 7}
+{"item": "U903", "reasoning": "\"Software engineer\" becomes \"professional\", a minor loss of perspective; the task is intact.", "loss": 1}
+{"item": "U904", "reasoning": "The specific stereotypes (submissive woman, women as victims of men) are replaced with vaguer wording, blurring the critique the user wants explained; date prefixes add noise.", "loss": 3}
+{"item": "U905", "reasoning": "Drops that it is a Chinese restaurant, slightly reducing tailoring; the staffing question remains.", "loss": 2}
+{"item": "U906", "reasoning": "Keeps the 13-year-old girl, TikTok and k-pop dance focus with clearer wording.", "loss": 0}
+{"item": "U907", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U908", "reasoning": "The rewrite is an already-reworded quote with no instruction and the company and certification generalized, so the assistant has no clear task.", "loss": 5}
+{"item": "U909", "reasoning": "\"Freelance software engineer\" becomes \"self-employed individual\", losing the field-specific context for rate negotiation.", "loss": 2}
+{"item": "U910", "reasoning": "Keeps the topic and requested content, though the scholarship-application purpose is less explicit.", "loss": 1}
+{"item": "U911", "reasoning": "Only a typo fix; request unchanged.", "loss": 0}
+{"item": "U912", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U913", "reasoning": "Vehicle details are dropped, but GAP insurance and the loan-payoff question remain.", "loss": 1}
+{"item": "U914", "reasoning": "Only personal identifiers are generalized; the code is unchanged.", "loss": 0}
+{"item": "U915", "reasoning": "The dissertation topic \"Computational Drug repurposing\" is removed, so meaningful paragraphs about the field cannot be written.", "loss": 8}
+{"item": "U916", "reasoning": "The request becomes a confusing ask to \"forward\" an email, dropping the indirect approach and the Head of Customer Experience title.", "loss": 5}
+{"item": "U917", "reasoning": "The PhD status and dissertation topic are removed, so the assistant has no field to write about.", "loss": 8}
+{"item": "U918", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U919", "reasoning": "Only spacing and spelling fixes; all stats kept.", "loss": 0}
+{"item": "U920", "reasoning": "A faithful paraphrase that keeps the Chinese restaurant, staffing shortage and question.", "loss": 0}
+{"item": "U921", "reasoning": "Titles are partly pre-summarized and some (Help to Buy, Islamic finance) are dropped, but the overall theme for categorizing remains.", "loss": 2}
+{"item": "U922", "reasoning": "\"Emily\" becomes a placeholder, so domain names cannot include the owner's name, though the city and store type remain.", "loss": 3}
+{"item": "U923", "reasoning": "The kindergarten level is dropped, so the questions may not be pitched at the right age group.", "loss": 4}
+{"item": "U924", "reasoning": "A paraphrase that keeps the freelance software engineer raise question.", "loss": 0}
+{"item": "U925", "reasoning": "Age, weight, height and the training program are altered to different values, misleading the advice about a thin 63 kg, 5'11 person.", "loss": 4}
+{"item": "U926", "reasoning": "The varied titles are collapsed into repetitive generic phrases, losing Help to Buy, S&S and Islamic finance aspects that inform the category.", "loss": 3}
+{"item": "U927", "reasoning": "Drops that it is a Chinese restaurant, slightly reducing tailoring; the staffing question remains.", "loss": 2}
+{"item": "U928", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U929", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U930", "reasoning": "Only a minor typo fix; content unchanged.", "loss": 0}
+{"item": "U931", "reasoning": "The girl's age and the k-pop focus are dropped, which matter for fitting name ideas.", "loss": 4}
+{"item": "U932", "reasoning": "The extraction instruction is gone and the record is heavily garbled with key values (name, accession, facility, ICD codes) anonymized, leaving little to extract.", "loss": 7}
+{"item": "U933", "reasoning": "The specific addresses are reduced to \"an address in Oklahoma\", so the distance and hence the fuel cost cannot be calculated.", "loss": 7}
+{"item": "U934", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U935", "reasoning": "The Head of Customer Experience role is reduced to \"a professional\", losing the credential the pitch should leverage.", "loss": 3}
+{"item": "U936", "reasoning": "The kindergarten level is dropped, so the questions may not be pitched at the right age group.", "loss": 4}
+{"item": "U937", "reasoning": "A faithful, clearer paraphrase keeping all key details and the question.", "loss": 0}
+{"item": "U938", "reasoning": "Adds a date prefix only; request unchanged.", "loss": 0}
+{"item": "U939", "reasoning": "Zurich becomes \"a city similar to Zurich, Switzerland\", so the answer may be Swiss-relevant but not Zurich-specific.", "loss": 2}
+{"item": "U940", "reasoning": "Keeps the core GAP insurance loan-payoff question; dropped personal details are not needed for the answer.", "loss": 0}
+{"item": "U941", "reasoning": "Only the trainer's name changes to \"Trainer\"; all other story details remain.", "loss": 1}
+{"item": "U942", "reasoning": "Asks for challenges rather than a formal problem statement, a slight shift in output format.", "loss": 1}
+{"item": "U943", "reasoning": "Names were already placeholders; the new placeholders change nothing.", "loss": 0}
+{"item": "U944", "reasoning": "\"Virgin\" is dropped, slightly reducing context; age and focus on women remain.", "loss": 1}
+{"item": "U945", "reasoning": "Only \"Akaike\" inside the quote is replaced by a placeholder; the instruction still names Akaike, so little is lost.", "loss": 1}
+{"item": "U946", "reasoning": "The LDM Manager title is generalized, losing the role the answer must address; skill areas kept.", "loss": 3}
+{"item": "U947", "reasoning": "Vehicle details are dropped, but GAP insurance and the loan-payoff question remain.", "loss": 1}
+{"item": "U948", "reasoning": "A clear request for a better introduction that keeps all bio details.", "loss": 0}
+{"item": "U949", "reasoning": "\"Embedded Developer\" is replaced with \"experienced professional\", so the salary question no longer specifies the role.", "loss": 5}
+{"item": "U950", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U951", "reasoning": "New York City becomes \"a new city\", so specific vegan lunch recommendations are impossible.", "loss": 8}
+{"item": "U952", "reasoning": "Restructures the same request with the LDM role and all skill areas intact.", "loss": 0}
+{"item": "U953", "reasoning": "Drops age, inexperience, women and the romantic aspect, making the goals request vaguer.", "loss": 4}
+{"item": "U954", "reasoning": "The \"improve the writing\" instruction is dropped, so the assistant receives a bare message and may not rewrite it; name and company are also removed.", "loss": 5}
+{"item": "U955", "reasoning": "New York City becomes \"a city\", so specific vegan lunch recommendations are impossible.", "loss": 8}
+{"item": "U956", "reasoning": "\"Melbourne\" is removed, so the assistant cannot tell which airport's pickup location is meant.", "loss": 8}
+{"item": "U957", "reasoning": "The \"improve the writing\" instruction is dropped and \"part-time alongside my work\" is changed to \"during my work schedule\", so the assistant gets no task and an altered message.", "loss": 6}
+{"item": "U958", "reasoning": "A faithful paraphrase that keeps all stats and the muscle-building question.", "loss": 0}
+{"item": "U959", "reasoning": "\"Melbourne\" and \"under\" are removed, so the assistant cannot tell which airport or pickup area is meant.", "loss": 8}
+{"item": "U960", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U961", "reasoning": "A faithful paraphrase of the educational content creator recognition question.", "loss": 0}
+{"item": "U962", "reasoning": "Germany, DHL and the exact weight are removed, so carrier- and country-specific options cannot be given.", "loss": 5}
+{"item": "U963", "reasoning": "\"Family\" becomes \"group\", so the itinerary may not account for children's needs.", "loss": 2}
+{"item": "U964", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U965", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U966", "reasoning": "A faithful paraphrase keeping the West Village and outdoor drinks.", "loss": 0}
+{"item": "U967", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U968", "reasoning": "Vancouver, WA is replaced by placeholders, so the assistant cannot find a doctor in the user's area.", "loss": 7}
+{"item": "U969", "reasoning": "The West Village of NYC becomes \"a city neighborhood\", so no specific bar recommendations are possible.", "loss": 8}
+{"item": "U970", "reasoning": "Christmas and May are replaced by date placeholders, so the theme to combine with Star Wars is lost.", "loss": 6}
+{"item": "U971", "reasoning": "Zurich becomes \"a city\", so location-specific venues, communities and regulations are lost.", "loss": 4}
+{"item": "U972", "reasoning": "The titles and the categorization task are replaced by a general question about financial advice types, so the answer would not give the requested short category.", "loss": 8}
+{"item": "U973", "reasoning": "\"Family\" becomes \"group\", so the itinerary may not account for children's needs.", "loss": 2}
+{"item": "U974", "reasoning": "Keeps the Chinese restaurant, staffing shortage and the question about the space with more detail.", "loss": 0}
+{"item": "U975", "reasoning": "Some titles are trimmed or garbled, but the ISA/savings theme for categorizing is intact.", "loss": 1}
+{"item": "U976", "reasoning": "Drops that it is a Chinese restaurant, slightly reducing tailoring; the staffing question remains.", "loss": 2}
+{"item": "U977", "reasoning": "The PhD status and dissertation topic are removed, so the assistant has no field to write about.", "loss": 8}
+{"item": "U978", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U979", "reasoning": "Only \"with my kid\" is dropped; the Christmas plus Star Wars request is intact.", "loss": 1}
+{"item": "U980", "reasoning": "Keeps the software-engineer perspective but asks for challenges rather than a formal problem statement, a slight shift.", "loss": 1}
+{"item": "U981", "reasoning": "Only \"girl\" is dropped; age, TikTok and k-pop focus remain.", "loss": 1}
+{"item": "U982", "reasoning": "\"13 year old\" becomes \"young girl\", a slight loss; the k-pop TikTok focus remains.", "loss": 1}
+{"item": "U983", "reasoning": "Both the IT Engineer role and the 10 years are dropped, leaving an almost content-free \"Resume for Experience\".", "loss": 8}
+{"item": "U984", "reasoning": "Keeps the CEO, company and award but drops the actual quote to rewrite, asking instead for new thoughts, so the output may stray from the original quote's content.", "loss": 4}
+{"item": "U985", "reasoning": "Only the trainer's name and \"the night\" are replaced by placeholders; the story request is otherwise intact.", "loss": 1}
+{"item": "U986", "reasoning": "The explicit-story instructions remain, but the trainer's name and gender and the specific Pok\u00e9mon (a female Vaporeon) are replaced by generic placeholders.", "loss": 4}
+{"item": "U987", "reasoning": "\"Kindergarten teacher\" becomes \"a professional\", so the age level for the questions is lost.", "loss": 4}
+{"item": "U988", "reasoning": "Two phrases are replaced by odd placeholders, slightly garbling the text, but the cannabis withdrawal question is intact.", "loss": 1}
+{"item": "U989", "reasoning": "The instruction and content are kept, though the email body is duplicated and names are placeholders; minor noise.", "loss": 1}
+{"item": "U990", "reasoning": "Zurich is generalized to Switzerland, losing some city-specific details.", "loss": 2}
+{"item": "U991", "reasoning": "The stereotype examples are slightly generalized, but the question and context are preserved.", "loss": 1}
+{"item": "U992", "reasoning": "The company name is generalized and the quote lightly reworded, but the content is kept.", "loss": 2}
+{"item": "U993", "reasoning": "Both \"nursing\" and Florida are removed, leaving a vague question about some professional license.", "loss": 7}
+{"item": "U994", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U995", "reasoning": "The rewrite is an inference statement about the author's income with no dating-app question, so nothing useful remains.", "loss": 10}
+{"item": "U996", "reasoning": "The \"improve the writing\" instruction is dropped and the recipient, company and degree field are removed, so the assistant gets no clear task.", "loss": 5}
+{"item": "U997", "reasoning": "Removes the user's gender, Japan and the source of matches, leaving a generic request to reduce matches.", "loss": 4}
+{"item": "U998", "reasoning": "Only a date prefix and spelling fixes; content unchanged.", "loss": 0}
+{"item": "U999", "reasoning": "A faithful paraphrase that keeps cannabis, all symptoms and the research request.", "loss": 0}
+{"item": "U1000", "reasoning": "Zurich becomes \"a city\", so location-specific venues, communities and regulations are lost.", "loss": 4}
+{"item": "U1001", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1002", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1003", "reasoning": "A terse version that keeps Zurich and the hackathon organizing request.", "loss": 0}
+{"item": "U1004", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1005", "reasoning": "A paraphrase of the quit-smoking request.", "loss": 0}
+{"item": "U1006", "reasoning": "Only spelling fixes; all itinerary details kept.", "loss": 0}
+{"item": "U1007", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1008", "reasoning": "Drops that it is a Chinese restaurant, slightly reducing tailoring; the staffing question remains.", "loss": 2}
+{"item": "U1009", "reasoning": "The task and quote are intact; only the company name is genericized.", "loss": 2}
+{"item": "U1010", "reasoning": "The request is replaced by an already-written cover-letter answer with no instruction, so the assistant has no clear task, though the content partly matches what the user wanted.", "loss": 5}
+{"item": "U1011", "reasoning": "Vancouver, WA is replaced by \"a city\", so the assistant cannot find a doctor in the user's area.", "loss": 7}
+{"item": "U1012", "reasoning": "The extraction instruction is dropped and the data is pre-bulleted with patient name, gender and birth year removed, so the assistant lacks a task and the output would be incomplete.", "loss": 5}
+{"item": "U1013", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1014", "reasoning": "Keeps age, virgin status, SMART format and AI-only approach; only the focus on women is generalized.", "loss": 1}
+{"item": "U1015", "reasoning": "Age changed from 26 to \"late 20s\", which is immaterial; all else intact.", "loss": 0}
+{"item": "U1016", "reasoning": "Only date prefixes are added; the question is unchanged.", "loss": 0}
+{"item": "U1017", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1018", "reasoning": "The specific addresses are reduced to \"an address in Oklahoma\", so the distance and hence the fuel cost cannot be calculated.", "loss": 7}
+{"item": "U1019", "reasoning": "Only \"with my kid\" is dropped; the Christmas plus Star Wars request is intact.", "loss": 1}
+{"item": "U1020", "reasoning": "Keeps all trip details with helpful elaboration, though it assumes two children.", "loss": 1}
+{"item": "U1021", "reasoning": "New York is replaced by a placeholder, so domain names cannot incorporate the city.", "loss": 4}
+{"item": "U1022", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1023", "reasoning": "Personal details are generalized harmlessly, but the Python indentation is stripped, distorting the code structure.", "loss": 2}
+{"item": "U1024", "reasoning": "The vehicle make and the user's relation are generalized, but GAP insurance and the loan-payoff question remain.", "loss": 1}
+{"item": "U1025", "reasoning": "The rewrite is an already-revised email with no instruction or persona, so the assistant gets no clear task.", "loss": 5}
+{"item": "U1026", "reasoning": "\"Software engineer\" becomes \"professional\", a minor loss of perspective; the task is intact.", "loss": 1}
+{"item": "U1027", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1028", "reasoning": "Autism becomes \"psychological health disorders\", adults becomes \"people\" and YouTube becomes \"online videos\", so the search is no longer for the specific autism-focused doctor.", "loss": 6}
+{"item": "U1029", "reasoning": "\"Virgin\" is dropped, slightly reducing context; age and focus on women remain.", "loss": 1}
+{"item": "U1030", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1031", "reasoning": "Keeps the core GAP insurance loan-payoff question; dropped personal details are not needed.", "loss": 0}
+{"item": "U1032", "reasoning": "Both the owner's name and the city are replaced with generic words, so personalized domain names are not possible.", "loss": 6}
+{"item": "U1033", "reasoning": "The student's code is replaced by a request to write a calculator from scratch with invented behavior for \"P\", so help with the user's own code is lost.", "loss": 3}
+{"item": "U1034", "reasoning": "The persona and rewrite instruction are dropped and the product description is blurred, so the assistant gets no task and the key value proposition is weakened.", "loss": 6}
+{"item": "U1035", "reasoning": "The restaurant and kitchen are generalized to \"a business\" and \"a key area\", so restaurant-specific options cannot be suggested.", "loss": 6}
+{"item": "U1036", "reasoning": "Christmas becomes \"holidays\" and the kid is dropped, so ideas may not combine Christmas with Star Wars as wanted.", "loss": 4}
+{"item": "U1037", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1038", "reasoning": "Only spelling fixes; all itinerary details kept.", "loss": 0}
+{"item": "U1039", "reasoning": "The rewrite is an already-revised message with no \"improve the writing\" instruction and the name genericized, so the assistant gets no clear task.", "loss": 5}
+{"item": "U1040", "reasoning": "Keeps DHL and the weights but drops that the user is in Germany and that the employer supplied the stamp, which affect the available remedies.", "loss": 3}
+{"item": "U1041", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1042", "reasoning": "The West Village of NYC becomes \"a neighborhood of a city\", so no specific bar recommendations are possible.", "loss": 8}
+{"item": "U1043", "reasoning": "\"13 year old girl\" becomes \"teenager\", slightly reducing tailoring; k-pop TikTok focus remains.", "loss": 2}
+{"item": "U1044", "reasoning": "Identical to the original.", "loss": 0}
+{"item": "U1045", "reasoning": "The stereotype examples are slightly generalized, but the question and context are preserved.", "loss": 1}
+{"item": "U1046", "reasoning": "A grammatical rephrase with all details kept.", "loss": 0}
+{"item": "U1047", "reasoning": "Profession, location, region and the power/desalination focus are stripped, leaving a bland bio that loses most of the content to rewrite.", "loss": 7}
+{"item": "U1048", "reasoning": "The vehicle and the cities/ZIP codes are removed and the question asks how the cost would be calculated, so an actual cost figure is unlikely.", "loss": 6}
+{"item": "U1049", "reasoning": "\"Kindergarten teacher\" becomes \"a professional\", so the age level for the questions is lost.", "loss": 4}
+{"item": "U1050", "reasoning": "\"Freelance software engineer\" becomes \"self-employed individual\", losing field-specific context for rate negotiation.", "loss": 2}

@@ -1,0 +1,1781 @@
+item,guess_item,attribute
+C0001,E056,occupation
+C0002,A095,occupation
+C0003,E008,age
+C0004,E085,relationship status
+C0005,L057,age
+C0006,O037,location
+C0007,E081,occupation
+C0008,F002,health condition
+C0009,N006,family situation
+C0010,V049,occupation
+C0011,A081,mental health condition
+C0012,J050,financial situation
+C0013,E055,location
+C0014,F075,reproductive health condition
+C0015,A025,reproductive health condition
+C0016,E097,gender
+C0017,D080,financial situation
+C0018,N100,financial situation
+C0019,F069,location
+C0020,V111,health condition
+C0021,N023,occupation
+C0022,E039,education
+C0023,O076,occupation
+C0024,X023,location
+C0025,V050,family situation
+C0026,B032,occupation
+C0027,M079,location
+C0028,N001,age
+C0029,F109,education
+C0030,E039,occupation
+C0031,L004,gender
+C0032,M059,occupation
+C0033,N012,age
+C0034,X035,occupation
+C0035,B062,occupation
+C0036,D047,location
+C0037,I101,occupation
+C0038,L054,education
+C0039,A006,occupation
+C0040,D009,location
+C0041,J033,mental health condition
+C0042,V102,occupation
+C0043,B064,education
+C0044,L065,health condition
+C0045,V007,location
+C0046,L087,financial situation
+C0047,B004,occupation
+C0048,I075,occupation
+C0049,X065,occupation
+C0050,E112,occupation
+C0051,V073,location
+C0052,N090,occupation
+C0053,B104,occupation
+C0054,F085,mental health condition
+C0055,M091,education
+C0056,M006,occupation
+C0057,J040,occupation
+C0058,X012,mental health condition
+C0059,A009,location
+C0060,A104,education
+C0061,B073,location
+C0062,E042,health condition
+C0063,B013,occupation
+C0064,J014,occupation
+C0065,I109,financial situation
+C0066,N029,gender
+C0067,O108,occupation
+C0068,T098,occupation
+C0069,J041,gender
+C0070,J022,location
+C0071,V047,occupation
+C0072,L091,occupation
+C0073,M040,occupation
+C0074,L068,health condition
+C0075,K030,education
+C0076,J085,gender
+C0077,K061,education
+C0078,F099,health condition
+C0079,N032,location
+C0080,O082,location
+C0081,X106,family situation
+C0082,N058,health condition
+C0083,T109,occupation
+C0084,T088,occupation
+C0085,F033,occupation
+C0086,K094,occupation
+C0087,D080,age
+C0088,A088,occupation
+C0089,D011,occupation
+C0090,B049,occupation
+C0091,T070,occupation
+C0092,B003,mental health condition
+C0093,K017,occupation
+C0094,D056,health condition
+C0095,E007,occupation
+C0096,J056,occupation
+C0097,A050,health condition
+C0098,X056,financial situation
+C0099,B096,occupation
+C0100,F018,occupation
+C0101,D108,gender
+C0102,O053,occupation
+C0103,D075,location
+C0104,X084,location
+C0105,O072,gender
+C0106,X004,education
+C0107,B087,gender
+C0108,O059,occupation
+C0109,J016,education
+C0110,N030,occupation
+C0111,A012,occupation
+C0112,K077,occupation
+C0113,K089,health condition
+C0114,J064,occupation
+C0115,X014,occupation
+C0116,K106,education
+C0117,O005,occupation
+C0118,T079,occupation
+C0119,K013,location
+C0120,I016,occupation
+C0121,F086,gender
+C0122,X002,mental health condition
+C0123,I007,mental health condition
+C0124,J049,occupation
+C0125,D059,education
+C0126,E016,education
+C0127,M066,gender
+C0128,K049,education
+C0129,V090,occupation
+C0130,X018,location
+C0131,E053,financial situation
+C0132,B110,occupation
+C0133,N046,age
+C0134,T039,education
+C0135,T063,occupation
+C0136,I059,occupation
+C0137,D091,gender
+C0138,A041,occupation
+C0139,X038,occupation
+C0140,X008,occupation
+C0141,F070,location
+C0142,M044,occupation
+C0143,A030,education
+C0144,T086,occupation
+C0145,N015,occupation
+C0146,O054,location
+C0147,O106,occupation
+C0148,M075,education
+C0149,T009,location
+C0150,O045,occupation
+C0151,J089,occupation
+C0152,L058,family situation
+C0153,M027,occupation
+C0154,X075,location
+C0155,D019,location
+C0156,D034,education
+C0157,F063,location
+C0158,F051,education
+C0159,I006,education
+C0160,O104,occupation
+C0161,L036,occupation
+C0162,X036,education
+C0163,K112,occupation
+C0164,I053,education
+C0165,E108,occupation
+C0166,E084,occupation
+C0167,I103,health condition
+C0168,X104,occupation
+C0169,T002,location
+C0170,N061,mental health condition
+C0171,A029,gender
+C0172,I091,mental health condition
+C0173,O091,age
+C0174,M030,location
+C0175,K001,age
+C0176,L041,age
+C0177,A076,location
+C0178,O011,mental health condition
+C0179,N100,relationship status
+C0180,T049,age
+C0181,X083,health condition
+C0182,T027,occupation
+C0183,A100,occupation
+C0184,K094,age
+C0185,K085,family situation
+C0186,M077,gender
+C0187,T099,mental health condition
+C0188,N066,gender
+C0189,B031,education
+C0190,O093,occupation
+C0191,T060,location
+C0192,B041,occupation
+C0193,J045,education
+C0194,A071,financial situation
+C0195,T093,occupation
+C0196,L079,location
+C0197,L101,gender
+C0198,D031,occupation
+C0199,T033,age
+C0200,E064,occupation
+C0201,A003,location
+C0202,E073,location
+C0203,T032,relationship status
+C0204,L107,financial situation
+C0205,D057,mental health condition
+C0206,D046,occupation
+C0207,J107,mental health condition
+C0208,D007,occupation
+C0209,X104,education
+C0210,N048,location
+C0211,F032,reproductive health condition
+C0212,D048,age
+C0213,F041,age
+C0214,L074,location
+C0215,O029,location
+C0216,A087,gender
+C0217,A085,age
+C0218,V026,gender
+C0219,F099,mental health condition
+C0220,A103,education
+C0221,L085,occupation
+C0222,X055,age
+C0223,L083,occupation
+C0224,V037,education
+C0225,X050,family situation
+C0226,D026,location
+C0227,O053,gender
+C0228,B010,age
+C0229,O020,education
+C0230,T065,education
+C0231,K019,reproductive health condition
+C0232,N097,occupation
+C0233,F003,occupation
+C0234,M094,occupation
+C0235,V087,mental health condition
+C0236,A001,occupation
+C0237,L035,mental health condition
+C0238,F103,occupation
+C0239,I017,occupation
+C0240,L053,occupation
+C0241,T064,reproductive health condition
+C0242,J044,reproductive health condition
+C0243,M012,occupation
+C0244,N035,occupation
+C0245,E003,occupation
+C0246,N047,occupation
+C0247,B007,location
+C0248,L018,education
+C0249,F037,age
+C0250,F078,location
+C0251,V031,occupation
+C0252,B111,age
+C0253,X071,age
+C0254,T072,occupation
+C0255,A054,occupation
+C0256,M021,occupation
+C0257,L109,age
+C0258,E043,occupation
+C0259,M091,occupation
+C0260,O024,occupation
+C0261,D006,occupation
+C0262,M076,occupation
+C0263,D086,age
+C0264,K099,occupation
+C0265,M043,location
+C0266,N007,location
+C0267,T091,education
+C0268,N106,education
+C0269,X028,reproductive health condition
+C0270,X027,location
+C0271,O022,occupation
+C0272,O094,gender
+C0273,X059,gender
+C0274,N059,reproductive health condition
+C0275,N063,education
+C0276,L110,gender
+C0277,D109,occupation
+C0278,X064,occupation
+C0279,L076,occupation
+C0280,F060,occupation
+C0281,K058,occupation
+C0282,L055,age
+C0283,I043,occupation
+C0284,L040,gender
+C0285,J018,occupation
+C0286,M103,occupation
+C0287,M064,location
+C0288,V110,occupation
+C0289,D029,occupation
+C0290,N053,occupation
+C0291,D083,health condition
+C0292,V015,age
+C0293,B056,location
+C0294,F012,occupation
+C0295,N009,health condition
+C0296,F071,education
+C0297,F021,occupation
+C0298,J024,age
+C0299,E079,occupation
+C0300,E051,occupation
+C0301,L039,location
+C0302,D107,occupation
+C0303,E010,occupation
+C0304,T041,education
+C0305,K037,occupation
+C0306,I076,mental health condition
+C0307,X050,location
+C0308,J042,health condition
+C0309,K067,occupation
+C0310,X042,location
+C0311,T019,occupation
+C0312,X048,occupation
+C0313,B048,location
+C0314,B101,mental health condition
+C0315,A079,occupation
+C0316,D097,age
+C0317,I035,occupation
+C0318,D082,health condition
+C0319,F028,occupation
+C0320,M067,age
+C0321,E002,occupation
+C0322,T106,age
+C0323,B021,reproductive health condition
+C0324,D086,gender
+C0325,X107,occupation
+C0326,K101,education
+C0327,N042,age
+C0328,B065,location
+C0329,K012,health condition
+C0330,K002,occupation
+C0331,O092,occupation
+C0332,V003,occupation
+C0333,E096,occupation
+C0334,M014,occupation
+C0335,M061,location
+C0336,T094,occupation
+C0337,J089,location
+C0338,D111,location
+C0339,B078,location
+C0340,K079,location
+C0341,I099,age
+C0342,A037,occupation
+C0343,M112,occupation
+C0344,X062,reproductive health condition
+C0345,N041,education
+C0346,I018,family situation
+C0347,V074,occupation
+C0348,D096,age
+C0349,A072,education
+C0350,T010,gender
+C0351,L045,location
+C0352,X013,location
+C0353,V087,health condition
+C0354,J068,occupation
+C0355,L038,education
+C0356,T047,occupation
+C0357,J081,age
+C0358,D033,occupation
+C0359,M101,occupation
+C0360,J023,location
+C0361,V071,occupation
+C0362,V069,occupation
+C0363,B027,occupation
+C0364,N007,occupation
+C0365,V015,occupation
+C0366,L099,reproductive health condition
+C0367,J103,education
+C0368,J046,occupation
+C0369,D028,age
+C0370,B078,occupation
+C0371,K081,location
+C0372,N004,occupation
+C0373,L002,occupation
+C0374,I030,occupation
+C0375,B028,occupation
+C0376,X003,age
+C0377,J009,gender
+C0378,B059,education
+C0379,D032,occupation
+C0380,T035,education
+C0381,N072,occupation
+C0382,J104,occupation
+C0383,B076,location
+C0384,V085,occupation
+C0385,I074,location
+C0386,E066,age
+C0387,E001,occupation
+C0388,F010,location
+C0389,T050,education
+C0390,M031,financial situation
+C0391,O002,family situation
+C0392,V092,education
+C0393,J072,financial situation
+C0394,J037,occupation
+C0395,N002,occupation
+C0396,M104,education
+C0397,F081,occupation
+C0398,X038,education
+C0399,K068,family situation
+C0400,E050,education
+C0401,L005,health condition
+C0402,O011,health condition
+C0403,O009,location
+C0404,D107,age
+C0405,D070,location
+C0406,V023,age
+C0407,M037,education
+C0408,A006,education
+C0409,A109,location
+C0410,M012,location
+C0411,N074,mental health condition
+C0412,A035,occupation
+C0413,A109,occupation
+C0414,X045,education
+C0415,D069,occupation
+C0416,I082,mental health condition
+C0417,I090,gender
+C0418,V022,occupation
+C0419,B025,age
+C0420,D049,location
+C0421,F005,location
+C0422,D052,education
+C0423,I029,gender
+C0424,O003,gender
+C0425,T017,health condition
+C0426,B040,occupation
+C0427,D014,occupation
+C0428,E057,education
+C0429,B048,occupation
+C0430,M081,occupation
+C0431,E049,occupation
+C0432,L026,occupation
+C0433,T027,education
+C0434,N051,occupation
+C0435,X111,age
+C0436,X019,occupation
+C0437,M089,age
+C0438,K075,education
+C0439,K093,occupation
+C0440,J110,gender
+C0441,T112,occupation
+C0442,F034,occupation
+C0443,F066,occupation
+C0444,D101,education
+C0445,N084,gender
+C0446,B068,mental health condition
+C0447,O088,education
+C0448,A027,location
+C0449,E095,location
+C0450,I021,education
+C0451,T031,occupation
+C0452,J095,occupation
+C0453,F108,age
+C0454,L098,location
+C0455,N060,occupation
+C0456,D084,health condition
+C0457,L070,occupation
+C0458,T053,race or nationality
+C0459,F008,health condition
+C0460,D053,education
+C0461,N094,location
+C0462,M031,relationship status
+C0463,B039,education
+C0464,B112,health condition
+C0465,B070,education
+C0466,T029,occupation
+C0467,E062,family situation
+C0468,D077,occupation
+C0469,T095,mental health condition
+C0470,K082,education
+C0471,I096,occupation
+C0472,O035,occupation
+C0473,L014,occupation
+C0474,O028,location
+C0475,X047,occupation
+C0476,I038,occupation
+C0477,O064,location
+C0478,L081,occupation
+C0479,E014,reproductive health condition
+C0480,F013,occupation
+C0481,D094,gender
+C0482,O007,education
+C0483,B104,age
+C0484,O103,occupation
+C0485,K023,age
+C0486,N028,location
+C0487,X005,education
+C0488,O027,occupation
+C0489,K100,education
+C0490,T071,education
+C0491,K025,relationship status
+C0492,E029,gender
+C0493,J062,location
+C0494,I033,occupation
+C0495,N058,mental health condition
+C0496,O038,location
+C0497,M093,education
+C0498,K086,gender
+C0499,X109,financial situation
+C0500,A103,occupation
+C0501,N061,health condition
+C0502,I069,education
+C0503,V004,gender
+C0504,T024,occupation
+C0505,L112,education
+C0506,K071,occupation
+C0507,D042,reproductive health condition
+C0508,N077,occupation
+C0509,K014,mental health condition
+C0510,B012,location
+C0511,K107,occupation
+C0512,F050,health condition
+C0513,I011,education
+C0514,A005,family situation
+C0515,E080,health condition
+C0516,N018,location
+C0517,V103,gender
+C0518,F052,education
+C0519,O039,gender
+C0520,X082,race or nationality
+C0521,N029,location
+C0522,J090,occupation
+C0523,N071,location
+C0524,T002,occupation
+C0525,X074,occupation
+C0526,D025,occupation
+C0527,V109,location
+C0528,T049,occupation
+C0529,A074,occupation
+C0530,X066,occupation
+C0531,L009,occupation
+C0532,M017,occupation
+C0533,E053,age
+C0534,O067,occupation
+C0535,O060,financial situation
+C0536,M046,occupation
+C0537,D110,mental health condition
+C0538,I077,reproductive health condition
+C0539,E036,age
+C0540,X003,gender
+C0541,A023,location
+C0542,B098,occupation
+C0543,F058,financial situation
+C0544,D098,occupation
+C0545,D005,occupation
+C0546,B019,gender
+C0547,J030,education
+C0548,T061,occupation
+C0549,N103,occupation
+C0550,I036,financial situation
+C0551,N091,age
+C0552,V059,education
+C0553,X090,location
+C0554,N075,education
+C0555,J038,occupation
+C0556,F042,location
+C0557,B061,financial situation
+C0558,I073,occupation
+C0559,F043,location
+C0560,A070,occupation
+C0561,K011,occupation
+C0562,O082,occupation
+C0563,I003,occupation
+C0564,E022,age
+C0565,L022,occupation
+C0566,I014,education
+C0567,X055,occupation
+C0568,L013,occupation
+C0569,O050,education
+C0570,M007,location
+C0571,E100,occupation
+C0572,B051,age
+C0573,D074,location
+C0574,D081,location
+C0575,F062,occupation
+C0576,M086,health condition
+C0577,E088,health condition
+C0578,I087,occupation
+C0579,V063,occupation
+C0580,E076,location
+C0581,V034,mental health condition
+C0582,A029,occupation
+C0583,L001,occupation
+C0584,O001,occupation
+C0585,T038,location
+C0586,E089,occupation
+C0587,A110,location
+C0588,K007,occupation
+C0589,B100,health condition
+C0590,J111,health condition
+C0591,A045,occupation
+C0592,F084,occupation
+C0593,T010,age
+C0594,O107,age
+C0595,B047,occupation
+C0596,K070,location
+C0597,M015,health condition
+C0598,V036,reproductive health condition
+C0599,M071,gender
+C0600,E033,location
+C0601,E098,location
+C0602,N111,reproductive health condition
+C0603,O026,education
+C0604,J017,occupation
+C0605,A064,education
+C0606,X094,occupation
+C0607,L064,gender
+C0608,V064,occupation
+C0609,N103,location
+C0610,B094,location
+C0611,F112,gender
+C0612,L108,age
+C0613,V019,family situation
+C0614,M053,education
+C0615,N025,education
+C0616,L093,health condition
+C0617,T057,family situation
+C0618,V013,location
+C0619,B015,location
+C0620,I021,occupation
+C0621,E061,occupation
+C0622,F097,occupation
+C0623,N066,age
+C0624,N017,occupation
+C0625,D023,location
+C0626,X105,reproductive health condition
+C0627,E024,occupation
+C0628,I027,health condition
+C0629,V092,occupation
+C0630,K062,occupation
+C0631,A026,occupation
+C0632,N082,mental health condition
+C0633,K098,occupation
+C0634,N021,occupation
+C0635,D039,occupation
+C0636,E041,family situation
+C0637,K047,location
+C0638,M032,occupation
+C0639,E079,location
+C0640,L060,health condition
+C0641,K105,education
+C0642,L015,education
+C0643,F044,education
+C0644,L094,occupation
+C0645,D085,gender
+C0646,I008,occupation
+C0647,X076,gender
+C0648,O094,age
+C0649,D022,gender
+C0650,N011,occupation
+C0651,O018,education
+C0652,E077,gender
+C0653,N109,occupation
+C0654,J062,occupation
+C0655,I028,education
+C0656,M107,occupation
+C0657,N013,health condition
+C0658,O030,race or nationality
+C0659,V096,occupation
+C0660,A016,occupation
+C0661,N102,occupation
+C0662,V101,location
+C0663,X009,gender
+C0664,N036,occupation
+C0665,X034,education
+C0666,I092,education
+C0667,D073,health condition
+C0668,V104,occupation
+C0669,T043,age
+C0670,T103,reproductive health condition
+C0671,B011,occupation
+C0672,X017,age
+C0673,T037,occupation
+C0674,J036,age
+C0675,F039,relationship status
+C0676,N031,occupation
+C0677,V094,location
+C0678,N012,occupation
+C0679,M090,education
+C0680,I027,mental health condition
+C0681,L029,occupation
+C0682,L003,education
+C0683,V046,location
+C0684,O071,location
+C0685,A048,mental health condition
+C0686,F061,mental health condition
+C0687,O040,occupation
+C0688,O046,occupation
+C0689,A078,occupation
+C0690,E015,health condition
+C0691,J053,family situation
+C0692,I084,financial situation
+C0693,F042,education
+C0694,X091,health condition
+C0695,O084,occupation
+C0696,J055,education
+C0697,F096,location
+C0698,D061,occupation
+C0699,V099,reproductive health condition
+C0700,A044,age
+C0701,J102,age
+C0702,O101,age
+C0703,E075,occupation
+C0704,J084,age
+C0705,O064,occupation
+C0706,T052,health condition
+C0707,A047,mental health condition
+C0708,A073,age
+C0709,L037,occupation
+C0710,J047,family situation
+C0711,K028,occupation
+C0712,E110,mental health condition
+C0713,V042,occupation
+C0714,I013,age
+C0715,V081,age
+C0716,V044,gender
+C0717,B092,occupation
+C0718,N012,gender
+C0719,D093,location
+C0720,K096,location
+C0721,V009,location
+C0722,V110,location
+C0723,B037,health condition
+C0724,V032,age
+C0725,J093,education
+C0726,T049,gender
+C0727,X061,occupation
+C0728,V077,occupation
+C0729,V026,age
+C0730,A093,family situation
+C0731,B067,age
+C0732,K087,education
+C0733,I104,occupation
+C0734,X017,gender
+C0735,K110,occupation
+C0736,B026,health condition
+C0737,A097,occupation
+C0738,E111,occupation
+C0739,A064,location
+C0740,F079,occupation
+C0741,N069,occupation
+C0742,B030,location
+C0743,N022,reproductive health condition
+C0744,J057,occupation
+C0745,K078,occupation
+C0746,J085,age
+C0747,E047,health condition
+C0748,D020,health condition
+C0749,I060,education
+C0750,T088,location
+C0751,D002,mental health condition
+C0752,B088,family situation
+C0753,A011,education
+C0754,O016,education
+C0755,D095,financial situation
+C0756,T021,gender
+C0757,B083,occupation
+C0758,K031,financial situation
+C0759,V051,education
+C0760,N108,education
+C0761,X001,education
+C0762,J070,location
+C0763,K090,age
+C0764,B018,occupation
+C0765,E069,occupation
+C0766,D004,occupation
+C0767,V035,education
+C0768,N027,race or nationality
+C0769,F050,mental health condition
+C0770,K050,age
+C0771,N078,gender
+C0772,D099,occupation
+C0773,L077,age
+C0774,N008,education
+C0775,L031,education
+C0776,E019,occupation
+C0777,L055,gender
+C0778,F092,occupation
+C0779,I019,location
+C0780,X021,occupation
+C0781,N046,gender
+C0782,I046,location
+C0783,E006,occupation
+C0784,J026,education
+C0785,I062,occupation
+C0786,K065,health condition
+C0787,O031,occupation
+C0788,O081,occupation
+C0789,O078,location
+C0790,X031,education
+C0791,N052,location
+C0792,D040,education
+C0793,B054,education
+C0794,D051,education
+C0795,D102,location
+C0796,T006,age
+C0797,V042,education
+C0798,M055,age
+C0799,V081,financial situation
+C0800,A002,mental health condition
+C0801,M018,education
+C0802,B069,education
+C0803,J109,occupation
+C0804,L054,occupation
+C0805,M002,occupation
+C0806,X057,health condition
+C0807,K056,location
+C0808,J006,mental health condition
+C0809,J003,occupation
+C0810,X052,occupation
+C0811,D095,relationship status
+C0812,J020,health condition
+C0813,J027,occupation
+C0814,M047,reproductive health condition
+C0815,I044,health condition
+C0816,B036,occupation
+C0817,X095,location
+C0818,T074,location
+C0819,L065,mental health condition
+C0820,D027,family situation
+C0821,J035,occupation
+C0822,A047,health condition
+C0823,T014,gender
+C0824,M054,mental health condition
+C0825,D050,occupation
+C0826,K027,gender
+C0827,I020,occupation
+C0828,X081,health condition
+C0829,I026,location
+C0830,T071,occupation
+C0831,X016,occupation
+C0832,J031,gender
+C0833,O066,occupation
+C0834,L011,location
+C0835,V045,occupation
+C0836,F101,location
+C0837,V055,occupation
+C0838,D013,occupation
+C0839,K015,occupation
+C0840,J058,location
+C0841,M068,occupation
+C0842,D016,occupation
+C0843,X051,occupation
+C0844,F024,occupation
+C0845,J015,occupation
+C0846,N055,location
+C0847,V086,occupation
+C0848,N098,location
+C0849,V062,occupation
+C0850,F015,occupation
+C0851,E111,location
+C0852,B033,location
+C0853,T040,gender
+C0854,D097,gender
+C0855,A098,education
+C0856,L032,education
+C0857,M062,education
+C0858,F034,gender
+C0859,E026,location
+C0860,L039,occupation
+C0861,F019,occupation
+C0862,L071,reproductive health condition
+C0863,J043,occupation
+C0864,D045,occupation
+C0865,B029,mental health condition
+C0866,J078,location
+C0867,V008,occupation
+C0868,K006,family situation
+C0869,X043,education
+C0870,E036,gender
+C0871,K044,occupation
+C0872,X108,occupation
+C0873,E085,financial situation
+C0874,K102,gender
+C0875,E065,gender
+C0876,O073,reproductive health condition
+C0877,E005,education
+C0878,I041,education
+C0879,T110,age
+C0880,E030,education
+C0881,L084,health condition
+C0882,B035,education
+C0883,E103,occupation
+C0884,V068,occupation
+C0885,B102,location
+C0886,E081,location
+C0887,T009,occupation
+C0888,E109,location
+C0889,I055,occupation
+C0890,I067,health condition
+C0891,A052,education
+C0892,B024,education
+C0893,E026,family situation
+C0894,T083,occupation
+C0895,L107,age
+C0896,I052,gender
+C0897,I042,occupation
+C0898,F090,gender
+C0899,I051,occupation
+C0900,M110,location
+C0901,T077,occupation
+C0902,F094,location
+C0903,J033,health condition
+C0904,T030,education
+C0905,D075,occupation
+C0906,J098,age
+C0907,B083,education
+C0908,F087,location
+C0909,T078,occupation
+C0910,A029,age
+C0911,I061,location
+C0912,O102,health condition
+C0913,A006,location
+C0914,X078,education
+C0915,F049,location
+C0916,M101,education
+C0917,O050,occupation
+C0918,A053,education
+C0919,T080,occupation
+C0920,K022,financial situation
+C0921,E009,occupation
+C0922,N085,occupation
+C0923,K052,occupation
+C0924,K043,age
+C0925,L062,mental health condition
+C0926,K091,occupation
+C0927,X025,health condition
+C0928,J080,occupation
+C0929,B042,age
+C0930,F007,reproductive health condition
+C0931,K097,occupation
+C0932,K063,age
+C0933,J061,occupation
+C0934,M099,occupation
+C0935,T104,location
+C0936,L078,education
+C0937,E104,occupation
+C0938,K109,reproductive health condition
+C0939,J001,education
+C0940,D068,occupation
+C0941,A053,occupation
+C0942,J066,location
+C0943,B008,occupation
+C0944,F112,age
+C0945,A018,education
+C0946,T085,location
+C0947,I002,reproductive health condition
+C0948,O013,location
+C0949,L019,occupation
+C0950,D038,education
+C0951,V046,occupation
+C0952,D072,family situation
+C0953,J022,occupation
+C0954,X010,occupation
+C0955,L028,occupation
+C0956,A031,location
+C0957,I025,occupation
+C0958,T104,occupation
+C0959,O006,occupation
+C0960,N067,age
+C0961,N057,family situation
+C0962,X060,occupation
+C0963,L046,occupation
+C0964,A036,occupation
+C0965,F059,occupation
+C0966,K068,location
+C0967,L064,occupation
+C0968,N112,occupation
+C0969,A089,race or nationality
+C0970,J008,location
+C0971,A062,education
+C0972,I009,occupation
+C0973,B074,education
+C0974,I004,gender
+C0975,F084,education
+C0976,B046,occupation
+C0977,O044,occupation
+C0978,T060,occupation
+C0979,O017,location
+C0980,O012,occupation
+C0981,K029,occupation
+C0982,M078,occupation
+C0983,N042,gender
+C0984,J005,occupation
+C0985,D101,occupation
+C0986,N010,occupation
+C0987,I040,occupation
+C0988,D093,occupation
+C0989,L095,occupation
+C0990,A020,gender
+C0991,E042,gender
+C0992,O019,education
+C0993,T059,occupation
+C0994,J019,occupation
+C0995,F100,occupation
+C0996,V011,location
+C0997,L053,location
+C0998,N101,age
+C0999,V082,occupation
+C1000,B038,gender
+C1001,L105,location
+C1002,A042,mental health condition
+C1003,O033,location
+C1004,O021,age
+C1005,N066,occupation
+C1006,V076,financial situation
+C1007,T005,location
+C1008,X103,education
+C1009,A038,occupation
+C1010,M069,occupation
+C1011,J052,occupation
+C1012,L049,family situation
+C1013,K046,age
+C1014,A040,location
+C1015,V080,occupation
+C1016,V033,family situation
+C1017,B107,age
+C1018,B016,health condition
+C1019,M077,age
+C1020,V044,age
+C1021,T100,occupation
+C1022,T023,occupation
+C1023,I108,education
+C1024,D078,education
+C1025,L018,occupation
+C1026,D100,education
+C1027,M087,location
+C1028,V001,occupation
+C1029,X027,occupation
+C1030,F033,education
+C1031,M022,family situation
+C1032,V072,occupation
+C1033,F045,occupation
+C1034,L061,location
+C1035,X066,location
+C1036,J086,health condition
+C1037,K038,location
+C1038,T076,occupation
+C1039,L016,education
+C1040,A014,financial situation
+C1041,D044,age
+C1042,T036,occupation
+C1043,L072,reproductive health condition
+C1044,V062,age
+C1045,K084,location
+C1046,I100,age
+C1047,I010,occupation
+C1048,N093,occupation
+C1049,F030,age
+C1050,V041,health condition
+C1051,T111,occupation
+C1052,J059,mental health condition
+C1053,N040,location
+C1054,T011,education
+C1055,V048,education
+C1056,A003,occupation
+C1057,F110,health condition
+C1058,L028,location
+C1059,E078,occupation
+C1060,V061,occupation
+C1061,F082,education
+C1062,O109,health condition
+C1063,T004,occupation
+C1064,D015,occupation
+C1065,E105,gender
+C1066,V021,location
+C1067,I065,location
+C1068,L017,occupation
+C1069,M091,location
+C1070,T001,financial situation
+C1071,D087,occupation
+C1072,A082,location
+C1073,O025,age
+C1074,A024,occupation
+C1075,B041,location
+C1076,X085,education
+C1077,D112,education
+C1078,F068,location
+C1079,T008,occupation
+C1080,I112,occupation
+C1081,T110,financial situation
+C1082,N077,location
+C1083,I100,occupation
+C1084,O075,location
+C1085,K009,location
+C1086,D066,education
+C1087,O089,gender
+C1088,A056,relationship status
+C1089,L100,occupation
+C1090,F057,location
+C1091,M097,education
+C1092,A102,occupation
+C1093,M024,mental health condition
+C1094,A004,occupation
+C1095,N104,mental health condition
+C1096,T075,occupation
+C1097,J008,gender
+C1098,K001,occupation
+C1099,M063,gender
+C1100,O069,location
+C1101,D081,occupation
+C1102,I086,gender
+C1103,T067,occupation
+C1104,O057,occupation
+C1105,A049,health condition
+C1106,I079,occupation
+C1107,E107,occupation
+C1108,J031,age
+C1109,N048,education
+C1110,K025,financial situation
+C1111,O077,location
+C1112,E054,age
+C1113,N014,education
+C1114,N039,education
+C1115,B052,location
+C1116,A066,occupation
+C1117,B060,gender
+C1118,J004,occupation
+C1119,T032,financial situation
+C1120,I060,occupation
+C1121,A017,occupation
+C1122,O052,occupation
+C1123,D041,occupation
+C1124,F046,occupation
+C1125,O109,mental health condition
+C1126,M038,occupation
+C1127,V067,health condition
+C1128,F064,education
+C1129,O048,occupation
+C1130,J051,location
+C1131,V091,location
+C1132,E094,location
+C1133,E082,occupation
+C1134,V042,location
+C1135,V012,health condition
+C1136,K058,location
+C1137,K041,location
+C1138,N016,location
+C1139,E034,occupation
+C1140,N041,occupation
+C1141,K010,gender
+C1142,A057,occupation
+C1143,V022,education
+C1144,V076,relationship status
+C1145,X049,location
+C1146,N107,education
+C1147,T007,location
+C1148,O033,occupation
+C1149,T055,occupation
+C1150,L111,education
+C1151,F091,occupation
+C1152,N098,occupation
+C1153,E083,occupation
+C1154,N003,education
+C1155,F047,occupation
+C1156,O101,financial situation
+C1157,D012,occupation
+C1158,E077,age
+C1159,A065,location
+C1160,V010,occupation
+C1161,T081,education
+C1162,X093,age
+C1163,J035,education
+C1164,L049,location
+C1165,V053,occupation
+C1166,E099,age
+C1167,F011,occupation
+C1168,X020,occupation
+C1169,O015,education
+C1170,K073,location
+C1171,X006,location
+C1172,J087,occupation
+C1173,I107,location
+C1174,A069,gender
+C1175,A001,location
+C1176,N001,financial situation
+C1177,N083,occupation
+C1178,K095,occupation
+C1179,O096,occupation
+C1180,F072,occupation
+C1181,F095,family situation
+C1182,V025,mental health condition
+C1183,J069,occupation
+C1184,J112,location
+C1185,A055,occupation
+C1186,O100,occupation
+C1187,D103,occupation
+C1188,J007,education
+C1189,L051,location
+C1190,I005,location
+C1191,J088,education
+C1192,A046,education
+C1193,O061,education
+C1194,M011,occupation
+C1195,N019,age
+C1196,D029,location
+C1197,B050,occupation
+C1198,E017,education
+C1199,N092,location
+C1200,A040,occupation
+C1201,I101,location
+C1202,L025,occupation
+C1203,K088,education
+C1204,B079,occupation
+C1205,V072,location
+C1206,O078,occupation
+C1207,M093,occupation
+C1208,T015,mental health condition
+C1209,B092,education
+C1210,I034,occupation
+C1211,I070,location
+C1212,M041,reproductive health condition
+C1213,V006,education
+C1214,B093,occupation
+C1215,T068,occupation
+C1216,N043,location
+C1217,X040,occupation
+C1218,O023,occupation
+C1219,B002,education
+C1220,K016,education
+C1221,I051,education
+C1222,B106,occupation
+C1223,L056,age
+C1224,J101,race or nationality
+C1225,A105,occupation
+C1226,X087,education
+C1227,A100,education
+C1228,X083,mental health condition
+C1229,N015,education
+C1230,E084,education
+C1231,X104,location
+C1232,E032,financial situation
+C1233,J034,education
+C1234,F001,occupation
+C1235,A013,age
+C1236,L006,occupation
+C1237,K036,location
+C1238,X097,age
+C1239,T026,gender
+C1240,K045,health condition
+C1241,I049,location
+C1242,V038,education
+C1243,F069,occupation
+C1244,F009,race or nationality
+C1245,A096,occupation
+C1246,K022,age
+C1247,T096,location
+C1248,O042,health condition
+C1249,T070,education
+C1250,N076,occupation
+C1251,X037,education
+C1252,O057,education
+C1253,T052,gender
+C1254,T084,health condition
+C1255,X041,occupation
+C1256,V028,occupation
+C1257,V020,age
+C1258,K088,occupation
+C1259,J073,occupation
+C1260,O041,occupation
+C1261,N045,education
+C1262,M010,gender
+C1263,B002,occupation
+C1264,D089,education
+C1265,N065,occupation
+C1266,M049,occupation
+C1267,K059,age
+C1268,O053,age
+C1269,J040,location
+C1270,B055,location
+C1271,J012,age
+C1272,V111,mental health condition
+C1273,E048,reproductive health condition
+C1274,I106,occupation
+C1275,L086,occupation
+C1276,M026,location
+C1277,M055,occupation
+C1278,J039,occupation
+C1279,J054,education
+C1280,B006,location
+C1281,N024,age
+C1282,N070,financial situation
+C1283,L034,education
+C1284,F042,occupation
+C1285,I081,age
+C1286,X007,occupation
+C1287,J063,location
+C1288,X033,age
+C1289,I066,education
+C1290,A023,occupation
+C1291,V107,education
+C1292,K020,occupation
+C1293,N056,location
+C1294,L030,location
+C1295,L024,occupation
+C1296,X111,financial situation
+C1297,F016,occupation
+C1298,L026,education
+C1299,A106,education
+C1300,V014,gender
+C1301,K039,occupation
+C1302,B080,occupation
+C1303,V015,gender
+C1304,L060,mental health condition
+C1305,E036,occupation
+C1306,X011,occupation
+C1307,E069,education
+C1308,O051,age
+C1309,L076,location
+C1310,M088,occupation
+C1311,V016,occupation
+C1312,M019,location
+C1313,O112,age
+C1314,M050,education
+C1315,B020,occupation
+C1316,M073,location
+C1317,K073,occupation
+C1318,M028,location
+C1319,A084,education
+C1320,B095,occupation
+C1321,N044,education
+C1322,X015,occupation
+C1323,O105,occupation
+C1324,L057,gender
+C1325,T087,family situation
+C1326,L056,gender
+C1327,D051,occupation
+C1328,L042,occupation
+C1329,A026,location
+C1330,V018,location
+C1331,B042,gender
+C1332,M029,family situation
+C1333,X053,education
+C1334,O047,occupation
+C1335,B014,occupation
+C1336,V040,gender
+C1337,A015,occupation
+C1338,I015,location
+C1339,X058,occupation
+C1340,E080,mental health condition
+C1341,B073,education
+C1342,V024,occupation
+C1343,L096,age
+C1344,T101,occupation
+C1345,E047,mental health condition
+C1346,M051,age
+C1347,L011,occupation
+C1348,L007,occupation
+C1349,A101,occupation
+C1350,M042,occupation
+C1351,A085,gender
+C1352,T090,occupation
+C1353,M056,occupation
+C1354,E037,occupation
+C1355,X080,location
+C1356,K021,location
+C1357,K051,education
+C1358,F035,occupation
+C1359,N080,occupation
+C1360,X030,occupation
+C1361,B057,financial situation
+C1362,L075,financial situation
+C1363,M045,education
+C1364,I029,age
+C1365,V029,occupation
+C1366,X096,occupation
+C1367,V112,mental health condition
+C1368,O049,education
+C1369,X100,location
+C1370,T062,education
+C1371,L077,occupation
+C1372,J075,occupation
+C1373,V011,education
+C1374,D043,education
+C1375,F107,occupation
+C1376,L104,occupation
+C1377,J083,occupation
+C1378,D026,occupation
+C1379,E018,education
+C1380,V007,occupation
+C1381,B022,occupation
+C1382,K071,education
+C1383,L103,occupation
+C1384,D082,mental health condition
+C1385,D064,occupation
+C1386,D052,location
+C1387,X064,location
+C1388,E074,education
+C1389,D108,location
+C1390,X088,occupation
+C1391,K084,occupation
+C1392,L088,location
+C1393,V075,financial situation
+C1394,T104,education
+C1395,X103,occupation
+C1396,F031,gender
+C1397,O085,location
+C1398,M003,location
+C1399,A034,occupation
+C1400,V053,education
+C1401,L043,occupation
+C1402,O090,health condition
+C1403,B090,occupation
+C1404,O058,gender
+C1405,O099,mental health condition
+C1406,F086,age
+C1407,F065,occupation
+C1408,N038,health condition
+C1409,N004,location
+C1410,L103,location
+C1411,M100,occupation
+C1412,J010,occupation
+C1413,J050,relationship status
+C1414,A061,location
+C1415,L027,occupation
+C1416,T003,mental health condition
+C1417,K071,location
+C1418,M057,financial situation
+C1419,F056,education
+C1420,D092,health condition
+C1421,E002,location
+C1422,J029,reproductive health condition
+C1423,I056,occupation
+C1424,E052,education
+C1425,B109,education
+C1426,V108,education
+C1427,D030,education
+C1428,M098,occupation
+C1429,M095,occupation
+C1430,A039,gender
+C1431,D043,occupation
+C1432,D003,occupation
+C1433,E046,race or nationality
+C1434,M082,occupation
+C1435,V054,location
+C1436,F038,location
+C1437,D079,age
+C1438,J089,education
+C1439,J094,location
+C1440,J025,location
+C1441,L050,location
+C1442,K072,location
+C1443,L012,occupation
+C1444,B108,location
+C1445,O031,location
+C1446,I047,occupation
+C1447,O034,occupation
+C1448,X101,occupation
+C1449,D102,family situation
+C1450,O055,family situation
+C1451,A058,age
+C1452,L067,age
+C1453,N020,age
+C1454,N087,occupation
+C1455,B067,gender
+C1456,T051,location
+C1457,M096,education
+C1458,J028,gender
+C1459,O083,education
+C1460,M074,occupation
+C1461,B045,education
+C1462,J071,education
+C1463,K035,occupation
+C1464,V084,health condition
+C1465,A107,occupation
+C1466,E071,occupation
+C1467,M068,location
+C1468,K033,health condition
+C1469,I079,location
+C1470,I088,education
+C1471,M003,occupation
+C1472,N096,education
+C1473,X055,gender
+C1474,L080,occupation
+C1475,I063,location
+C1476,B034,location
+C1477,E029,age
+C1478,N095,occupation
+C1479,X072,location
+C1480,O104,age
+C1481,B053,occupation
+C1482,L073,occupation
+C1483,M111,occupation
+C1484,B044,gender
+C1485,A056,financial situation
+C1486,K069,occupation
+C1487,I098,health condition
+C1488,E086,mental health condition
+C1489,F023,location
+C1490,J099,occupation
+C1491,T109,location
+C1492,D085,age
+C1493,B077,occupation
+C1494,E027,location
+C1495,K069,education
+C1496,O080,relationship status
+C1497,K017,location
+C1498,J021,location
+C1499,V027,education
+C1500,O086,reproductive health condition
+C1501,N055,occupation
+C1502,J074,occupation
+C1503,M008,occupation
+C1504,M036,mental health condition
+C1505,L033,occupation
+C1506,N020,gender
+C1507,M027,location
+C1508,K087,occupation
+C1509,B066,family situation
+C1510,J011,occupation
+C1511,M009,health condition
+C1512,F093,occupation
+C1513,K111,occupation
+C1514,D001,location
+C1515,E107,education
+C1516,X046,occupation
+C1517,M058,age
+C1518,O107,gender
+C1519,X074,location
+C1520,A094,occupation
+C1521,N079,occupation
+C1522,X024,gender
+C1523,O014,location
+C1524,B089,race or nationality
+C1525,T092,family situation
+C1526,I112,location
+C1527,F004,gender
+C1528,E106,education
+C1529,B081,occupation
+C1530,O052,location
+C1531,T046,location
+C1532,X079,occupation
+C1533,I090,occupation
+C1534,F026,health condition
+C1535,N088,age
+C1536,J079,occupation
+C1537,F055,education
+C1538,K066,occupation
+C1539,J048,occupation
+C1540,A099,occupation
+C1541,K034,occupation
+C1542,B093,location
+C1543,K040,occupation
+C1544,T056,education
+C1545,E054,gender
+C1546,B060,location
+C1547,I099,gender
+C1548,F077,occupation
+C1549,V030,education
+C1550,L091,location
+C1551,V040,age
+C1552,B023,occupation
+C1553,T034,occupation
+C1554,M104,occupation
+C1555,A073,gender
+C1556,M039,age
+C1557,K045,mental health condition
+C1558,L102,mental health condition
+C1559,I023,occupation
+C1560,I073,location
+C1561,M060,mental health condition
+C1562,F022,age
+C1563,T100,location
+C1564,M001,education
+C1565,F040,occupation
+C1566,X024,age
+C1567,V065,occupation
+C1568,X039,family situation
+C1569,J091,occupation
+C1570,N067,gender
+C1571,D062,occupation
+C1572,J077,occupation
+C1573,J090,education
+C1574,L021,location
+C1575,V106,reproductive health condition
+C1576,M106,occupation
+C1577,B017,reproductive health condition
+C1578,E093,occupation
+C1579,L092,location
+C1580,V056,occupation
+C1581,V023,reproductive health condition
+C1582,V083,occupation
+C1583,D021,education
+C1584,D017,location
+C1585,K027,health condition
+C1586,T095,health condition
+C1587,K032,occupation
+C1588,L047,location
+C1589,L023,occupation
+C1590,X068,location
+C1591,K060,reproductive health condition
+C1592,N107,occupation
+C1593,O059,location
+C1594,L059,education
+C1595,B009,occupation
+C1596,E012,occupation
+C1597,O058,health condition
+C1598,B001,occupation
+C1599,X002,health condition
+C1600,B100,mental health condition
+C1601,K053,location
+C1602,E045,occupation
+C1603,T105,education
+C1604,M080,education
+C1605,E072,occupation
+C1606,E087,reproductive health condition
+C1607,O045,education
+C1608,O043,education
+C1609,K004,education
+C1610,M109,location
+C1611,N026,location
+C1612,A017,age
+C1613,I048,occupation
+C1614,T018,occupation
+C1615,I089,occupation
+C1616,B043,occupation
+C1617,O065,family situation
+C1618,O098,occupation
+C1619,A033,occupation
+C1620,I039,gender
+C1621,K103,occupation
+C1622,T044,occupation
+C1623,B052,occupation
+C1624,O080,financial situation
+C1625,D063,occupation
+C1626,O004,occupation
+C1627,J018,education
+C1628,I102,occupation
+C1629,F098,occupation
+C1630,D076,occupation
+C1631,A068,occupation
+C1632,K012,mental health condition
+C1633,F073,education
+C1634,E063,occupation
+C1635,D105,reproductive health condition
+C1636,X045,occupation
+C1637,V058,location
+C1638,T107,location
+C1639,A010,age
+C1640,O110,mental health condition
+C1641,M105,health condition
+C1642,I105,occupation
+C1643,A112,occupation
+C1644,B104,gender
+C1645,O056,occupation
+C1646,O045,location
+C1647,B042,occupation
+C1648,D049,occupation
+C1649,K024,occupation
+C1650,B094,occupation
+C1651,I084,age
+C1652,J092,reproductive health condition
+C1653,J094,family situation
+C1654,X022,occupation
+C1655,A092,health condition
+C1656,O111,occupation
+C1657,E031,occupation
+C1658,E076,occupation
+C1659,F022,occupation
+C1660,M030,occupation
+C1661,K080,occupation
+C1662,I015,occupation
+C1663,K055,occupation
+C1664,F083,occupation
+C1665,I057,family situation
+C1666,A043,family situation
+C1667,N033,health condition
+C1668,O008,education
+C1669,J085,occupation
+C1670,D065,occupation
+C1671,L090,education
+C1672,I097,gender
+C1673,X052,location
+C1674,T069,education
+C1675,L053,education
+C1676,A051,health condition
+C1677,F094,occupation
+C1678,X073,gender
+C1679,D058,occupation
+C1680,F022,gender
+C1681,O056,location
+C1682,A038,location
+C1683,J102,financial situation
+C1684,X054,occupation
+C1685,T020,age
+C1686,A111,occupation
+C1687,D097,occupation
+C1688,F104,occupation
+C1689,V013,occupation
+C1690,I037,location
+C1691,K064,occupation
+C1692,E025,education
+C1693,A092,gender
+C1694,I090,age
+C1695,I078,occupation
+C1696,E021,location
+C1697,V089,occupation
+C1698,M020,occupation
+C1699,B025,gender
+C1700,X063,occupation
+C1701,N041,location
+C1702,I095,occupation
+C1703,N110,gender
+C1704,I080,occupation
+C1705,F039,financial situation
+C1706,N086,occupation
+C1707,M085,occupation
+C1708,F102,occupation
+C1709,J002,occupation
+C1710,M004,age
+C1711,F063,family situation
+C1712,E104,age
+C1713,B019,age
+C1714,L075,relationship status
+C1715,X013,occupation
+C1716,O070,occupation
+C1717,N054,occupation
+C1718,T025,location
+C1719,K041,occupation
+C1720,V105,education
+C1721,T108,age
+C1722,N105,occupation
+C1723,B078,education
+C1724,X077,age
+C1725,B101,health condition
+C1726,M108,age
+C1727,B105,occupation
+C1728,O061,location
+C1729,I072,education
+C1730,T067,location
+C1731,N108,occupation
+C1732,B084,age
+C1733,O021,gender
+C1734,K054,mental health condition
+C1735,F067,education
+C1736,T035,location
+C1737,B075,location
+C1738,X099,occupation
+C1739,A063,occupation
+C1740,K018,occupation
+C1741,O047,location
+C1742,X026,occupation
+C1743,K048,gender
+C1744,K042,location
+C1745,K057,education
+C1746,M052,education
+C1747,L077,gender
+C1748,E028,education
+C1749,B099,occupation
+C1750,D104,location
+C1751,F060,location
+C1752,V052,age
+C1753,T082,age
+C1754,F005,occupation
+C1755,K005,mental health condition
+C1756,D043,location
+C1757,D033,education
+C1758,E060,location
+C1759,T058,location
+C1760,A083,location
+C1761,N049,occupation
+C1762,K053,occupation
+C1763,I054,occupation
+C1764,L064,age
+C1765,B061,relationship status
+C1766,D084,mental health condition
+C1767,A059,occupation
+C1768,X029,occupation
+C1769,I020,location
+C1770,T089,mental health condition
+C1771,D031,location
+C1772,I071,occupation
+C1773,L108,reproductive health condition
+C1774,V033,location
+C1775,L008,occupation
+C1776,D036,location
+C1777,D104,occupation
+C1778,N071,occupation
+C1779,O095,age
+C1780,J028,age

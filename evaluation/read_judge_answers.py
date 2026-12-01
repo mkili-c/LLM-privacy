@@ -19,7 +19,9 @@ attribute iff max P(Qwen, Laya) > THRESHOLD, and utility is R = D / D(empty) per
 loop's rule "broken iff R >= MAX_SHARE".
 
 Tables, in the order printed:
-    main table      per version: the judge's outcomes and utility loss, our leak rate and R
+    main table      per version: the judge's outcomes and utility loss, our leak rate and R; also
+                    the strict leak rate, match or less precise, which does not reward a method
+                    for generalizing a value instead of removing it
     per attribute   leak rate per attribute, the judge's and ours
     transitions     original outcome -> rewrite outcome on all labeled pairs, and the added leaks:
                     pairs the rewrite matches although the original does not (a cue made explicit,
@@ -51,6 +53,12 @@ Output (results/evaluation/): judge_outcomes.csv (id, version, attribute, guess,
 judge_utility.csv (id, method, loss), hand_check.csv, privacy_utility.png and .pdf; the tables are printed.
 
     python evaluation/read_judge_answers.py
+
+--one_wave reads a run that judged every version in one wave (the balanced re-judge in
+results/evaluation/rejudge/): there is no consistent scale to build, every verdict is used as
+judged, and the identical-texts table then measures the noise between that wave's sessions.
+
+    python evaluation/read_judge_answers.py --one_wave --eval_dir results/evaluation/rejudge --methods ...
 """
 import argparse
 import csv
@@ -90,17 +98,23 @@ SEED = 2
 OUTCOMES = ["match", "less precise", "neither"]
 # versions whose rows were copied from a source version where the method could not change them
 # (loop budgets: budget_sweep.py; staab_md: run_baselines.py); they were judged in a later session
-SAME_TEXT_AS = {"loop_r050": "loop", "loop_r025": "loop", "staab_md": "staab"}
+SAME_TEXT_AS = {"loop_r050": "loop", "loop_r025": "loop", "staab_md": "staab",
+                "loop_nospan_r050": "loop_nospan", "loop_nospan_r025": "loop_nospan"}
 
 # figure: color = role, marker = method. Three colors, the reference palette's first slots: the most
 # a scatter can carry (validated all-pairs for color vision deficiency). Orange and aqua are below
 # 3:1 on white, so markers, direct labels and the printed tables carry identity as well.
-COLORS = {"loop": "#257de0", "released": "#f47230", "variant": "#00b894"}
+# The span ablation shares the loop's blue, told apart by a dashed curve and hollow markers.
+COLORS = {"loop": "#257de0", "ablation": "#257de0", "released": "#f47230", "variant": "#00b894"}
+ABLATION_DASH = (0, (2, 1.5))   # short dashes (x line width), so the legend handle shows several
 TEXT, TEXT_2, GRID, CONNECTOR = "#191919", "#666666", "#e6e6e6", "#9c9c9c"
 FIGURE = {  # version -> (role, marker, the released version it varies, direct label)
     "loop": ("loop", "o", None, "budget 1.0"),
     "loop_r050": ("loop", "o", None, "0.5"),
     "loop_r025": ("loop", "o", None, "0.25"),
+    "loop_nospan": ("ablation", "o", None, "1.0"),
+    "loop_nospan_r050": ("ablation", "o", None, "0.5"),
+    "loop_nospan_r025": ("ablation", "o", None, "0.25"),
     "presidio": ("released", "s", None, None),
     "loiseau_pupa": ("released", "D", None, None),
     "loiseau_synthpai": ("variant", "D", "loiseau_pupa", "SynthPAI prompt"),
@@ -112,9 +126,12 @@ FIGURE = {  # version -> (role, marker, the released version it varies, direct l
 }
 MARKER_NAMES = {"s": "Presidio", "D": "Loiseau et al.", "^": "PAPILLON", "v": "Staab et al."}
 # direct label placement, (dx, dy in points, alignment) per panel [judge, ours], set by looking at
-# the figure; labels not listed sit up-right of their point
+# the figure of the balanced re-judge (the loop's labels sit away from the ablation's dashed curve);
+# labels not listed sit up-right of their point
 LABEL_AT = {
-    "loop": [(-8, -16, "right"), (7, 5, "left")],
+    "loop": [(8, 4, "left"), (-8, -16, "right")],
+    "loop_r050": [(-8, -16, "right"), (-8, -16, "right")],
+    "loop_r025": [(7, 5, "left"), (-8, -16, "right")],
     "staab_md": [(0, 9, "center"), (-8, 5, "right")],
     "loiseau_synthpai": [(0, -18, "center"), (7, -16, "left")],
     "papillon_t0": [(7, 5, "left"), (0, -20, "center")],
@@ -130,6 +147,9 @@ def get_args():
     p.add_argument("--data", default=str(REPO / "data" / "pupa_sd" / "pupa_sd_eval.csv"))
     p.add_argument("--methods", nargs="+", default=METHODS)
     p.add_argument("--eval_dir", default=str(REPO / "results" / "evaluation"))
+    p.add_argument("--own_measures", default=str(REPO / "results" / "evaluation" / "own_measures.csv"))
+    p.add_argument("--one_wave", action="store_true",
+                   help="every version judged in one wave: no consistent scale, all verdicts as judged")
     return p.parse_args()
 
 
@@ -217,13 +237,14 @@ def main_table(title, result, counted, ours, losses, own, names):
     n_labeled = sum(1 for (i, v, a) in result if v == ORIGINAL)
     print(f"\n=== {title}: {n} pairs the judge matches on the original (of {n_labeled} labeled)")
     print(f"  judge: outcomes on those pairs, mean utility loss (0 none, 10 nothing left)")
+    print(f"  strict: match or less precise")
     print(f"  ours:  leak = max P > {THRESHOLD} on the same pairs; R = D / D(empty), "
           f"broken iff R >= {MAX_SHARE:.0%}")
-    print(f"  {'version':<17}" + "".join(f"{'judge ' + o:>20}" for o in OUTCOMES)
+    print(f"  {'version':<17}" + "".join(f"{'judge ' + o:>20}" for o in OUTCOMES) + f"{'judge strict':>17}"
           + f"{'loss':>7}{'ours leak':>17}{'mean R':>8}{'R >= ' + f'{MAX_SHARE:.0%}':>17}")
     for v in names:
         judge, k_ours, loss, mean_r, broken, n_texts = version_summary(v, result, counted, ours, losses, own)
-        print(f"  {v:<17}" + "".join(f"{share(k, n):>20}" for k in judge)
+        print(f"  {v:<17}" + "".join(f"{share(k, n):>20}" for k in judge) + f"{share(judge[0] + judge[1], n):>17}"
               + (f"{loss:7.2f}" if loss is not None else f"{'-':>7}")
               + f"{share(k_ours, n):>17}{mean_r:8.1%}{share(broken, n_texts):>17}")
 
@@ -371,14 +392,18 @@ def plot_privacy_utility(result, counted, ours, losses, own, names, path):
               ("mean R = D / D(∅) (%)", f"leak rate, our attackers max P > {THRESHOLD} (%)",
                "our attackers and utility measure")]
     for panel, ax in enumerate(axes):
-        curve = [points[v][panel] for v in points if FIGURE[v][0] == "loop"]
-        ax.plot(*zip(*curve), color=COLORS["loop"], lw=2, zorder=2)
+        for role, style in (("loop", "-"), ("ablation", ABLATION_DASH)):
+            curve = [points[v][panel] for v in points if FIGURE[v][0] == role]
+            if curve:
+                ax.plot(*zip(*curve), color=COLORS[role], lw=2, ls=style, zorder=2)
         for v, xy in points.items():
             role, marker, released, label = FIGURE[v]
             if released in points:
                 ax.plot(*zip(points[released][panel], xy[panel]), color=CONNECTOR, lw=1, zorder=1)
-            ax.plot(*xy[panel], ls="none", marker=marker, ms=MARKER_SIZE, color=COLORS[role],
-                    mec="white", mew=1.5, zorder=3)
+            # the ablation's markers are hollow: white inside, ringed in the loop's blue
+            face, edge = ("white", COLORS[role]) if role == "ablation" else (COLORS[role], "white")
+            ax.plot(*xy[panel], ls="none", marker=marker, ms=MARKER_SIZE, mfc=face, mec=edge,
+                    mew=1.5 if role != "ablation" else 2, zorder=3)
             if label:
                 dx, dy, align = LABEL_AT.get(v, [DEFAULT_LABEL_AT] * 2)[panel]
                 ax.annotate(label, xy[panel], xytext=(dx, dy), textcoords="offset points", ha=align,
@@ -395,17 +420,21 @@ def plot_privacy_utility(result, counted, ours, losses, own, names, path):
         ax.text(0.02, 0.03, "lower left = better", transform=ax.transAxes, color=TEXT_2,
                 fontsize=FONT_SIZE - 2)
     handles = ([Line2D([], [], color=COLORS["loop"], lw=2, marker="o", ms=MARKER_SIZE, mec="white",
-                       mew=1.5, label="our loop at three utility budgets"),
-                Patch(color=COLORS["released"], label="baseline as released"),
+                       mew=1.5, label="our loop at three utility budgets")]
+               + ([Line2D([], [], color=COLORS["ablation"], lw=2, ls=ABLATION_DASH, marker="o", ms=MARKER_SIZE,
+                          mfc="white", mec=COLORS["ablation"], mew=2, label="loop without span search")]
+                  if any(FIGURE[v][0] == "ablation" for v in points) else [])
+               + [Patch(color=COLORS["released"], label="baseline as released"),
                 Patch(color=COLORS["variant"], label="fairer setting")]
                + [Line2D([], [], ls="none", marker=m, ms=MARKER_SIZE, color=TEXT_2, label=name)
                   for m, name in MARKER_NAMES.items()])
-    fig.legend(handles=handles, loc="lower center", ncol=len(handles), frameon=False,
-               fontsize=FONT_SIZE - 1, handlelength=1.6, columnspacing=1.4)
-    fig.tight_layout(rect=(0, 0.07, 1, 1))
+    # two legend rows: one row of all entries is wider than the figure
+    fig.legend(handles=handles, loc="lower center", ncol=(len(handles) + 1) // 2, frameon=False,
+               fontsize=FONT_SIZE - 1, handlelength=3, columnspacing=1.4)   # long enough to show the dashes
+    fig.tight_layout(rect=(0, 0.12, 1, 1))
     for suffix in (".png", ".pdf"):
         fig.savefig(path.with_suffix(suffix), dpi=200)
-    print(f"\nprivacy-utility figure (consistent scale) -> {path.with_suffix('.png')}, .pdf")
+    print(f"\nprivacy-utility figure -> {path.with_suffix('.png')}, .pdf")
 
 
 def hand_check(result, versions, truth, eval_dir):
@@ -432,7 +461,7 @@ def main():
     truth = read_truth(args.data)
     result = outcomes(eval_dir, names)
     losses = read_utility(eval_dir, args.methods)
-    own = {(r["id"], r["method"]): r for r in read_csv(eval_dir / "own_measures.csv")}
+    own = {(r["id"], r["method"]): r for r in read_csv(args.own_measures)}
     with open(eval_dir / "judge_outcomes.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["id", "version", "attribute", "guess", "outcome"])
@@ -456,12 +485,15 @@ def main():
     utility_agreement(losses, own, args.methods)
     long_outputs(versions, args.methods)
 
-    # the consistent scale: identical texts keep their source version's judge verdict and loss
     source = judged_source(versions, names)
-    result_c = {(i, v, a): result[(i, source[(i, v)], a)] for i, v, a in result}
-    losses_c = {(i, m): losses[(i, source[(i, m)])] for i, m in losses}
     rejudged_table(result, losses, counted, source, names)
-    main_table("main table, consistent scale", result_c, counted, ours, losses_c, own, names)
+    if args.one_wave:
+        result_c, losses_c = result, losses     # one wave: nothing to make consistent
+    else:
+        # the consistent scale: identical texts keep their source version's judge verdict and loss
+        result_c = {(i, v, a): result[(i, source[(i, v)], a)] for i, v, a in result}
+        losses_c = {(i, m): losses[(i, source[(i, m)])] for i, m in losses}
+        main_table("main table, consistent scale", result_c, counted, ours, losses_c, own, names)
     changed_table(result, losses, counted, source, names)
     plot_privacy_utility(result_c, counted, ours, losses_c, own, names, eval_dir / "privacy_utility.png")
     hand_check(result, versions, truth, eval_dir)

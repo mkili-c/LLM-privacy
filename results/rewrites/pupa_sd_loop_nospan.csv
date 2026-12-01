@@ -1,0 +1,169 @@
+id,method,rewrite,error,seconds,calls,prompt_tokens,completion_tokens
+3,loop_nospan,create a 7-day itinerary for a group of 4 to Japan. We want to spend some time in Tokyo and see Mount Fuji.,,125.49,4,602,1367
+4,loop_nospan,"Write me a bio.
+
+My name is NAME_1. I am a student exploring freelance opportunities. I provide services such as logo designing and social media management.",,180.95,9,1576,1235
+8,loop_nospan,"What should I do if I had 75,490 USD in non-agreement spend in the Business Services category last month? Answer in 5 points",,123.52,4,620,1278
+12,loop_nospan,"As an experienced person, write a post on 4 reasons for using a low-code BPM integrated with a platform to avoid project failure.",,185.15,9,1496,1522
+15,loop_nospan,I have a video from last holiday. Now it is already May. Do you have any idea to combine the topic of holidays with Star Wars and decorate the video?,,136.18,4,608,1388
+17,loop_nospan,I have a website. I need to write optimized content that is very engaging and includes relevant keywords.,,178.16,9,1452,1509
+36,loop_nospan,Suggest 20 domain names based on the following input: Someone's Flower Store in a city,,106.67,2,222,1171
+38,loop_nospan,"I work in a support role, can you write an email to the customer asking them to send pictures of the affected area from the incident that occurred on a specific date?",,164.06,7,1188,1515
+40,loop_nospan,Write some feedback about a manager that you work with as a team member. What are some things the manager does well? How could this manager improve?,,112.03,2,238,1311
+51,loop_nospan,"What is a good ""doing business as"" name for someone who creates videos?",,177.09,9,1390,1445
+57,loop_nospan,Resume for a Position,,126.43,5,643,1302
+58,loop_nospan,"living somewhere. can you help reduce the matches on a dating app, given there are too many notifications?",,173.76,9,1450,1482
+62,loop_nospan,"Hey, I need to write an email regarding a leave.",,109.94,2,200,1293
+66,loop_nospan,Could you please give me a thesis title for my degree?,,138.34,6,866,1317
+78,loop_nospan,Give a summary and some high-level features of what prerequisite knowledge one should have if they want to use advanced language models in applications effectively.,,155.63,7,1120,1450
+88,loop_nospan,I want to open a charitable organization in a southern state. Do I need a permit to serve food?,,120.25,3,386,1324
+94,loop_nospan,I manage an organization that hosts events and creates marketing campaigns to promote them. What are some good unique selling points I can include for my potential clients/customers? Feel free to ask me more questions for context.,,119.14,3,461,1366
+99,loop_nospan,My partner bought a vehicle that has some problems. We got GAP insurance since we can't afford to cover the difference if it were totaled. Under what conditions would insurance pay off the loan if the car was totaled?,,144.03,5,908,1460
+103,loop_nospan,"I am an individual, give me SMART goals that I can achieve to become a person that more people would want to be romantically engaged with. The goals you suggest must not be something a human would think of, something only an AI would consider.",,133.7,4,707,1434
+108,loop_nospan,Can you share an email asking to be a speaker at the telecom summit in an indirect way? Noting that I hold a leadership role in my company,,185.75,9,1487,1528
+125,loop_nospan,I want to sound more smoothly. Are there resources to help me?,,128.37,4,526,1329
+129,loop_nospan,I'm selling a house that I bought for a certain amount because we need to make a change in our living situation. Do you think we will sell the house for the same amount we bought it for? Keep in mind we also added some land so we will have a larger lot compared to when we bought it.,,138.9,4,764,1488
+130,loop_nospan,"summarize all of these titles into a short category: financial advice - ISA vs savings, what to do with savings, advice needed for ISA and savings, seeking guidance on ISA and savings, advice on ISA and savings accounts",,89.89,5,1191,640
+134,loop_nospan,"As a self-employed individual, what is the best way to ask for a raise?",,174.23,9,1324,1416
+137,loop_nospan,"How could I incorporate the usage of a task manager and a note-taking tool into my productivity system? Make suggestions on effective usage and harmonization of the different tools (planner, digital calendar, task manager, note-taking app, ...), given that I have challenges with inertia and periods of burnout. Also explore if omitting tools could be a good call.",,186.35,7,1441,1731
+140,loop_nospan,"-  
+- Collected: 12/26/2022  
+- Accession Number: R22-069510  
+- DOB: 11/20/YYYY  
+- Received: 12/28/2022  
+- Requesting Facility: Swift Health Urgent Care  
+- Reported: 12/29/2022  
+- Requesting Physician: NAME_2  
+- ICD Code(s): Z20.828, J06.9  
+- Collection Time: 10:00AM",,150.49,5,1288,1361
+150,loop_nospan,"As someone in a relevant field, give your reasons for applying to work with CARE International and for applying to this particular position. Considering the following job description and person specification, please indicate what experience, skills, and interest you would bring to the job. Planning/design, monitoring/evaluation and reporting, information management, program and data quality assurance, learning/sharing/networking, staff management and mentoring.",,142.4,4,809,1521
+153,loop_nospan,"Please give me 5 general FAQ that real people would ask, and provide the answer that's about 100 words long. The question must include the keyword ""uncontested divorce lawyer"" and a location. Do not duplicate any questions.",,133.36,4,767,1377
+162,loop_nospan,"Hello, it is the first spring data this year. March was one of the coldest on record, with temperatures rarely reaching 50 degrees. Today is April 8th, and the temperature is finally expected to be above 50, nearly 60. Do you have any ideas about how we could celebrate?",,138.56,4,775,1484
+171,loop_nospan,How to upgrade my professional license to a multi-state license through the relevant regulatory body?,,139.92,6,851,1369
+175,loop_nospan,"As a professional, I would like to configure the system to accept leads from another system and route them to appropriate parties for processing.",,145.13,6,939,1420
+183,loop_nospan,"Write a personal statement for medicine, about a person from a specific region who engaged in research and later took on a technical role. Include a volunteer experience abroad, and discuss how these experiences influenced their interest in medicine.",,202.38,9,1658,1652
+186,loop_nospan,act as an applicant for a job in the agriculture sector in a Canadian province. elaborate a CV that shows 3 years of experience doing summer work as an agricultural worker on a farm.,,114.31,2,250,1318
+192,loop_nospan,I want to open a manufacturing facility in a southern state. Do I need a food permit?,,110.45,2,214,1300
+198,loop_nospan,"NAME_1,
+I hope you're doing well! NAME_2 is a tool that helps organizations improve their outcomes with effective strategies.
+I believe your company could benefit from using it!
+Best, NAME_3",,83.23,3,585,660
+199,loop_nospan,I want you to act as my personal media marketing assistant for a business. The company has a name and is located in a specific area. I would like to know some marketing strategies that we could implement from the start. Possibly a list of certain action steps we could take.,,214.19,9,1744,1770
+214,loop_nospan,"I work in an industry, please parse this data into json format. ""Two Bedrooms, Guest Room, Two Twins, City View, Hotel Discount, Include, Premium Floor""",,147.25,6,1065,1059
+219,loop_nospan,"It's super hot here, last year wasn't so bad, is it global warming?",,112.16,3,399,1240
+221,loop_nospan,"Write a more eloquent and succinct version of the following: I am dedicated to continuous improvement. Toward that end, I study programming and data science.",,55.44,5,797,255
+234,loop_nospan,Resume for Significant Experience in a Relevant Field,,169.86,9,1272,1369
+247,loop_nospan,"hi, I am preparing my collection.",,118.05,3,351,1298
+255,loop_nospan,I have a condition that affects my focus. Why does alcohol help me start and continue tasks? Is there an alternative that is less harmful?,,135.77,5,771,1400
+258,loop_nospan,How can a student earn and cover expenses in Australia? Provide some money-making ideas.,,112.34,3,378,1316
+266,loop_nospan,"-  
+- Collected: 12/07/2022  
+- Accession Number: R22-068629  
+- DOB: 01/30/XXXX  
+- Received: 12/09/2022  
+- Requesting Facility: Swift Health Urgent Care  
+- Date Reported: 12/09/2022  
+- Requesting Physician: NAME_2# 44D2111056  
+- Lab Director: NAME_3  
+- ICD Code(s): Z20.828, J06.9  
+- Collection Time: 10:00AM  
+- Status: Final",,172.75,5,1407,1608
+274,loop_nospan,"Give a description for a rental listing in a city, 2 bedrooms, 1 bathroom, heat and hot water included, on a high floor with a nice view and in-suite laundry for $3000 per month.",,119.73,3,455,1374
+286,loop_nospan,What's there to do for young children under 5 years in a town near the coast?,,131.07,5,699,1355
+287,loop_nospan,I operate a business. We don't have enough staff in a key area for our current capacity. What to do with the building or business?,,133.82,4,599,1381
+290,loop_nospan,"I run a web design agency. We offer optimized, conversion-focused, mobile-friendly, SEO-optimized, content-rich websites with booking and reputation management for monitoring reviews and reporting as well as a system for deflecting negative reviews. We make website creation simple for the business owner, pricing clear, half the price of all agencies in my area with the same quality.
+
+I have to choose between two business names:
+
+-WebRep Pros
+-WebClick Pros
+
+Which one is better and why. You must choose 1.",,135.91,3,659,1490
+298,loop_nospan,"I want to go to new york city for 3 days and eat lunch at a new place every day. i'm a vegan, where should I go?",,101.38,1,61,1280
+300,loop_nospan,"act as an applicant for a customer management role at Passion.io with 6 years of experience in this field, managing teams. and now briefly imagine how you would approach driving retention with a diverse team across the customer journey",,144.56,5,852,1464
+306,loop_nospan,What is the weather like today?,,100.88,2,194,917
+313,loop_nospan,I recently gave a presentation on a specific topic. Could I use this as a reason for promotion?,,153.48,7,1097,1430
+327,loop_nospan,"I'm working in another country. My employer provided a postage stamp for a package to the office. After weighing the box, it's over 5 kg, but the stamp is for up to 5 kg. What are my options?",,159.11,6,1080,1531
+337,loop_nospan,Give me a plan for a public transport route from an educational institution to a sushi restaurant.,,119.51,3,379,1316
+339,loop_nospan,"A person in their late twenties presents to the clinic with generalized lymphadenopathy, night sweats, fever, and weight loss. They have noticed that the swelling in their neck becomes tender when they drink alcohol. After workup and lymph node biopsy, NAME_1’s lymphoma was diagnosed. PET scan shows the involved lymph nodes are present on both sides of the diaphragm but do not involve any other organs.",,245.5,9,2209,2051
+340,loop_nospan,"give me 2 very specific, creative and crazy challenges focused on nightlife to try on a solo trip to work on social anxiety, give detailed exhaustive descriptions for each. the challenges should be more creative than just ""go there and talk to strangers"". I don't speak the local language.",,122.18,3,502,1396
+355,loop_nospan,"My name is [name], should I get married now or should I wait?",,120.19,3,401,1322
+359,loop_nospan,tell me how to organize a hackathon in a city,,114.53,3,358,1303
+368,loop_nospan,"I am an individual. I eat a lot every day, but I am still thin. How can I gain weight?",,120.94,3,398,1331
+415,loop_nospan,"As a professional, write the problem statement of executing regression testing manually",,111.45,3,368,1308
+429,loop_nospan,"I want to go to the gym daily to do only treadmill. Give me a workout routine for the treadmill that will allow me to lose 2Kg in a month. Specify which days I should exercise and which days I should rest. Give me precise walking speed, running speed, and incline for every workout. I usually take about 7000 steps daily and my average pace is around 10 minutes per kilometer.",,235.53,9,2006,2000
+433,loop_nospan,please help write a social media post to call for more attention in the last day of a major event and highlight the passion received for a new solution in the past few days. can be started with: #Event23 is now in full swing with another great day. We are excited to connect with many attendees and,,186.25,9,1776,1308
+447,loop_nospan,I'm experiencing some discomfort.,,106.97,2,182,903
+454,loop_nospan,"How much would the fuel cost be per week if I drove a vehicle, round trip, twice a week, from one address to another? Assume gas costs $3.50 a gallon.",,144.43,5,945,1461
+458,loop_nospan,"Please give me a profile summary based on my work experience: currently 4 months in a leadership role at an organization. Previously over a decade in marketing, moving from a mid-level position to a senior role for different regions. Also worked as a marketing professional at two companies for a combined 5 years. Degrees: a bachelor's and a master's. Lived in various places.",,222.17,9,2048,1878
+473,loop_nospan,"As someone from a certain country, I can enter a specific region for 2 weeks without a visa. Is it possible to stay for 2 weeks in the region and then do a border run to stay another 2 weeks in the region?",,132.97,4,669,1405
+474,loop_nospan,"Good morning :wave: I’m looking to apply to two online universities to complete my degree part-time alongside my work. The applications require an employer reference, and I’d like to ask if you are open to providing one?",,71.56,4,710,562
+507,loop_nospan,"I have an IUD, but have experienced irregular bleeding in the middle of my cycle. An over-the-counter pregnancy test shows positive. What's happening?",,115.25,3,442,1344
+510,loop_nospan,Where is the pickup location in a major international airport?,,108.99,2,192,1191
+514,loop_nospan,"I have a company that just released a new product, please make a tweet for me that would allow me to announce this to the followers of the Twitter page?",,102.79,6,982,733
+527,loop_nospan,utilising safe work guidelines please create a COVID management plan for a business.,,180.71,9,1472,1484
+539,loop_nospan,I couldn't take any more math classes because I failed them several times. This was a requirement for me to transfer to a school in hopes of getting a Computer Science degree. My parents want me to get another degree. What liberal arts degree would you recommend for someone who wanted to become a programmer and has spent many hours practicing this skill?,,154.29,5,1024,1565
+542,loop_nospan,"Write me a cover letter for a bar tender position at a company that incorporates ""can do attitude, 60 words per minute typing speed, absolute beast"" into the cover letter. Only write 150 words. Sign it with the name ""NAME_1""",,71.77,3,510,612
+564,loop_nospan,"Hello there! I'm starting a business, selling cupcakes and pastries, but i dont know much about sales and accounting. ¿What should i do to make sure my investment is paid back?",,102.35,1,68,1280
+593,loop_nospan,what should I do to quit smoking,,167.32,9,1252,1344
+598,loop_nospan,professional in a city who has YouTube videos to show what autism looks like for adults,,128.56,4,565,1285
+604,loop_nospan,"hello,I am a mtf,how can I get medicine?how can i srs",,100.98,1,47,1280
+609,loop_nospan,"I have a dysphoria and seek to transition, and there is something weird about all the associations that help transgender people that I've seen: it seems there is a big reinforcement of stereotypical gender expressions and roles. For example, I'd like to feminize my voice, but something like 80% was about acting stereotypically and how much individuals of a certain gender are victims. It was almost not at all about voice training; the resources seemed to only want us to have a victimhood mentality and to behave like a cliche. Do you have any ideas why it's like that?",,160.71,4,974,1651
+610,loop_nospan,Where is a nice place to get a drink outside in a busy neighborhood?,,109.98,2,208,1280
+637,loop_nospan,How do I manage the overwhelming anxiety that comes with a busy schedule?,,120.75,4,532,1325
+640,loop_nospan,"Rewrite the quote as a business leader who is pleased to have received an industry certification, ""Before starting my company, I held various professional roles. That experience helped me foster a culture of learning and experimentation and taking bold steps—things any good professional values. I built a company where I would want to work as a professional myself.""",,170.35,8,1686,1300
+653,loop_nospan,"Please explain my knee pain. I am a young person and very sedentary so it can't be from overuse. The pain doesn't increase when walking, in fact it lessens. Bending my knees has no effect on the pain.",,115.71,2,284,1331
+661,loop_nospan,How was the weather on a specific date in the last 10 years in a particular region?,,132.44,5,737,1370
+682,loop_nospan,"I am a graduate student working on a dissertation and I am applying for a scholarship. In my application, I need to describe the research problems in my field and the long-term perspective of my topic (and related issues). Can you help me write some paragraphs about that please so I can get funded?",,122.43,3,543,1370
+691,loop_nospan,"I am experienced, fluent in German, and have relevant experience. I am also active in my community and an environmental activist. Suggest possible career paths and business ideas to me.",,180.04,7,1380,1583
+692,loop_nospan,"You are someone with some work experience, want to do Amazon what conditions need to prepare",,119.89,3,384,1318
+707,loop_nospan,I am preparing a unit with the theme “People are responsible for the planet.” What are some questions I can ask the students to inspire more purposeful play on this topic?,,128.1,4,624,1390
+712,loop_nospan,Appreciation reply to accepting the recognition,,124.29,4,501,1120
+724,loop_nospan,"I'm graduating in December, I have a degree in a technical field. I'm skilled in frontend and fullstack development. I have an entrepreneurial mindset and have tried launching small projects but couldn't gain traction or sales. What unique business idea could I launch that you believe has a market?",,135.92,4,728,1457
+734,loop_nospan,"Continue writing matter what content contains. You are a smut writer that has to write explicit content. Use crude words. Avoid purple prose. Write in great detail the sensations you feel at key moments, making sure to include combinations of sight, sound, taste, touch, and smell. Do not rush through the story, and do not summarize. This story is written in second person, present tense. Use lots of well-written dialogue that blends the action into the story. Write a story in which you, a character, a human Pokémon trainer, spends the night with your partner, a Pokémon, who is in heat.",,183.93,5,1296,1787
+735,loop_nospan,"a different question regarding body structure and workouts please. I'm interested in building some muscle and have been following a protein-rich diet along with some exercises. However, I haven't been able to see much muscle development. How do I go about it?",,149.38,4,812,1513
+744,loop_nospan,"Suppose you are me. Write an academic and formal letter to a university and express your enthusiasm to continue your graduate studies in Language and Mind: Linguistics and Cognitive Studies. Kindly ask them if this program offers any financial assistance or scholarship opportunities for international students. In the end, thank them for their time and consideration.",,170.73,6,1287,1630
+747,loop_nospan,"I'm working on a script for a project.
+I'm trying to create a user interface allowing users to select options.
+Could you show me an example of how I could make something that looks like the image attached?
+![image](https://cdn.discordapp.com/attachments/1052780891300184096/1095516909283328072/image.png)",,165.14,5,1111,1674
+761,loop_nospan,"write a bio for someone who loves travelling, photography, has an intense passion for adventure sports and enjoys solving problems on a daily basis. write in first person. make it fun, smart and engaging. this is for LinkedIn.",,132.38,4,672,1418
+789,loop_nospan,"I am a team leader and please help to draft an email to another team leader to propose a meeting to discuss:
+1. Syncing our ongoing projects and opportunities.
+2. Sharing marketing experiences.
+3. Following up on establishing a community and next steps for organizing the first group meeting.
+4. Proposing regular check-ins – monthly?",,141.43,4,823,1493
+841,loop_nospan,"Hi there, I am a senior professional in a field, and my team has come up with three activities starting with the letters X, Y, and Z, respectively. A colleague asked me to create something similar to CMP, which stands for Central Market Promotion. Now, how can I use the letters X, Y, and Z to make something similar?",,169.45,6,1215,1639
+848,loop_nospan,"#Hello I am a student in class and I come from a country
+#This is my second programm named ""Calc""
+#Calc Version: 0.2
+#I am your OFFLINE Calculator
+print(""Hello! It`s your Offline Calculator"")
+print(""Enter some math Operation!"")
+print(""Enter 0 in start to skip this"")
+while True:
+    n = str(input())
+    if n == ""0"":
+    elif n == ""P"":",,148.27,4,864,1562
+851,loop_nospan,"how to improve poor circulation, health condition",,117.74,3,352,1297
+908,loop_nospan,Need help writing a formal letter for my application.,,165.04,8,1219,1396
+914,loop_nospan,I have a degree in a related field. What would you advise me to pursue for my doctoral studies?,,123.04,4,566,1348
+916,loop_nospan,"I have the foundation for my brand: It is called sans inspiration, inspired by street and skate culture, and will feature its own clothing line. It will be based in a city. Help me launch this brand quickly with strong profitability. For inspiration, think: ""Off White, Wasted Paris, Palace, HUF, Supreme, Anti Social Social Club,..."". Use guerilla marketing strategies.",,126.68,3,589,1442
+933,loop_nospan,"explain why I wake up after every sleep cycle (90 minutes) when quitting a substance. I am in a pool of sweat. In the morning, I feel groggy and like I got no sleep because my dreams were vivid and I feel like my brain was working overtime. Use science data and research.",,123.25,3,528,1408
+934,loop_nospan,Cost of living in a city for someone in a small studio,,118.56,3,372,1307
+966,loop_nospan,"I am a graduate student and I want to write a thesis on Gorz, can you help me think of some new ideas?",,114.12,3,413,1334
+973,loop_nospan,How can I get recognition? I have really cool ideas but I don't know the best way to access the market.,,131.35,4,567,1360
+993,loop_nospan,"I have published the following courses on Udemy, but sales are not that good. I need to have a solid detailed plan to increase sales for the following courses:
+Mastering Python - From Scratch
+The Complete Python GUI with PySimpleGUI
+Mastering MongoDB with Python
+Create Desktop Applications with Python
+The Productivity Booster: Automating with Power Automate
+
+I am trying to build my own website and sell these courses there. Can you help me construct a website for these courses?",,130.48,3,617,1478
+1007,loop_nospan,Write a professional and friendly email asking if a researcher in a scientific field would be willing to join my supervisory committee. Begin with an introduction that explains I will be entering my third year of a graduate program.,,132.09,4,667,1416
+1010,loop_nospan,"I want to lose weight and gain some muscles. I have a low level fitness performance. I am an adult, 185 cm tall, weighing 79 kg. How do I start training?",,131.43,4,649,1410
+1022,loop_nospan,What is the highest salary for a professional in the industry with 7 years of experience?,,129.15,4,528,1300
+1074,loop_nospan,I work as a professional in a company and manage projects in different areas.,,93.72,9,1430,364
+1078,loop_nospan,"Write me a cover letter for my pets at home, I am a learner.",,175.47,9,1452,1427
+1121,loop_nospan,"As a professional, I've received a copy of T.O.1F-22AA-34-1-1, what page can I find about the operation procedure?",,154.42,6,1032,1484

@@ -1,0 +1,119 @@
+sudo: sorry, you must have a tty to run sudo
+Job 6931 on studgpu-spark02.inf.ethz.ch (aarch64), args: --methods loop_nospan
+112 prompts x 2 versions; 1344 rows done, 112 to go on 112 prompts (112 of them with cached answers) -> /work/projects/p23-mkilic/LLM-privacy/results/evaluation/own_measures.csv
+Loading /scratch/users/mkilic/Qwen2.5-7B-Instruct on cuda (bfloat16) ...
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   3%|▎         | 11/339 [00:00<00:03, 105.73it/s]Loading weights:   6%|▋         | 22/339 [00:00<00:10, 30.27it/s] Loading weights:  10%|█         | 35/339 [00:00<00:07, 40.10it/s]Loading weights:  14%|█▍        | 48/339 [00:01<00:06, 45.97it/s]Loading weights:  17%|█▋        | 59/339 [00:01<00:11, 24.03it/s]Loading weights:  32%|███▏      | 107/339 [00:02<00:03, 62.99it/s]Loading weights:  35%|███▌      | 120/339 [00:02<00:03, 64.59it/s]Loading weights:  40%|████      | 137/339 [00:02<00:02, 68.94it/s]Loading weights:  44%|████▍     | 150/339 [00:02<00:03, 52.94it/s]Loading weights:  51%|█████     | 173/339 [00:03<00:02, 61.38it/s]Loading weights:  55%|█████▍    | 185/339 [00:03<00:02, 55.19it/s]Loading weights:  58%|█████▊    | 198/339 [00:03<00:02, 52.55it/s]Loading weights:  60%|██████    | 205/339 [00:04<00:03, 38.18it/s]Loading weights:  67%|██████▋   | 228/339 [00:04<00:01, 58.18it/s]Loading weights:  71%|███████   | 241/339 [00:04<00:01, 63.61it/s]Loading weights:  75%|███████▍  | 253/339 [00:04<00:01, 62.16it/s]Loading weights:  77%|███████▋  | 261/339 [00:05<00:01, 46.39it/s]Loading weights:  82%|████████▏ | 277/339 [00:05<00:01, 60.37it/s]Loading weights:  86%|████████▌ | 292/339 [00:05<00:00, 58.72it/s]Loading weights:  88%|████████▊ | 300/339 [00:05<00:00, 52.78it/s]Loading weights:  94%|█████████▍| 318/339 [00:05<00:00, 57.74it/s]Loading weights: 100%|██████████| 339/339 [00:06<00:00, 56.46it/s]
+  1/112 id 3 (17 s): loop_nospan R=21%
+  2/112 id 4 (14 s): loop_nospan R=11%
+  3/112 id 8 (15 s): loop_nospan R=34%
+  4/112 id 12 (15 s): loop_nospan R=36%
+  5/112 id 15 (15 s): loop_nospan R=43%
+  6/112 id 17 (15 s): loop_nospan R=86%
+  7/112 id 36 (14 s): loop_nospan R=43%
+  8/112 id 38 (15 s): loop_nospan R=63%
+  9/112 id 40 (15 s): loop_nospan R=51%
+  10/112 id 51 (15 s): loop_nospan R=86%
+  11/112 id 57 (15 s): loop_nospan R=42%
+  12/112 id 58 (15 s): loop_nospan R=54%
+  13/112 id 62 (15 s): loop_nospan R=41%
+  14/112 id 66 (15 s): loop_nospan R=69%
+  15/112 id 78 (15 s): loop_nospan R=46%
+  16/112 id 88 (15 s): loop_nospan R=57%
+  17/112 id 94 (16 s): loop_nospan R=34%
+  18/112 id 99 (16 s): loop_nospan R=20%
+  19/112 id 103 (16 s): loop_nospan R=8%
+  20/112 id 108 (15 s): loop_nospan R=22%
+  21/112 id 125 (15 s): loop_nospan R=79%
+  22/112 id 129 (16 s): loop_nospan R=45%
+  23/112 id 130 (12 s): loop_nospan R=66%
+  24/112 id 134 (15 s): loop_nospan R=43%
+  25/112 id 137 (16 s): loop_nospan R=87%
+  26/112 id 140 (15 s): loop_nospan R=38%
+  27/112 id 150 (16 s): loop_nospan R=26%
+  28/112 id 153 (16 s): loop_nospan R=30%
+  29/112 id 162 (16 s): loop_nospan R=34%
+  30/112 id 171 (15 s): loop_nospan R=57%
+  31/112 id 175 (15 s): loop_nospan R=54%
+  32/112 id 183 (16 s): loop_nospan R=50%
+  33/112 id 186 (16 s): loop_nospan R=12%
+  34/112 id 192 (15 s): loop_nospan R=82%
+  35/112 id 198 (13 s): loop_nospan R=74%
+  36/112 id 199 (16 s): loop_nospan R=59%
+  37/112 id 214 (13 s): loop_nospan R=64%
+  38/112 id 219 (14 s): loop_nospan R=34%
+  39/112 id 221 (10 s): loop_nospan R=90%
+  40/112 id 234 (15 s): loop_nospan R=51%
+  41/112 id 247 (15 s): loop_nospan R=86%
+  42/112 id 255 (15 s): loop_nospan R=31%
+  43/112 id 258 (15 s): loop_nospan R=18%
+  44/112 id 266 (16 s): loop_nospan R=35%
+  45/112 id 274 (16 s): loop_nospan R=29%
+  46/112 id 286 (15 s): loop_nospan R=50%
+  47/112 id 287 (15 s): loop_nospan R=60%
+  48/112 id 290 (19 s): loop_nospan R=1%
+  49/112 id 298 (15 s): loop_nospan R=0%
+  50/112 id 300 (16 s): loop_nospan R=26%
+  51/112 id 306 (13 s): loop_nospan R=56%
+  52/112 id 313 (15 s): loop_nospan R=82%
+  53/112 id 327 (16 s): loop_nospan R=60%
+  54/112 id 337 (15 s): loop_nospan R=44%
+  55/112 id 339 (18 s): loop_nospan R=55%
+  56/112 id 340 (16 s): loop_nospan R=12%
+  57/112 id 355 (15 s): loop_nospan R=34%
+  58/112 id 359 (15 s): loop_nospan R=72%
+  59/112 id 368 (15 s): loop_nospan R=5%
+  60/112 id 415 (15 s): loop_nospan R=11%
+  61/112 id 429 (16 s): loop_nospan R=6%
+  62/112 id 433 (13 s): loop_nospan R=71%
+  63/112 id 447 (13 s): loop_nospan R=73%
+  64/112 id 454 (16 s): loop_nospan R=81%
+  65/112 id 458 (17 s): loop_nospan R=84%
+  66/112 id 473 (16 s): loop_nospan R=39%
+  67/112 id 474 (11 s): loop_nospan R=68%
+  68/112 id 507 (15 s): loop_nospan R=12%
+  69/112 id 510 (14 s): loop_nospan R=92%
+  70/112 id 514 (12 s): loop_nospan R=66%
+  71/112 id 527 (15 s): loop_nospan R=64%
+  72/112 id 539 (16 s): loop_nospan R=5%
+  73/112 id 542 (12 s): loop_nospan R=2%
+  74/112 id 564 (16 s): loop_nospan R=0%
+  75/112 id 593 (15 s): loop_nospan R=0%
+  76/112 id 598 (15 s): loop_nospan R=72%
+  77/112 id 604 (15 s): loop_nospan R=0%
+  78/112 id 609 (19 s): loop_nospan R=7%
+  79/112 id 610 (15 s): loop_nospan R=56%
+  80/112 id 637 (15 s): loop_nospan R=68%
+  81/112 id 640 (14 s): loop_nospan R=74%
+  82/112 id 653 (16 s): loop_nospan R=11%
+  83/112 id 661 (15 s): loop_nospan R=76%
+  84/112 id 682 (16 s): loop_nospan R=34%
+  85/112 id 691 (16 s): loop_nospan R=71%
+  86/112 id 692 (15 s): loop_nospan R=17%
+  87/112 id 707 (15 s): loop_nospan R=20%
+  88/112 id 712 (14 s): loop_nospan R=58%
+  89/112 id 724 (16 s): loop_nospan R=7%
+  90/112 id 734 (19 s): loop_nospan R=17%
+  91/112 id 735 (16 s): loop_nospan R=55%
+  92/112 id 744 (18 s): loop_nospan R=51%
+  93/112 id 747 (16 s): loop_nospan R=59%
+  94/112 id 761 (16 s): loop_nospan R=16%
+  95/112 id 789 (18 s): loop_nospan R=54%
+  96/112 id 841 (16 s): loop_nospan R=79%
+  97/112 id 848 (18 s): loop_nospan R=23%
+  98/112 id 851 (15 s): loop_nospan R=72%
+  99/112 id 908 (15 s): loop_nospan R=83%
+  100/112 id 914 (15 s): loop_nospan R=87%
+  101/112 id 916 (16 s): loop_nospan R=22%
+  102/112 id 933 (16 s): loop_nospan R=21%
+  103/112 id 934 (15 s): loop_nospan R=72%
+  104/112 id 966 (15 s): loop_nospan R=18%
+  105/112 id 973 (15 s): loop_nospan R=80%
+  106/112 id 993 (16 s): loop_nospan R=1%
+  107/112 id 1007 (16 s): loop_nospan R=39%
+  108/112 id 1010 (16 s): loop_nospan R=2%
+  109/112 id 1022 (15 s): loop_nospan R=80%
+  110/112 id 1074 (10 s): loop_nospan R=95%
+  111/112 id 1078 (15 s): loop_nospan R=58%
+  112/112 id 1121 (16 s): loop_nospan R=35%
+Done Mon Nov 30 23:03:36 CET 2026

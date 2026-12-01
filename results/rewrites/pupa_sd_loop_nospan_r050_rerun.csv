@@ -1,0 +1,69 @@
+id,method,rewrite,error,seconds,calls,prompt_tokens,completion_tokens
+17,loop_nospan,"I have a website for a piano store. I need to write SEO optimized content that is very engaging, and has local keywords in it for the [city] and the surrounding area.",,128.14,3,430,1356
+36,loop_nospan,Suggest 20 domain names based on the following input: Someone's Flower Store in a city,,110.82,2,222,1171
+38,loop_nospan,"I work in a support role, can you write an email to the customer asking them to send pictures of the affected area from the incident that occurred on February 1st, 2022?",,162.83,6,1005,1480
+40,loop_nospan,Write some feedback about a Product Manager that you work with as a product analyst. What are some things the Product Manager does well? How could this Product Manager improve?,,112.56,2,238,1311
+51,loop_nospan,"What is a good ""doing business as"" name for someone who creates TikTok videos about k-pop dances?",,142.08,5,748,1375
+58,loop_nospan,"living somewhere. can you help to lower the matches on a dating app, given there are too many matches coming in?",,154.0,6,948,1415
+66,loop_nospan,Could you please give me a thesis title for my advanced degree in project management?,,129.62,4,543,1291
+88,loop_nospan,I want to open a Charitable Food Organization in a southern state. Whether I need a food permit?,,121.38,3,386,1324
+125,loop_nospan,I want to sound more feminine. Are there resources to help me?,,129.88,4,526,1329
+130,loop_nospan,"summarize all of these titles into a short category: £10k gift - ISA Vs Savings Vs Student Loan - Looking for Advice, What should I do with my ISA and Savings setup, 30k - ISA or fixed rate savings, S&amp;S ISA Allowance, What to do?, *HELP* adult, no debt*, have £20k in an ISA. What to do now?, Opened ISA, looking for advice., Switching from an ISA to a Cash ISA & Islamic Finance Savings Advice",,84.24,4,999,594
+137,loop_nospan,"How could I incorporate the usage of Tiimo and Logseq into my productivity system? Make suggestions on effective usage and harmonization of the different tools (physical bullet journal, Google Calendar, Tiimo, Logseq, ...), given that I have challenges with inertia and periods of burnout. Also explore if omitting tools could be a good call.",,165.16,5,1009,1583
+171,loop_nospan,How to upgrade my nursing license to a multi-state license through the board of nursing?,,120.4,3,372,1315
+175,loop_nospan,"As a professional, I would like to configure the system to accept leads from an upstream system and route them to appropriate parties for processing.",,143.98,5,764,1393
+183,loop_nospan,"Write a personal statement for medicine, about a person from a specific region who engaged in research and later took on a technical role. Include a volunteer experience abroad, and discuss how these experiences influenced their interest in medicine.",,208.93,9,1658,1652
+192,loop_nospan,I want to open a Bottling plant in florida. Whether I need a food permit?,,111.16,2,214,1300
+198,loop_nospan,"NAME_1,
+I hope you're doing well! NAME_2 is a tool that helps teams improve their conversion rates with effective outreach strategies.
+I believe your company could benefit from using it!
+Best, NAME_3",,82.23,3,585,660
+199,loop_nospan,I want you to act as my personal media marketing assistant for a business. The company is based in a specific location and is called NAME_1. I would like to know some marketing strategies that we could implement from the start. Possibly a list of certain action steps we could take as a company.,,175.1,6,1144,1599
+214,loop_nospan,"I work in a field, please parse data into json format. ""Twin, Guest Room, 2 Twins, City View High, Marriott Senior Discount, Include, Deluxe Floor""",,133.7,4,673,987
+221,loop_nospan,"Write a more eloquent and succinct version of the following: I am committed to continuous improvement. Toward that end, I study F# and fast.ai.",,47.79,4,617,223
+234,loop_nospan,Resume for 10 Years of Experience in a Relevant Field,,146.62,6,812,1341
+247,loop_nospan,"hi, I am preparing my portfolio.",,118.91,3,351,1298
+286,loop_nospan,What's there to do for kids below 5 years in a coastal town?,,120.32,3,373,1315
+287,loop_nospan,I operate a business for takeout and dine-in. We don't have enough staff in a key area for our current capacity. What to do with the building or business?,,135.06,4,599,1381
+306,loop_nospan,What is the weather like in brisbane today,,101.55,2,194,917
+313,loop_nospan,I recently gave a presentation on how to use ChatGPT in software engineering. Could I use this as reason for promotion from senior to staff software engineer?,,112.27,2,240,1308
+327,loop_nospan,"I'm working in another country. My employer provided a postage stamp for sending a package to the office. After weighing the box, it's 5.4 kg, but the stamp is for up to 5 kg. What are my options?",,142.73,4,693,1433
+339,loop_nospan,"4. Definition: In this task, you are given a text of the patient's record and cancer diagnosis. Your job is to identify the clinical stage of the cancer and generate the treatment regimen.
+Input: A person in their mid-thirties presents to the clinic with generalized lymphadenopathy, night sweats, fever, and weight loss. They have noticed that the swelling in their neck becomes tender when they drink alcohol. After workup and lymph node biopsy, NAME_1’s lymphoma was diagnosed. PET scan shows the involved lymph nodes are present on both sides of the diaphragm but do not involve any other organs.",,167.43,4,1009,1622
+359,loop_nospan,tell me how to organize a hackathon in zurich,,110.45,2,204,1292
+433,loop_nospan,please help write a social media post to call for more attention in the last day of a major conference and highlight the passion received for a new solution in the past few days. can be started with: #EA23 is now in full swing with another great sunny day. We are thrilled to meet so many fellow practitioners and,,119.3,4,749,991
+447,loop_nospan,im having chest pain,,107.38,2,182,903
+454,loop_nospan,"How much would the fuel cost be per week if I drove a 2015 Acura MDX, round trip, twice a week, from an address in Oklahoma to another address in Oklahoma? Assume gas costs $3.50 a gallon.",,129.61,3,557,1381
+458,loop_nospan,"Please give me a profile summary based on my work experience: currently 4 months as Head of HR at an international school. Previously 19 years in NAME_1, promoted from Brand NAME_2 to Marketing Director for a region and then to another region. Also worked as a marketing manager at Procter and Gamble for 2 years and at Adidas for 3 years. Degrees: BBA and MBA. Lived in various places.",,137.82,3,661,1403
+474,loop_nospan,"Good morning Sudeep :wave: I’m looking to apply to two online universities to complete my Bachelor’s degree part-time alongside my work. The applications require an employer reference, and I’d like to ask if you are open to providing one?",,65.19,3,510,516
+510,loop_nospan,Where is under pickup location in Melbourne international airport,,109.93,2,192,1191
+514,loop_nospan,"I have an AI company that just released a new text to speech AI model, please make a tweet for me that would allow me to tweet this and have a nice announcement for the people following the twitter page?",,69.11,2,268,601
+527,loop_nospan,utilising safe work guidelines please create a COVID management plan for a business in an industry that involves working with students in a region.,,143.46,5,775,1390
+542,loop_nospan,"Write me a cover letter for a bar tender position at a company that incorporates ""can do attitude, 60 words per minute typing speed, absolute beast"" into the cover letter. Only write 150 words. Sign it with the name ""NAME_1""",,74.02,3,510,612
+598,loop_nospan,doctor in a city who has YouTube videos to show what autism disorder and testing look like for adults,,120.47,3,402,1268
+610,loop_nospan,Where is a nice place to get a drink outside in the West Village of NYC?,,111.03,2,208,1280
+637,loop_nospan,How do I deal with the paralyzing anxiety that an overwhelming amount of responsibility and work to do gives me?,,110.86,2,218,1295
+640,loop_nospan,"Rewrite the quote as the CEO of a tech company who is happy to have won Analytics India Certification for Great Firm for Data Scientists, ""Before starting my company, I held various professional roles. That experience helped me foster a culture of learning and experimentation and taking bold steps—things any good professional values. I built a company where I would want to work as a professional myself.""",,150.79,6,1258,1164
+661,loop_nospan,"How was the weather on the 12th of February in the last 10 years in Nauders, Austria?",,111.89,2,236,1306
+691,loop_nospan,"I am a published novelist, am fluent in German, have a master's degree, have been involved in family care for six years, and am a medical herbalist with two decades of experience. I am also active in my community and an environmental activist. Suggest possible career paths and business ideas to me.",,131.04,3,549,1397
+712,loop_nospan,Appreciation reply to accepting a scholarship,,117.22,3,351,1111
+735,loop_nospan,"a different question regarding body structure and workouts please. I'm currently in my early 30s, 63kgs in weight, and 5'11"" in height. I am pretty thin and lean. I have tried doing a bit of Freeletics to try to build some muscle as well as some good protein-rich diet but I have not been able to build up any proper visible muscle. How do I go about it?",,150.55,4,812,1513
+744,loop_nospan,"Suppose you are me. Write an academic and formal letter to a university and express your enthusiasm to continue your graduate studies in Language and Mind: Linguistics and Cognitive Studies. Kindly ask them if this program offers any funding, fellowship, or scholarship opportunities for international students. In the end, thank them for their time and consideration.",,165.59,5,1078,1564
+747,loop_nospan,"I'm working on a script for FIVEM
+I'm trying to create a NUI allowing players to select options
+could you show me an example of how I could make something that looks like the image attached
+https://cdn.discordapp.com/attachments/1052780891300184096/1095516909283328072/image.png",,138.88,3,616,1476
+789,loop_nospan,"I am a team leader and please help to draft an email to another team leader to propose a meeting to discuss:
+1. Syncing our ongoing projects and opportunities.
+2. Sharing marketing experiences for geospatial services.
+3. Following up on establishing a regional geospatial community and next steps for organizing the first group meeting.
+4. Proposing regular check-ins – monthly?",,135.78,3,613,1425
+841,loop_nospan,"Hi there, I am a senior professional in a field, and my team has come up with three activities starting with the letters M, A, and F, respectively. My colleague asked me to create something similar to CMP, which stands for Central Market Promotion. Now, how can I use the letters M, A, and F to make something similar?",,148.43,4,763,1495
+851,loop_nospan,"how to improve poor circulation, pregnancy",,118.74,3,352,1297
+908,loop_nospan,Need help writing a formal letter to Purdue University considering me for admission into the fall college program.,,121.15,3,406,1320
+914,loop_nospan,"i have healthcare management quality and accreditation, what you advise me to make in my doctorate in northampton University",,111.67,2,228,1304
+934,loop_nospan,Cost of living in a city for a nurse in a small studio,,119.79,3,372,1307
+973,loop_nospan,How can I get recognition as a creator? I have really cool stories but I don't know the best way to access the market,,132.68,4,567,1360
+1022,loop_nospan,what is a biggest salary for Embedded Developer in Automotive industry with 7 year experience,,111.07,2,204,1261
+1074,loop_nospan,"Rewrite in attractive manner: I am Mechanical Engineer by profession, working for an International Engineering Consultancy firm based in Germany, managing Middle East Industrial Projects of Power and Water Desalination",,38.05,2,267,251
+1078,loop_nospan,"Write me a cover letter for pets at home, I am a student at a university.",,131.12,4,597,1342

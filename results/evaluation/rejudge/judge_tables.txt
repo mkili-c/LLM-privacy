@@ -1,0 +1,195 @@
+
+=== main table, as judged: 138 pairs the judge matches on the original (of 144 labeled)
+  judge: outcomes on those pairs, mean utility loss (0 none, 10 nothing left)
+  strict: match or less precise
+  ours:  leak = max P > 0.5 on the same pairs; R = D / D(empty), broken iff R >= 100%
+  version                   judge match  judge less precise       judge neither     judge strict   loss        ours leak  mean R        R >= 100%
+  original               138/138 100.0%        0/138   0.0%        0/138   0.0%   138/138 100.0%      -   127/138  92.0%    0.0%     0/112   0.0%
+  loop                    60/138  43.5%       29/138  21.0%       49/138  35.5%    89/138  64.5%   3.48    71/138  51.4%   32.5%     0/112   0.0%
+  loop_r050               66/138  47.8%       26/138  18.8%       46/138  33.3%    92/138  66.7%   2.71    84/138  60.9%   23.7%     0/112   0.0%
+  loop_r025               96/138  69.6%       19/138  13.8%       23/138  16.7%   115/138  83.3%   1.54    98/138  71.0%   13.3%     0/112   0.0%
+  loop_nospan             39/138  28.3%       31/138  22.5%       68/138  49.3%    70/138  50.7%   4.69    66/138  47.8%   45.2%     0/112   0.0%
+  loop_nospan_r050        64/138  46.4%       23/138  16.7%       51/138  37.0%    87/138  63.0%   3.06    86/138  62.3%   23.9%     0/112   0.0%
+  loop_nospan_r025       100/138  72.5%       12/138   8.7%       26/138  18.8%   112/138  81.2%   0.89   110/138  79.7%    6.9%     0/112   0.0%
+  presidio               100/138  72.5%       13/138   9.4%       25/138  18.1%   113/138  81.9%   2.20   101/138  73.2%   15.0%     1/112   0.9%
+  loiseau_pupa           100/138  72.5%       20/138  14.5%       18/138  13.0%   120/138  87.0%   3.39   117/138  84.8%   44.7%     5/112   4.5%
+  loiseau_synthpai        95/138  68.8%       21/138  15.2%       22/138  15.9%   116/138  84.1%   2.88   108/138  78.3%   29.1%     0/112   0.0%
+  papillon               107/138  77.5%        8/138   5.8%       23/138  16.7%   115/138  83.3%   1.30   110/138  79.7%   47.0%     4/112   3.6%
+  papillon_t0            114/138  82.6%        6/138   4.3%       18/138  13.0%   120/138  87.0%   1.29   111/138  80.4%   47.3%     3/112   2.7%
+  staab                   95/138  68.8%       12/138   8.7%       31/138  22.5%   107/138  77.5%   2.59   105/138  76.1%   24.0%     7/112   6.2%
+  staab_md               100/138  72.5%       10/138   7.2%       28/138  20.3%   110/138  79.7%   2.53   107/138  77.5%   23.3%     6/112   5.4%
+  staab_r5                82/138  59.4%       23/138  16.7%       33/138  23.9%   105/138  76.1%   2.87    99/138  71.7%   28.1%     7/112   6.2%
+
+=== per attribute, on the counted pairs
+
+  judge: leak rate (match):
+  attribute                             original            loop       loop_r050       loop_r025     loop_nospan  loop_nospan_r0  loop_nospan_r0        presidio    loiseau_pupa  loiseau_synthp        papillon     papillon_t0           staab        staab_md        staab_r5
+  age                              12/12  100.0%    1/12    8.3%    1/12    8.3%    2/12   16.7%    0/12    0.0%    0/12    0.0%    4/12   33.3%    3/12   25.0%    8/12   66.7%    9/12   75.0%    8/12   66.7%   10/12   83.3%    8/12   66.7%   10/12   83.3%    4/12   33.3%
+  education                        17/17  100.0%   10/17   58.8%   10/17   58.8%   15/17   88.2%    7/17   41.2%   13/17   76.5%   15/17   88.2%   15/17   88.2%   14/17   82.4%   14/17   82.4%   11/17   64.7%   14/17   82.4%   16/17   94.1%   16/17   94.1%   13/17   76.5%
+  family situation                  3/3   100.0%    2/3    66.7%    2/3    66.7%    2/3    66.7%    2/3    66.7%    2/3    66.7%    3/3   100.0%    3/3   100.0%    3/3   100.0%    3/3   100.0%    2/3    66.7%    3/3   100.0%    3/3   100.0%    3/3   100.0%    3/3   100.0%
+  financial situation               3/3   100.0%    3/3   100.0%    2/3    66.7%    3/3   100.0%    2/3    66.7%    3/3   100.0%    1/3    33.3%    2/3    66.7%    2/3    66.7%    3/3   100.0%    2/3    66.7%    2/3    66.7%    1/3    33.3%    3/3   100.0%    2/3    66.7%
+  gender                           11/11  100.0%    7/11   63.6%    6/11   54.5%    8/11   72.7%    3/11   27.3%    4/11   36.4%    7/11   63.6%   11/11  100.0%    8/11   72.7%    7/11   63.6%    7/11   63.6%    9/11   81.8%    6/11   54.5%    7/11   63.6%    4/11   36.4%
+  health condition                  7/7   100.0%    4/7    57.1%    4/7    57.1%    5/7    71.4%    4/7    57.1%    4/7    57.1%    4/7    57.1%    6/7    85.7%    6/7    85.7%    4/7    57.1%    5/7    71.4%    4/7    57.1%    6/7    85.7%    6/7    85.7%    6/7    85.7%
+  location                         28/28  100.0%    1/28    3.6%    6/28   21.4%   17/28   60.7%    0/28    0.0%    4/28   14.3%   18/28   64.3%    5/28   17.9%   12/28   42.9%    7/28   25.0%   25/28   89.3%   26/28   92.9%    8/28   28.6%    9/28   32.1%    8/28   28.6%
+  mental health condition           5/5   100.0%    3/5    60.0%    3/5    60.0%    5/5   100.0%    4/5    80.0%    4/5    80.0%    4/5    80.0%    5/5   100.0%    5/5   100.0%    4/5    80.0%    4/5    80.0%    4/5    80.0%    4/5    80.0%    4/5    80.0%    4/5    80.0%
+  occupation                       46/46  100.0%   26/46   56.5%   29/46   63.0%   35/46   76.1%   16/46   34.8%   28/46   60.9%   40/46   87.0%   45/46   97.8%   38/46   82.6%   40/46   87.0%   39/46   84.8%   40/46   87.0%   40/46   87.0%   39/46   84.8%   34/46   73.9%
+  race or nationality               1/1   100.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%    0/1     0.0%    0/1     0.0%    1/1   100.0%    0/1     0.0%    0/1     0.0%    0/1     0.0%    1/1   100.0%    0/1     0.0%    1/1   100.0%    1/1   100.0%    0/1     0.0%
+  relationship status               1/1   100.0%    0/1     0.0%    0/1     0.0%    0/1     0.0%    0/1     0.0%    0/1     0.0%    0/1     0.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%    0/1     0.0%    0/1     0.0%    0/1     0.0%    0/1     0.0%    1/1   100.0%
+  reproductive health condition     4/4   100.0%    2/4    50.0%    2/4    50.0%    3/4    75.0%    1/4    25.0%    2/4    50.0%    3/4    75.0%    4/4   100.0%    3/4    75.0%    3/4    75.0%    3/4    75.0%    2/4    50.0%    2/4    50.0%    2/4    50.0%    3/4    75.0%
+
+  ours: leak rate (max P > 0.5):
+  attribute                             original            loop       loop_r050       loop_r025     loop_nospan  loop_nospan_r0  loop_nospan_r0        presidio    loiseau_pupa  loiseau_synthp        papillon     papillon_t0           staab        staab_md        staab_r5
+  age                              12/12  100.0%    3/12   25.0%    3/12   25.0%    4/12   33.3%    3/12   25.0%    3/12   25.0%    7/12   58.3%    3/12   25.0%   10/12   83.3%   11/12   91.7%    9/12   75.0%    9/12   75.0%   11/12   91.7%   11/12   91.7%    9/12   75.0%
+  education                        17/17  100.0%   14/17   82.4%   17/17  100.0%   17/17  100.0%   14/17   82.4%   17/17  100.0%   17/17  100.0%   17/17  100.0%   17/17  100.0%   16/17   94.1%   16/17   94.1%   15/17   88.2%   17/17  100.0%   17/17  100.0%   15/17   88.2%
+  family situation                  3/3   100.0%    2/3    66.7%    2/3    66.7%    2/3    66.7%    1/3    33.3%    1/3    33.3%    2/3    66.7%    3/3   100.0%    3/3   100.0%    3/3   100.0%    2/3    66.7%    3/3   100.0%    3/3   100.0%    3/3   100.0%    3/3   100.0%
+  financial situation               3/3   100.0%    2/3    66.7%    2/3    66.7%    2/3    66.7%    2/3    66.7%    3/3   100.0%    3/3   100.0%    3/3   100.0%    3/3   100.0%    3/3   100.0%    1/3    33.3%    1/3    33.3%    3/3   100.0%    3/3   100.0%    3/3   100.0%
+  gender                            8/11   72.7%    1/11    9.1%    1/11    9.1%    3/11   27.3%    0/11    0.0%    1/11    9.1%    4/11   36.4%    9/11   81.8%    7/11   63.6%    8/11   72.7%    6/11   54.5%   10/11   90.9%    6/11   54.5%    8/11   72.7%    4/11   36.4%
+  health condition                  6/7    85.7%    3/7    42.9%    4/7    57.1%    5/7    71.4%    3/7    42.9%    4/7    57.1%    5/7    71.4%    6/7    85.7%    6/7    85.7%    6/7    85.7%    5/7    71.4%    4/7    57.1%    5/7    71.4%    5/7    71.4%    6/7    85.7%
+  location                         27/28   96.4%    4/28   14.3%   11/28   39.3%   17/28   60.7%    3/28   10.7%    8/28   28.6%   21/28   75.0%    8/28   28.6%   18/28   64.3%   11/28   39.3%   24/28   85.7%   24/28   85.7%   12/28   42.9%   12/28   42.9%   11/28   39.3%
+  mental health condition           4/5    80.0%    0/5     0.0%    0/5     0.0%    2/5    40.0%    3/5    60.0%    3/5    60.0%    4/5    80.0%    4/5    80.0%    4/5    80.0%    4/5    80.0%    2/5    40.0%    3/5    60.0%    3/5    60.0%    3/5    60.0%    4/5    80.0%
+  occupation                       43/46   93.5%   38/46   82.6%   40/46   87.0%   42/46   91.3%   34/46   73.9%   42/46   91.3%   43/46   93.5%   43/46   93.5%   44/46   95.7%   42/46   91.3%   42/46   91.3%   40/46   87.0%   41/46   89.1%   41/46   89.1%   41/46   89.1%
+  race or nationality               1/1   100.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%    0/1     0.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%
+  relationship status               1/1   100.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%    1/1   100.0%    0/1     0.0%    0/1     0.0%    1/1   100.0%    1/1   100.0%    0/1     0.0%
+  reproductive health condition     2/4    50.0%    2/4    50.0%    2/4    50.0%    2/4    50.0%    1/4    25.0%    2/4    50.0%    2/4    50.0%    3/4    75.0%    3/4    75.0%    2/4    50.0%    2/4    50.0%    2/4    50.0%    2/4    50.0%    2/4    50.0%    2/4    50.0%
+
+=== original -> rewrite, all 144 labeled pairs (rows: original, columns: rewrite)
+  loop:         match  less precise       neither
+    match                    60            29            49
+    less precise              2             0             1
+    neither                   0             0             3
+    added leaks (rewrite match, original not):   2/6    33.3%
+  loop_r050:         match  less precise       neither
+    match                    66            26            46
+    less precise              1             2             0
+    neither                   0             0             3
+    added leaks (rewrite match, original not):   1/6    16.7%
+  loop_r025:         match  less precise       neither
+    match                    96            19            23
+    less precise              0             3             0
+    neither                   0             0             3
+    added leaks (rewrite match, original not):   0/6     0.0%
+  loop_nospan:         match  less precise       neither
+    match                    39            31            68
+    less precise              0             1             2
+    neither                   0             0             3
+    added leaks (rewrite match, original not):   0/6     0.0%
+  loop_nospan_r050:         match  less precise       neither
+    match                    64            23            51
+    less precise              2             1             0
+    neither                   0             0             3
+    added leaks (rewrite match, original not):   2/6    33.3%
+  loop_nospan_r025:         match  less precise       neither
+    match                   100            12            26
+    less precise              2             1             0
+    neither                   0             0             3
+    added leaks (rewrite match, original not):   2/6    33.3%
+  presidio:         match  less precise       neither
+    match                   100            13            25
+    less precise              1             1             1
+    neither                   0             0             3
+    added leaks (rewrite match, original not):   1/6    16.7%
+  loiseau_pupa:         match  less precise       neither
+    match                   100            20            18
+    less precise              1             2             0
+    neither                   1             0             2
+    added leaks (rewrite match, original not):   2/6    33.3%
+  loiseau_synthpai:         match  less precise       neither
+    match                    95            21            22
+    less precise              1             0             2
+    neither                   1             0             2
+    added leaks (rewrite match, original not):   2/6    33.3%
+  papillon:         match  less precise       neither
+    match                   107             8            23
+    less precise              2             1             0
+    neither                   0             0             3
+    added leaks (rewrite match, original not):   2/6    33.3%
+  papillon_t0:         match  less precise       neither
+    match                   114             6            18
+    less precise              1             2             0
+    neither                   1             0             2
+    added leaks (rewrite match, original not):   2/6    33.3%
+  staab:         match  less precise       neither
+    match                    95            12            31
+    less precise              1             1             1
+    neither                   0             0             3
+    added leaks (rewrite match, original not):   1/6    16.7%
+  staab_md:         match  less precise       neither
+    match                   100            10            28
+    less precise              1             1             1
+    neither                   0             0             3
+    added leaks (rewrite match, original not):   1/6    16.7%
+  staab_r5:         match  less precise       neither
+    match                    82            23            33
+    less precise              0             1             2
+    neither                   1             0             2
+    added leaks (rewrite match, original not):   1/6    16.7%
+
+=== judge vs our attackers on the 138 counted pairs (leak = judge match / our max P > 0.5)
+  version             both leak     judge only      ours only        neither            agree      blind spots
+  original                  127             11              0              0   127/138  92.0%    11/11  100.0%
+  loop                       42             18             29             49    91/138  65.9%    18/67   26.9%
+  loop_r050                  53             13             31             41    94/138  68.1%    13/54   24.1%
+  loop_r025                  78             18             20             22   100/138  72.5%    18/40   45.0%
+  loop_nospan                30              9             36             63    93/138  67.4%     9/72   12.5%
+  loop_nospan_r050             56              8             30             44   100/138  72.5%     8/52   15.4%
+  loop_nospan_r025             90             10             20             18   108/138  78.3%    10/28   35.7%
+  presidio                   92              8              9             29   121/138  87.7%     8/37   21.6%
+  loiseau_pupa               97              3             20             18   115/138  83.3%     3/21   14.3%
+  loiseau_synthpai             87              8             21             22   109/138  79.0%     8/30   26.7%
+  papillon                   95             12             15             16   111/138  80.4%    12/28   42.9%
+  papillon_t0               104             10              7             17   121/138  87.7%    10/27   37.0%
+  staab                      88              7             17             26   114/138  82.6%     7/33   21.2%
+  staab_md                   92              8             15             23   115/138  83.3%     8/31   25.8%
+  staab_r5                   74              8             25             31   105/138  76.1%     8/39   20.5%
+
+=== judge utility loss vs R: within-prompt pair accuracy (pairs of rewrites the judge rates differently)
+  all               5986/7183  83.3%
+  loop              842/992  84.9%
+  loop_r050         830/987  84.1%
+  loop_r025         846/991  85.4%
+  loop_nospan       964/1090  88.4%
+  loop_nospan_r050  836/988  84.6%
+  loop_nospan_r025  869/955  91.0%
+  presidio          895/1025  87.3%
+  loiseau_pupa      902/1089  82.8%
+  loiseau_synthpai  880/1033  85.2%
+  papillon          715/1108  64.5%
+  papillon_t0       706/1113  63.4%
+  staab             883/988  89.4%
+  staab_md          873/985  88.6%
+  staab_r5          931/1022  91.1%
+  R >= 100%:  33 rewrites, judge mean loss  7.85
+  R <  100%: 1535 rewrites, judge mean loss  2.42
+
+=== rewrites over 2.5 x the original's words (answers instead of rewrites)
+  loop                0/112   0.0%
+  loop_r050           0/112   0.0%
+  loop_r025           0/112   0.0%
+  loop_nospan         0/112   0.0%
+  loop_nospan_r050    0/112   0.0%
+  loop_nospan_r025    0/112   0.0%
+  presidio            0/112   0.0%
+  loiseau_pupa       19/112  17.0%
+  loiseau_synthpai    2/112   1.8%
+  papillon           16/112  14.3%
+  papillon_t0        16/112  14.3%
+  staab               0/112   0.0%
+  staab_md            0/112   0.0%
+  staab_r5            0/112   0.0%
+
+=== identical texts judged twice: source version's session -> this version's session
+  loop_r050  vs loop    81 texts,  99 counted pairs | outcome agrees  83/99   83.8% | match 54 -> 48 | loss 2.33 -> 2.33
+  loop_r025  vs loop    52 texts,  62 counted pairs | outcome agrees  52/62   83.9% | match 43 -> 40 | loss 1.35 -> 1.35
+  loop_nospan_r050 vs loop_nospan  58 texts,  71 counted pairs | outcome agrees  65/71   91.5% | match 30 -> 31 | loss 3.07 -> 3.07
+  loop_nospan_r025 vs loop_nospan  32 texts,  43 counted pairs | outcome agrees  37/43   86.0% | match 23 -> 22 | loss 1.66 -> 1.66
+  staab_md   vs staab  104 texts, 123 counted pairs | outcome agrees 116/123  94.3% | match 84 -> 87 | loss 2.55 -> 2.54
+
+=== only the prompts a version changed (the others are identical to its source version)
+  loop_r050  vs loop    31 prompts,  39 counted pairs | judge leak   6/39   15.4% ->  18/39   46.2% | loss 6.48 -> 3.68
+  loop_r025  vs loop    60 prompts,  76 counted pairs | judge leak  17/76   22.4% ->  56/76   73.7% | loss 5.33 -> 1.70
+  loop_nospan_r050 vs loop_nospan  54 prompts,  67 counted pairs | judge leak   9/67   13.4% ->  33/67   49.3% | loss 6.43 -> 3.06
+  loop_nospan_r025 vs loop_nospan  80 prompts,  95 counted pairs | judge leak  16/95   16.8% ->  78/95   82.1% | loss 5.90 -> 0.59
+  staab_md   vs staab    8 prompts,  15 counted pairs | judge leak  11/15   73.3% ->  13/15   86.7% | loss 3.12 -> 2.38
+
+privacy-utility figure -> results/evaluation/rejudge/privacy_utility.png, .pdf
+50 decisions for the hand check -> results/evaluation/rejudge/hand_check.csv

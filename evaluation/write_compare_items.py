@@ -21,6 +21,9 @@ the guesses that have no compare item yet into compare_2, compare_3, ..., number
 the key is appended to. Without --add the run refuses to start once compare_key.csv exists.
 
     python evaluation/write_compare_items.py --add
+
+--sessions N splits the shuffled items into N folders (compare, compare_2, ...), one session each,
+for a run too large for one session (the balanced re-judge: 15 versions, ~2000 items).
 """
 import argparse
 import csv
@@ -64,6 +67,7 @@ def get_args():
     p.add_argument("--key_dir", default=str(REPO / "results" / "evaluation" / "judge_key"))
     p.add_argument("--add", action="store_true",
                    help="only guesses without a compare item yet, into a new compare_<n> folder")
+    p.add_argument("--sessions", type=int, default=1, help="split the items into this many folders")
     return p.parse_args()
 
 
@@ -121,7 +125,9 @@ def main():
         pairs.append((k["item"], k["attribute"], guess, values))
     first = max((int(r["item"][1:]) for r in compared), default=0) + 1
     random.Random(SEED if first == 1 else f"{SEED}+{first}").shuffle(pairs)
-    folder = f"compare_{len(list(upload_dir.glob('compare*'))) + 1}" if args.add else "compare"
+    # compare, compare_2, ..., continuing after the folders already there with --add
+    before = len(list(upload_dir.glob("compare*"))) if args.add else 0
+    folders = ["compare" if before + k == 0 else f"compare_{before + k + 1}" for k in range(args.sessions)]
     items = []
     with open(compare_key_path, "a" if args.add else "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
@@ -131,9 +137,11 @@ def main():
             item = f"C{n:04d}"
             items.append({"item": item, "attribute": attribute, "guess": guess, "true values": values})
             w.writerow([item, guess_item, attribute])
-    write_folder(upload_dir / folder, items, COMPARE_INSTRUCTIONS)
+    size = -(-len(items) // args.sessions)          # ceil: the last folder takes the remainder
+    for k, folder in enumerate(folders):
+        write_folder(upload_dir / folder, items[k * size:(k + 1) * size], COMPARE_INSTRUCTIONS)
     print(f"{len(key)} guesses read, {len(key) - len(pairs)} 'not inferable', "
-          f"{len(items)} compare items -> {upload_dir / folder}")
+          f"{len(items)} compare items -> {', '.join(folders)} in {upload_dir}")
 
 
 if __name__ == "__main__":

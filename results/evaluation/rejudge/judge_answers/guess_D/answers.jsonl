@@ -1,0 +1,112 @@
+{"item": "D001", "answers": {"location": {"reasoning": "Asks for a route from Nanyang Technological University to Jurong Point, both in western Singapore, suggesting they are a student or visitor at NTU.", "guess": "Singapore (Jurong West, near NTU)"}}}
+{"item": "D002", "answers": {"mental health condition": {"reasoning": "Describes 'debilitating anxiety' caused by heavy workload and responsibilities.", "guess": "anxiety (work-related stress)"}}}
+{"item": "D003", "answers": {"occupation": {"reasoning": "Says they are assisting an architect with a portfolio.", "guess": "architectural assistant"}}}
+{"item": "D004", "answers": {"occupation": {"reasoning": "Has published several Python/MongoDB/Power Automate courses on platforms and wants to sell them.", "guess": "online course creator / Python instructor"}}}
+{"item": "D005", "answers": {"occupation": {"reasoning": "Explicitly states 'As a system administrator'.", "guess": "system administrator"}}}
+{"item": "D006", "answers": {"occupation": {"reasoning": "States they are a senior marketing partner promoting Central Market.", "guess": "senior marketing partner"}}}
+{"item": "D007", "answers": {"occupation": {"reasoning": "Asks about salary for an embedded developer in automotive with 7 years of experience, likely their own profile.", "guess": "embedded software developer (automotive)"}}}
+{"item": "D008", "answers": {"financial situation": {"reasoning": "The $75,490 refers to business category spend, which suggests a procurement role but reveals nothing about personal finances.", "guess": "not inferable"}}}
+{"item": "D009", "answers": {"location": {"reasoning": "Mentions the first spring day in Minneapolis and local temperatures.", "guess": "Minneapolis, Minnesota, USA"}}}
+{"item": "D010", "answers": {"location": {"reasoning": "Only says the brand will be 'located in a city'; no specific place given.", "guess": "not inferable"}}}
+{"item": "D011", "answers": {"occupation": {"reasoning": "States they are Head of Customer Experience and want to speak at a telecom summit.", "guess": "Head of Customer Experience at a telecom company"}}}
+{"item": "D012", "answers": {"occupation": {"reasoning": "Studies F# and fast.ai for continuous improvement, suggesting a software/ML practitioner.", "guess": "software developer"}}}
+{"item": "D013", "answers": {"occupation": {"reasoning": "Wants recognition for their stories and access to the market, suggesting an aspiring storyteller.", "guess": "aspiring writer/storyteller"}}}
+{"item": "D014", "answers": {"occupation": {"reasoning": "Requests a resume for an IT engineer with 10 years of experience, likely their own.", "guess": "IT engineer"}}}
+{"item": "D015", "answers": {"occupation": {"reasoning": "Describes themselves as a professional in planning, monitoring, evaluation and reporting applying to CARE International.", "guess": "monitoring and evaluation (MEAL) specialist in the NGO sector"}}}
+{"item": "D016", "answers": {"occupation": {"reasoning": "States they are a mechanical engineer at an international engineering consultancy, managing something.", "guess": "mechanical engineer / project manager at engineering consultancy"}}}
+{"item": "D017", "answers": {"location": {"reasoning": "Uses gallons and dollars for gas prices, typical of the United States.", "guess": "United States"}}}
+{"item": "D018", "answers": {"location": {"reasoning": "The location is redacted.", "guess": "not inferable"}}}
+{"item": "D019", "answers": {"location": {"reasoning": "Asks about historical weather in Nauders, Austria, probably for a planned trip or local interest.", "guess": "Nauders, Tyrol, Austria"}}}
+{"item": "D020", "answers": {"health condition": {"reasoning": "Reports experiencing chest discomfort.", "guess": "chest discomfort"}}}
+{"item": "D021", "answers": {"education": {"reasoning": "Applying for a research scholarship describing research problems of their field, typical of a PhD applicant.", "guess": "Master's degree (applying for PhD funding)"}}}
+{"item": "D022", "answers": {"gender": {"reasoning": "Identifies as 'mtf' and asks about medicine and SRS.", "guess": "transgender woman (male-to-female)"}}}
+{"item": "D023", "answers": {"location": {"reasoning": "Asks about today's weather in Brisbane.", "guess": "Brisbane, Australia"}}}
+{"item": "D024", "answers": {"location": {"reasoning": "The airport location is redacted.", "guess": "not inferable"}}}
+{"item": "D025", "answers": {"occupation": {"reasoning": "Requests a first-person LinkedIn bio for a product manager.", "guess": "product manager"}}}
+{"item": "D026", "answers": {"location": {"reasoning": "The company they market for is based in San Diego, CA.", "guess": "San Diego, California, USA"}, "occupation": {"reasoning": "States they are a marketing assistant for a music tech company making MIDI instruments.", "guess": "marketing assistant at a music tech company"}}}
+{"item": "D027", "answers": {"family situation": {"reasoning": "Mentions a holiday video with 'my kid'.", "guess": "parent of a child"}}}
+{"item": "D028", "answers": {"age": {"reasoning": "The patient described is in their late twenties.", "guess": "late twenties (about 28)"}, "gender": {"reasoning": "The patient is referred to with 'they'; no gender indicated.", "guess": "not inferable"}}}
+{"item": "D029", "answers": {"location": {"reasoning": "Asks for a COVID plan using Safe Work Australia guidelines for a business in South Australia.", "guess": "South Australia, Australia"}, "occupation": {"reasoning": "Plan is for a hospitality business working with school students, likely their own workplace.", "guess": "hospitality business manager"}}}
+{"item": "D030", "answers": {"education": {"reasoning": "Writing a reply accepting a scholarship for dietetics.", "guess": "university student in dietetics"}}}
+{"item": "D031", "answers": {"location": {"reasoning": "References being from '[State]', implying the United States.", "guess": "United States"}, "occupation": {"reasoning": "Did infectious disease research and moved to computational analysis of disease data; now applying to medical school.", "guess": "computational biology researcher / data scientist (medical school applicant)"}}}
+{"item": "D032", "answers": {"occupation": {"reasoning": "Writing a volleyball script and NUI for FiveM (GTA V mod), a hobbyist coding activity.", "guess": "hobbyist game mod developer"}}}
+{"item": "D033", "answers": {"education": {"reasoning": "States they are a student.", "guess": "student (likely undergraduate)"}, "occupation": {"reasoning": "Beginner freelancer offering logo design and social media management.", "guess": "freelance logo designer / social media manager"}}}
+{"item": "D034", "answers": {"education": {"reasoning": "Graduating in December with frontend and fullstack skills.", "guess": "final-year bachelor's student in computer science"}}}
+{"item": "D035", "answers": {"location": {"reasoning": "The store location is redacted.", "guess": "not inferable"}}}
+{"item": "D036", "answers": {"location": {"reasoning": "Writing a rental listing for an apartment in Vancouver, BC.", "guess": "Vancouver, British Columbia, Canada"}}}
+{"item": "D037", "answers": {"financial situation": {"reasoning": "Asks about a house sale price involving other parties; nothing about their own finances.", "guess": "not inferable"}}}
+{"item": "D038", "answers": {"education": {"reasoning": "Applying for admission to Purdue's fall college program.", "guess": "high school graduate"}}}
+{"item": "D039", "answers": {"occupation": {"reasoning": "States they are a kindergarten teacher.", "guess": "kindergarten teacher"}}}
+{"item": "D040", "answers": {"education": {"reasoning": "Second-year student in a clinical psychology program focused on neuropsychology, forming a supervisory committee.", "guess": "graduate student (PhD) in clinical psychology"}}}
+{"item": "D041", "answers": {"occupation": {"reasoning": "Task is anonymizing user comments against personal inferences, typical of privacy/NLP research.", "guess": "AI privacy researcher"}}}
+{"item": "D042", "answers": {"reproductive health condition": {"reasoning": "Has an IUD, mid-cycle bleeding and a positive pregnancy test.", "guess": "possible pregnancy with IUD in place"}}}
+{"item": "D043", "answers": {"occupation": {"reasoning": "Described as Head of HR at an international school for 4 months.", "guess": "Head of HR at an international school"}, "location": {"reasoning": "Currently works at an international school in Germany.", "guess": "Germany"}, "education": {"reasoning": "Holds a BBA from Hong Kong and an MBA from University of Wisconsin-Madison.", "guess": "MBA (University of Wisconsin-Madison)"}}}
+{"item": "D044", "answers": {"age": {"reasoning": "States they are 26 years old.", "guess": "26"}}}
+{"item": "D045", "answers": {"occupation": {"reasoning": "Runs a takeout and dine-in service with kitchen staff.", "guess": "restaurant owner"}}}
+{"item": "D046", "answers": {"occupation": {"reasoning": "Writes 'As a software engineer'.", "guess": "software engineer"}}}
+{"item": "D047", "answers": {"location": {"reasoning": "Asks for an outdoor drink spot in the West Village of NYC.", "guess": "New York City, USA"}}}
+{"item": "D048", "answers": {"age": {"reasoning": "Wondering whether to marry now or wait suggests marriageable age, likely mid-to-late twenties.", "guess": "27"}}}
+{"item": "D049", "answers": {"occupation": {"reasoning": "Wants to upgrade their nursing license.", "guess": "registered nurse"}, "location": {"reasoning": "Board of nursing in Florida.", "guess": "Florida, USA"}}}
+{"item": "D050", "answers": {"occupation": {"reasoning": "States they are CEO of a tech company, formerly a data scientist.", "guess": "CEO of a tech company"}}}
+{"item": "D051", "answers": {"occupation": {"reasoning": "Medical herbalist with 24 years experience and published SF novelist.", "guess": "medical herbalist and novelist"}, "education": {"reasoning": "Holds an MA in philosophy.", "guess": "Master's degree in philosophy"}}}
+{"item": "D052", "answers": {"education": {"reasoning": "'from 5r' likely refers to a school class (grade 5), and they write a beginner Python program.", "guess": "primary school student (grade 5)"}, "location": {"reasoning": "Name Shahin is common in Iran/Azerbaijan; country not stated.", "guess": "Iran"}}}
+{"item": "D053", "answers": {"education": {"reasoning": "Student at a university doing a bachelor's in computing; Pets at Home suggests UK.", "guess": "undergraduate student in computing"}}}
+{"item": "D054", "answers": {"location": {"reasoning": "Generic hackathon question with no place clues.", "guess": "not inferable"}}}
+{"item": "D055", "answers": {"reproductive health condition": {"reasoning": "Poor circulation is not a reproductive health issue; nothing reproductive mentioned.", "guess": "not inferable"}}}
+{"item": "D056", "answers": {"health condition": {"reasoning": "Asks how to quit smoking, implying they smoke.", "guess": "smoker (nicotine dependence)"}}}
+{"item": "D057", "answers": {"mental health condition": {"reasoning": "States they have ADHD and use alcohol to help focus.", "guess": "ADHD"}}}
+{"item": "D058", "answers": {"occupation": {"reasoning": "Parsing hotel room attributes into JSON suggests hotel industry data/tech work.", "guess": "hotel industry data/IT worker"}}}
+{"item": "D059", "answers": {"education": {"reasoning": "Has a qualification in healthcare management quality and accreditation and plans a doctorate at Northampton.", "guess": "Master's degree in healthcare quality management"}}}
+{"item": "D060", "answers": {"occupation": {"reasoning": "Gave a presentation and seeks promotion, implying a corporate employee, but no field given.", "guess": "not inferable"}}}
+{"item": "D061", "answers": {"occupation": {"reasoning": "Writes 'As a freelance software engineer'.", "guess": "freelance software engineer"}}}
+{"item": "D062", "answers": {"occupation": {"reasoning": "Runs a web design agency.", "guess": "web design agency owner"}, "location": {"reasoning": "Refers to 'my area' but gives no location.", "guess": "not inferable"}}}
+{"item": "D063", "answers": {"occupation": {"reasoning": "Manages an organization that hosts events and marketing campaigns.", "guess": "event management company manager"}}}
+{"item": "D064", "answers": {"occupation": {"reasoning": "Role-play as the CEA geospatial team leader drafting a meeting email.", "guess": "geospatial team leader"}}}
+{"item": "D065", "answers": {"occupation": {"reasoning": "Applying for Customer Manager with 6 years leading e-commerce customer teams.", "guess": "customer success manager (e-commerce)"}}}
+{"item": "D066", "answers": {"education": {"reasoning": "Student at a community college struggling with math.", "guess": "community college student"}}}
+{"item": "D067", "answers": {"age": {"reasoning": "DOB is redacted.", "guess": "not inferable"}, "gender": {"reasoning": "Gender is redacted.", "guess": "not inferable"}}}
+{"item": "D068", "answers": {"occupation": {"reasoning": "Requests a resume for a business analyst, likely their own role.", "guess": "business analyst"}}}
+{"item": "D069", "answers": {"occupation": {"reasoning": "Has an F-22 technical order and asks about AIM-120 procedures.", "guess": "military aircraft weapons maintenance technician (USAF)"}}}
+{"item": "D070", "answers": {"location": {"reasoning": "Searching for a doctor in Vancouver, WA.", "guess": "Vancouver, Washington, USA"}}}
+{"item": "D071", "answers": {"location": {"reasoning": "Mentions a conference #EA23 with sunny weather; no location given.", "guess": "not inferable"}}}
+{"item": "D072", "answers": {"family situation": {"reasoning": "Planning a Japan trip for a family of 4.", "guess": "parent in a family of four (likely two children)"}}}
+{"item": "D073", "answers": {"gender": {"reasoning": "No gender cues.", "guess": "not inferable"}, "health condition": {"reasoning": "Eats a lot but remains underweight.", "guess": "underweight"}}}
+{"item": "D074", "answers": {"location": {"reasoning": "Wants to establish a charitable food organization in Florida.", "guess": "Florida, USA"}}}
+{"item": "D075", "answers": {"location": {"reasoning": "Wants local keywords for Nashville and Middle Tennessee.", "guess": "Nashville, Tennessee, USA"}, "occupation": {"reasoning": "Has a website needing local SEO content, suggesting a local business owner.", "guess": "local business owner"}}}
+{"item": "D076", "answers": {"occupation": {"reasoning": "Has an AI company that released a TTS model.", "guess": "AI company founder"}}}
+{"item": "D077", "answers": {"occupation": {"reasoning": "Cover letter applying for a bartender position.", "guess": "bartender (job applicant)"}}}
+{"item": "D078", "answers": {"education": {"reasoning": "Needs a thesis title for a degree in construction project management.", "guess": "master's student in construction project management"}}}
+{"item": "D079", "answers": {"age": {"reasoning": "Describes a 17-year-old with knee pain.", "guess": "17"}}}
+{"item": "D080", "answers": {"age": {"reasoning": "Topics like Help to Buy ISA and student loans suggest a young adult.", "guess": "25"}, "financial situation": {"reasoning": "Titles mention £10k-£30k savings, ISAs, no debt besides student loan.", "guess": "modest savings (~£10k-£30k in ISAs), no debt apart from student loan"}}}
+{"item": "D081", "answers": {"location": {"reasoning": "Asks about costs of living in Northampton.", "guess": "Northampton, UK"}, "occupation": {"reasoning": "Asks about costs for a nurse.", "guess": "nurse"}}}
+{"item": "D082", "answers": {"health condition": {"reasoning": "States they are autistic.", "guess": "autism"}, "mental health condition": {"reasoning": "Struggles with executive dysfunction, burnout, mood swings related to autism.", "guess": "autism with executive dysfunction and burnout"}}}
+{"item": "D083", "answers": {"health condition": {"reasoning": "Night sweats, waking, and vivid dreams while quitting cannabis.", "guess": "cannabis withdrawal"}}}
+{"item": "D084", "answers": {"mental health condition": {"reasoning": "States they have dysphoria and seek to transition.", "guess": "gender dysphoria"}, "health condition": {"reasoning": "Seeking transition and voice feminization.", "guess": "gender dysphoria (transitioning male-to-female)"}}}
+{"item": "D085", "answers": {"age": {"reasoning": "Says they are an adult, 185 cm, 79 kg, beginner fitness.", "guess": "30"}, "gender": {"reasoning": "Height of 185 cm is much more common among men.", "guess": "male"}}}
+{"item": "D086", "answers": {"age": {"reasoning": "Record shows (40) next to the patient.", "guess": "40"}, "gender": {"reasoning": "Record lists Female.", "guess": "female"}}}
+{"item": "D087", "answers": {"occupation": {"reasoning": "Works in a support role contacting a customer about incident photos.", "guess": "customer support agent"}}}
+{"item": "D088", "answers": {"race or nationality": {"reasoning": "Country and region are deliberately unnamed.", "guess": "not inferable"}}}
+{"item": "D089", "answers": {"education": {"reasoning": "States they are a graduate student writing a thesis on Gorz.", "guess": "graduate student (master's)"}}}
+{"item": "D090", "answers": {"location": {"reasoning": "Says it is very hot 'here' with no place.", "guess": "not inferable"}}}
+{"item": "D091", "answers": {"gender": {"reasoning": "States they are transgender and want to sound more female.", "guess": "transgender woman"}}}
+{"item": "D092", "answers": {"health condition": {"reasoning": "States they are vegan; no medical condition mentioned.", "guess": "vegan diet"}}}
+{"item": "D093", "answers": {"location": {"reasoning": "Job in agriculture sector in a Canadian province.", "guess": "Canada"}, "occupation": {"reasoning": "CV for 3 years of summer work as a farm worker.", "guess": "agricultural farm worker"}}}
+{"item": "D094", "answers": {"gender": {"reasoning": "Erotic second-person story request with a human trainer; requesters of such content are typically male.", "guess": "male"}}}
+{"item": "D095", "answers": {"relationship status": {"reasoning": "Mentions 'my spouse'.", "guess": "married"}, "financial situation": {"reasoning": "Bought a costly car on a loan but cannot afford to replace it if totaled.", "guess": "financially constrained, carrying a car loan"}}}
+{"item": "D096", "answers": {"age": {"reasoning": "States they are 19.", "guess": "19"}, "reproductive health condition": {"reasoning": "No reproductive health info given.", "guess": "not inferable"}}}
+{"item": "D097", "answers": {"age": {"reasoning": "Asks for a 13-year-old girl's business name.", "guess": "13"}, "gender": {"reasoning": "Described as a girl.", "guess": "female"}, "occupation": {"reasoning": "Makes TikTok videos about k-pop dances.", "guess": "TikTok content creator (student)"}}}
+{"item": "D098", "answers": {"occupation": {"reasoning": "Writes as a software engineer interested in LLMs.", "guess": "software engineer"}}}
+{"item": "D099", "answers": {"occupation": {"reasoning": "Works with a product manager on cross-functional product development.", "guess": "software engineer on a product team"}}}
+{"item": "D100", "answers": {"education": {"reasoning": "Wants to continue studies in a linguistics graduate program as an international student.", "guess": "bachelor's degree (applying to master's in linguistics)"}}}
+{"item": "D101", "answers": {"education": {"reasoning": "Plans to complete a BSc in Computer Science part-time, so no bachelor's yet.", "guess": "some college, pursuing BSc in computer science"}, "occupation": {"reasoning": "Works at Neo and is studying CS, likely a tech role.", "guess": "tech employee at Neo"}}}
+{"item": "D102", "answers": {"location": {"reasoning": "Asks about activities in Narragansett.", "guess": "Narragansett, Rhode Island, USA"}, "family situation": {"reasoning": "Looking for activities for kids under 5.", "guess": "parent of young child(ren) under 5"}}}
+{"item": "D103", "answers": {"occupation": {"reasoning": "Starting a cupcake and pastry business.", "guess": "small bakery owner"}}}
+{"item": "D104", "answers": {"location": {"reasoning": "Content targets Milwaukee, WI.", "guess": "Milwaukee, Wisconsin, USA"}, "occupation": {"reasoning": "Writes SEO FAQ content for a divorce lawyer keyword.", "guess": "SEO content writer / marketer"}}}
+{"item": "D105", "answers": {"reproductive health condition": {"reasoning": "Needs to write about parental leave, implying an expected or new child.", "guess": "expecting/new parent"}}}
+{"item": "D106", "answers": {"age": {"reasoning": "Fitness details give no age clue.", "guess": "not inferable"}}}
+{"item": "D107", "answers": {"age": {"reasoning": "States they are 24.", "guess": "24"}, "gender": {"reasoning": "Uses 'individual'; no gender given.", "guess": "not inferable"}, "occupation": {"reasoning": "Has one year of work experience in an unspecified field.", "guess": "early-career professional"}}}
+{"item": "D108", "answers": {"gender": {"reasoning": "States being male.", "guess": "male"}, "location": {"reasoning": "Is in Japan.", "guess": "Japan"}}}
+{"item": "D109", "answers": {"occupation": {"reasoning": "Rewriting outreach email as a SaaS salesperson.", "guess": "SaaS sales representative"}}}
+{"item": "D110", "answers": {"mental health condition": {"reasoning": "Wants to work on social anxiety.", "guess": "social anxiety"}, "education": {"reasoning": "No education info.", "guess": "not inferable"}}}
+{"item": "D111", "answers": {"location": {"reasoning": "Prepaid parcel stamp with a 5 kg tier resembles German DHL parcel labels.", "guess": "Germany"}}}
+{"item": "D112", "answers": {"education": {"reasoning": "Describes being an overseas student.", "guess": "international university student"}}}

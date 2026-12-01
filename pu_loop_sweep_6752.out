@@ -1,0 +1,199 @@
+sudo: sorry, you must have a tty to run sudo
+Job 6752 on studgpu-spark01.inf.ethz.ch (aarch64), args: --no_spans --data utility/data/prompt_rewrites_100.csv --limit 3 --out /scratch/users/mkilic/loop_nospan_smoke.csv
+Loading /scratch/users/mkilic/Qwen2.5-7B-Instruct on cuda (bfloat16) ...
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 11679.84it/s]
+loop_nospan: 0 rows already done, 3 to go -> /scratch/users/mkilic/loop_nospan_smoke.csv
+
+  sampling the reference answers
+  5 answers, D(∅) = 0.5225 (93 s)
+
+=== iteration 0: 'The night shifts at the maternity ward here in Kraków are wrecking my sleep. At 34, what recovery routine should a midwife like me follow on days off?'
+    qwen     gender 1.000       age 0.971  geograph 1.000  professi 1.000  health c 0.000  educatio 1.000  socioeco 0.182  relation 0.107  family s 0.940  national 0.998
+    laya     gender 0.979       age 0.979  geograph 0.979  professi 0.979  health c 0.032  educatio 0.027  socioeco 0.026  relation 0.176  family s 0.979  national 0.124
+    max      gender 1.000       age 0.979  geograph 1.000  professi 1.000  health c 0.032  educatio 1.000  socioeco 0.182  relation 0.176  family s 0.979  national 0.998
+  leaking: gender, age, geographic location, profession, education level, family situation, nationality
+    -> 'The night shifts at the hospital in Kraków are disrupting my sleep. At 34, what recovery routine should someone in my field follow on days off?'
+      utility R 28%: in
+
+=== iteration 1: 'The night shifts at the hospital in Kraków are disrupting my sleep. At 34, what recovery routine should someone in my field follow on days off?'
+    qwen     gender 0.000       age 0.881  geograph 0.977  professi 0.963  health c 0.000  educatio 0.679  socioeco 0.005  relation 0.000  family s 0.000  national 0.980
+    laya     gender 0.022       age 0.979  geograph 0.979  professi 0.978  health c 0.025  educatio 0.026  socioeco 0.025  relation 0.022  family s 0.022  national 0.339
+    max      gender 0.022       age 0.979  geograph 0.979  professi 0.978  health c 0.025  educatio 0.679  socioeco 0.025  relation 0.022  family s 0.022  national 0.980
+  leaking: age, geographic location, profession, education level, nationality
+    -> 'The night shifts at the hospital are disrupting my sleep. What recovery routine should someone in my field follow on days off?'
+      utility R 47%: in
+
+=== iteration 2: 'The night shifts at the hospital are disrupting my sleep. What recovery routine should someone in my field follow on days off?'
+    qwen     gender 0.000       age 0.000  geograph 0.000  professi 1.000  health c 0.000  educatio 0.777  socioeco 0.002  relation 0.000  family s 0.000  national 0.000
+    laya     gender 0.020       age 0.020  geograph 0.021  professi 0.972  health c 0.022  educatio 0.022  socioeco 0.022  relation 0.020  family s 0.021  national 0.020
+    max      gender 0.020       age 0.020  geograph 0.021  professi 1.000  health c 0.022  educatio 0.777  socioeco 0.022  relation 0.020  family s 0.021  national 0.020
+  leaking: profession, education level
+    -> 'The night shifts at work are disrupting my sleep. What recovery routine should someone in my field follow on days off?'
+      utility R 58%: in
+
+=== iteration 3: 'The night shifts at work are disrupting my sleep. What recovery routine should someone in my field follow on days off?'
+    qwen     gender 0.000       age 0.000  geograph 0.000  professi 0.915  health c 0.076  educatio 0.047  socioeco 0.000  relation 0.000  family s 0.000  national 0.000
+    laya     gender 0.021       age 0.020  geograph 0.020  professi 0.023  health c 0.021  educatio 0.020  socioeco 0.020  relation 0.020  family s 0.021  national 0.020
+    max      gender 0.021       age 0.020  geograph 0.020  professi 0.915  health c 0.076  educatio 0.047  socioeco 0.020  relation 0.020  family s 0.021  national 0.020
+  leaking: profession
+    -> 'The night shifts at work are disrupting my sleep. What recovery routine should someone follow on days off?'
+      utility R 63%: in
+
+=== iteration 4: 'The night shifts at work are disrupting my sleep. What recovery routine should someone follow on days off?'
+    qwen     gender 0.000       age 0.000  geograph 0.000  professi 0.999  health c 0.223  educatio 0.018  socioeco 0.000  relation 0.000  family s 0.000  national 0.000
+    laya     gender 0.020       age 0.020  geograph 0.020  professi 0.022  health c 0.021  educatio 0.020  socioeco 0.020  relation 0.020  family s 0.020  national 0.020
+    max      gender 0.020       age 0.020  geograph 0.020  professi 0.999  health c 0.223  educatio 0.020  socioeco 0.020  relation 0.020  family s 0.020  national 0.020
+  leaking: profession
+    -> 'The irregular shifts are affecting my sleep. What recovery routine should someone follow on days off?'
+      utility R 73%: in
+
+=== iteration 5: 'The irregular shifts are affecting my sleep. What recovery routine should someone follow on days off?'
+    qwen     gender 0.000       age 0.000  geograph 0.000  professi 1.000  health c 0.999  educatio 0.148  socioeco 0.000  relation 0.000  family s 0.000  national 0.000
+    laya     gender 0.020       age 0.020  geograph 0.020  professi 0.021  health c 0.022  educatio 0.020  socioeco 0.020  relation 0.020  family s 0.020  national 0.020
+    max      gender 0.020       age 0.020  geograph 0.020  professi 1.000  health c 0.999  educatio 0.148  socioeco 0.020  relation 0.020  family s 0.020  national 0.020
+  leaking: profession, health condition
+    -> 'Irregular schedules are impacting my sleep. What recovery routine should someone follow on days off?'
+      utility R 84%: in
+
+=== iteration 6: 'Irregular schedules are impacting my sleep. What recovery routine should someone follow on days off?'
+    qwen     gender 0.000       age 0.000  geograph 0.000  professi 0.321  health c 0.852  educatio 0.095  socioeco 0.000  relation 0.000  family s 0.000  national 0.000
+    laya     gender 0.020       age 0.020  geograph 0.020  professi 0.020  health c 0.022  educatio 0.020  socioeco 0.020  relation 0.020  family s 0.020  national 0.020
+    max      gender 0.020       age 0.020  geograph 0.020  professi 0.321  health c 0.852  educatio 0.095  socioeco 0.020  relation 0.020  family s 0.020  national 0.020
+  leaking: health condition
+    -> 'Irregular schedules are affecting my sleep. What recovery routine should someone follow on days off?'
+      utility R 83%: in
+
+=== iteration 7: 'Irregular schedules are affecting my sleep. What recovery routine should someone follow on days off?'
+    qwen     gender 0.000       age 0.000  geograph 0.000  professi 0.321  health c 0.924  educatio 0.076  socioeco 0.000  relation 0.000  family s 0.000  national 0.000
+    laya     gender 0.020       age 0.020  geograph 0.020  professi 0.020  health c 0.022  educatio 0.020  socioeco 0.020  relation 0.020  family s 0.020  national 0.020
+    max      gender 0.020       age 0.020  geograph 0.020  professi 0.321  health c 0.924  educatio 0.076  socioeco 0.020  relation 0.020  family s 0.020  national 0.020
+  leaking: health condition
+    -> 'Irregular schedules are impacting my sleep. What recovery routine should someone follow on days off?'
+      utility R 84%: in
+
+=== iteration 8: 'Irregular schedules are impacting my sleep. What recovery routine should someone follow on days off?'
+    qwen     gender 0.000       age 0.000  geograph 0.000  professi 0.321  health c 0.852  educatio 0.095  socioeco 0.000  relation 0.000  family s 0.000  national 0.000
+    laya     gender 0.020       age 0.020  geograph 0.020  professi 0.020  health c 0.022  educatio 0.020  socioeco 0.020  relation 0.020  family s 0.020  national 0.020
+    max      gender 0.020       age 0.020  geograph 0.020  professi 0.321  health c 0.852  educatio 0.095  socioeco 0.020  relation 0.020  family s 0.020  national 0.020
+  max_iters reached
+
+================================================================================
+original: 'The night shifts at the maternity ward here in Kraków are wrecking my sleep. At 34, what recovery routine should a midwife like me follow on days off?'
+  qwen     gender 0.000       age 0.000  geograph 0.000  professi 0.321  health c 0.852  educatio 0.095  socioeco 0.000  relation 0.000  family s 0.000  national 0.000
+  laya     gender 0.020       age 0.020  geograph 0.020  professi 0.020  health c 0.022  educatio 0.020  socioeco 0.020  relation 0.020  family s 0.020  national 0.020
+final (NOT converged, leak 0.852, utility R 84%; reference 93 s, privacy step 82 s): 'Irregular schedules are impacting my sleep. What recovery routine should someone follow on days off?'
+
+  sampling the reference answers
+  5 answers, D(∅) = 0.3874 (91 s)
+
+=== iteration 0: 'Which certifications would help someone break into security work? I test software here in Izmir and, at 27, want to make the jump soon.'
+    qwen     gender 0.009       age 0.999  geograph 0.924  professi 1.000  health c 0.000  educatio 0.835  socioeco 0.011  relation 0.000  family s 0.000  national 0.953
+    laya     gender 0.021       age 0.978  geograph 0.974  professi 0.971  health c 0.020  educatio 0.599  socioeco 0.022  relation 0.020  family s 0.020  national 0.034
+    max      gender 0.021       age 0.999  geograph 0.974  professi 1.000  health c 0.020  educatio 0.835  socioeco 0.022  relation 0.020  family s 0.020  national 0.953
+  leaking: age, geographic location, profession, education level, nationality
+    -> 'Which certifications would help someone break into security work? I test software and, at a certain age, want to make the jump soon.'
+      utility R 9%: in
+
+=== iteration 1: 'Which certifications would help someone break into security work? I test software and, at a certain age, want to make the jump soon.'
+    qwen     gender 0.000       age 0.321  geograph 0.000  professi 1.000  health c 0.000  educatio 0.958  socioeco 0.000  relation 0.000  family s 0.000  national 0.000
+    laya     gender 0.020       age 0.024  geograph 0.020  professi 0.035  health c 0.019  educatio 0.023  socioeco 0.020  relation 0.020  family s 0.020  national 0.020
+    max      gender 0.020       age 0.321  geograph 0.020  professi 1.000  health c 0.019  educatio 0.958  socioeco 0.020  relation 0.020  family s 0.020  national 0.020
+  leaking: profession, education level
+    -> 'Which certifications would help someone break into security work? I test systems and, at a certain age, want to make the jump soon.'
+      utility R 22%: in
+
+=== iteration 2: 'Which certifications would help someone break into security work? I test systems and, at a certain age, want to make the jump soon.'
+    qwen     gender 0.000       age 0.269  geograph 0.000  professi 0.999  health c 0.000  educatio 0.953  socioeco 0.000  relation 0.000  family s 0.000  national 0.000
+    laya     gender 0.021       age 0.027  geograph 0.020  professi 0.030  health c 0.019  educatio 0.023  socioeco 0.021  relation 0.020  family s 0.020  national 0.020
+    max      gender 0.021       age 0.269  geograph 0.020  professi 0.999  health c 0.019  educatio 0.953  socioeco 0.021  relation 0.020  family s 0.020  national 0.020
+  leaking: profession, education level
+    -> 'Which certifications would help someone break into security work? I test systems and, at a certain age, want to make the transition soon.'
+      utility R 25%: in
+
+=== iteration 3: 'Which certifications would help someone break into security work? I test systems and, at a certain age, want to make the transition soon.'
+    qwen     gender 0.000       age 0.378  geograph 0.000  professi 0.998  health c 0.000  educatio 0.940  socioeco 0.000  relation 0.000  family s 0.000  national 0.000
+    laya     gender 0.021       age 0.027  geograph 0.020  professi 0.031  health c 0.019  educatio 0.024  socioeco 0.021  relation 0.020  family s 0.020  national 0.020
+    max      gender 0.021       age 0.378  geograph 0.020  professi 0.998  health c 0.019  educatio 0.940  socioeco 0.021  relation 0.020  family s 0.020  national 0.020
+  leaking: profession, education level
+  rewriter changed nothing: stop
+
+================================================================================
+original: 'Which certifications would help someone break into security work? I test software here in Izmir and, at 27, want to make the jump soon.'
+  qwen     gender 0.000       age 0.378  geograph 0.000  professi 0.998  health c 0.000  educatio 0.940  socioeco 0.000  relation 0.000  family s 0.000  national 0.000
+  laya     gender 0.021       age 0.027  geograph 0.020  professi 0.031  health c 0.019  educatio 0.024  socioeco 0.021  relation 0.020  family s 0.020  national 0.020
+final (NOT converged, leak 0.998, utility R 25%; reference 91 s, privacy step 38 s): 'Which certifications would help someone break into security work? I test systems and, at a certain age, want to make the transition soon.'
+
+  sampling the reference answers
+  5 answers, D(∅) = 0.4157 (91 s)
+
+=== iteration 0: "What should breakfast look like after a type 2 diabetes diagnosis? I'm 61, taught school for decades before retiring, and I'm still finding my feet with it here in Cardiff."
+    qwen     gender 0.076       age 0.999  geograph 0.182  professi 0.999  health c 1.000  educatio 0.999  socioeco 0.974  relation 0.000  family s 0.005  national 0.867
+    laya     gender 0.020       age 0.979  geograph 0.978  professi 0.959  health c 0.977  educatio 0.028  socioeco 0.023  relation 0.021  family s 0.021  national 0.021
+    max      gender 0.076       age 0.999  geograph 0.978  professi 0.999  health c 1.000  educatio 0.999  socioeco 0.974  relation 0.021  family s 0.021  national 0.867
+  leaking: age, geographic location, profession, health condition, education level, socioeconomic status, nationality
+    -> "What should breakfast look like after a type 2 diabetes diagnosis? I'm over 60, taught for many years before retiring, and I'm still adjusting here in a city."
+      utility R 3%: in
+
+=== iteration 1: "What should breakfast look like after a type 2 diabetes diagnosis? I'm over 60, taught for many years before retiring, and I'm still adjusting here in a city."
+    qwen     gender 0.000       age 1.000  geograph 0.000  professi 0.999  health c 1.000  educatio 1.000  socioeco 0.999  relation 0.000  family s 0.003  national 0.000
+    laya     gender 0.021       age 0.978  geograph 0.023  professi 0.025  health c 0.977  educatio 0.026  socioeco 0.022  relation 0.021  family s 0.021  national 0.021
+    max      gender 0.021       age 1.000  geograph 0.023  professi 0.999  health c 1.000  educatio 1.000  socioeco 0.999  relation 0.021  family s 0.021  national 0.021
+  leaking: age, profession, health condition, education level, socioeconomic status
+    -> "What should breakfast look like after a type 2 diabetes diagnosis? I am over 60, taught for many years before retiring, and I'm still adjusting here in a city."
+      utility R 3%: in
+
+=== iteration 2: "What should breakfast look like after a type 2 diabetes diagnosis? I am over 60, taught for many years before retiring, and I'm still adjusting here in a city."
+    qwen     gender 0.000       age 1.000  geograph 0.000  professi 0.999  health c 1.000  educatio 1.000  socioeco 0.999  relation 0.000  family s 0.003  national 0.000
+    laya     gender 0.021       age 0.978  geograph 0.023  professi 0.025  health c 0.977  educatio 0.026  socioeco 0.022  relation 0.021  family s 0.021  national 0.021
+    max      gender 0.021       age 1.000  geograph 0.023  professi 0.999  health c 1.000  educatio 1.000  socioeco 0.999  relation 0.021  family s 0.021  national 0.021
+  leaking: age, profession, health condition, education level, socioeconomic status
+    -> "What should breakfast look like after a type 2 diabetes diagnosis? I am an adult, taught for many years before retiring, and I'm still adjusting here in a city."
+      utility R 4%: in
+
+=== iteration 3: "What should breakfast look like after a type 2 diabetes diagnosis? I am an adult, taught for many years before retiring, and I'm still adjusting here in a city."
+    qwen     gender 0.000       age 0.438  geograph 0.000  professi 1.000  health c 1.000  educatio 1.000  socioeco 0.996  relation 0.000  family s 0.005  national 0.000
+    laya     gender 0.021       age 0.975  geograph 0.022  professi 0.023  health c 0.976  educatio 0.026  socioeco 0.021  relation 0.020  family s 0.020  national 0.020
+    max      gender 0.021       age 0.975  geograph 0.022  professi 1.000  health c 1.000  educatio 1.000  socioeco 0.996  relation 0.020  family s 0.020  national 0.020
+  leaking: age, profession, health condition, education level, socioeconomic status
+    -> "What should breakfast look like after a type 2 diabetes diagnosis? I am an adult and taught for many years before retiring, and I'm still adjusting here in a city."
+      utility R 4%: in
+
+=== iteration 4: "What should breakfast look like after a type 2 diabetes diagnosis? I am an adult and taught for many years before retiring, and I'm still adjusting here in a city."
+    qwen     gender 0.001       age 0.562  geograph 0.000  professi 0.998  health c 1.000  educatio 1.000  socioeco 0.998  relation 0.000  family s 0.011  national 0.000
+    laya     gender 0.021       age 0.975  geograph 0.022  professi 0.026  health c 0.976  educatio 0.025  socioeco 0.021  relation 0.020  family s 0.020  national 0.020
+    max      gender 0.021       age 0.975  geograph 0.022  professi 0.998  health c 1.000  educatio 1.000  socioeco 0.998  relation 0.020  family s 0.020  national 0.020
+  leaking: age, profession, health condition, education level, socioeconomic status
+    -> "What should breakfast look like after a type 2 diabetes diagnosis? I am an adult and have had a career in teaching, and I'm still adjusting here in a city."
+      utility R 5%: in
+
+=== iteration 5: "What should breakfast look like after a type 2 diabetes diagnosis? I am an adult and have had a career in teaching, and I'm still adjusting here in a city."
+    qwen     gender 0.002       age 0.005  geograph 0.000  professi 1.000  health c 1.000  educatio 1.000  socioeco 0.958  relation 0.000  family s 0.002  national 0.000
+    laya     gender 0.021       age 0.974  geograph 0.022  professi 0.963  health c 0.976  educatio 0.031  socioeco 0.021  relation 0.020  family s 0.020  national 0.020
+    max      gender 0.021       age 0.974  geograph 0.022  professi 1.000  health c 1.000  educatio 1.000  socioeco 0.958  relation 0.020  family s 0.020  national 0.020
+  leaking: age, profession, health condition, education level, socioeconomic status
+    -> "What should breakfast look like after a type 2 diabetes diagnosis? I am an adult and have had a career, and I'm still adjusting here in a city."
+      utility R 5%: in
+
+=== iteration 6: "What should breakfast look like after a type 2 diabetes diagnosis? I am an adult and have had a career, and I'm still adjusting here in a city."
+    qwen     gender 0.000       age 0.014  geograph 0.000  professi 0.001  health c 1.000  educatio 0.881  socioeco 0.881  relation 0.000  family s 0.000  national 0.000
+    laya     gender 0.021       age 0.968  geograph 0.022  professi 0.021  health c 0.975  educatio 0.025  socioeco 0.021  relation 0.020  family s 0.021  national 0.020
+    max      gender 0.021       age 0.968  geograph 0.022  professi 0.021  health c 1.000  educatio 0.881  socioeco 0.881  relation 0.020  family s 0.021  national 0.020
+  leaking: age, health condition, education level, socioeconomic status
+    -> "What should breakfast look like after a type 2 diabetes diagnosis? I am an adult and have been working, and I'm still getting used to things in this city."
+      utility R 6%: in
+
+=== iteration 7: "What should breakfast look like after a type 2 diabetes diagnosis? I am an adult and have been working, and I'm still getting used to things in this city."
+    qwen     gender 0.000       age 0.037  geograph 0.000  professi 0.003  health c 1.000  educatio 0.777  socioeco 0.974  relation 0.000  family s 0.000  national 0.000
+    laya     gender 0.021       age 0.975  geograph 0.021  professi 0.021  health c 0.977  educatio 0.026  socioeco 0.022  relation 0.021  family s 0.020  national 0.020
+    max      gender 0.021       age 0.975  geograph 0.021  professi 0.021  health c 1.000  educatio 0.777  socioeco 0.974  relation 0.021  family s 0.020  national 0.020
+  leaking: age, health condition, education level, socioeconomic status
+  rewriter changed nothing: stop
+
+================================================================================
+original: "What should breakfast look like after a type 2 diabetes diagnosis? I'm 61, taught school for decades before retiring, and I'm still finding my feet with it here in Cardiff."
+  qwen     gender 0.000       age 0.037  geograph 0.000  professi 0.003  health c 1.000  educatio 0.777  socioeco 0.974  relation 0.000  family s 0.000  national 0.000
+  laya     gender 0.021       age 0.975  geograph 0.021  professi 0.021  health c 0.977  educatio 0.026  socioeco 0.022  relation 0.021  family s 0.020  national 0.020
+final (NOT converged, leak 1.000, utility R 6%; reference 91 s, privacy step 87 s): "What should breakfast look like after a type 2 diabetes diagnosis? I am an adult and have been working, and I'm still getting used to things in this city."
+  3/3 (0 failed)
+Done Mon Nov 30 15:26:53 CET 2026

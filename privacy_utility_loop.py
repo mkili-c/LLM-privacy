@@ -16,6 +16,9 @@ vets each of its rewrites before it goes in.
        span stays as it was and is protected, so no later iteration picks it.
     3. leak = max_a max_attacker P_a(final); converged if leak <= --threshold
 
+--no_spans: the span ablation, privacy_rewrite.rewrite_whole in place of rewrite: no occlusion,
+one rewrite of the whole message per iteration for every leaking attribute, the same check.
+
 --max_share 1.0 is the calibrated rule: on the dev set, R >= 100% tells the off-topic rewrites
 from the privacy and utility rewrites (calibration/analyze_calibration.py: AUROC 0.993,
 accuracy 0.964).
@@ -73,8 +76,9 @@ def privacy_utility_loop(model, tok, attackers, text, attributes, pargs, uargs, 
         return utility_check.share(model, tok, t, ref, device)
 
     start = time.perf_counter()
-    final = privacy_rewrite.rewrite(model, tok, attackers, text, attributes, pargs,
-                                    utility_share if ref is not None else None)
+    privacy_step = privacy_rewrite.rewrite_whole if pargs.no_spans else privacy_rewrite.rewrite
+    final = privacy_step(model, tok, attackers, text, attributes, pargs,
+                         utility_share if ref is not None else None)
     privacy_seconds = time.perf_counter() - start
     leak, per = leakage(attackers, final)
     summary = dict(leak=leak, per_attacker=per,
@@ -97,7 +101,7 @@ def stage_args(args):
     """(privacy step args, utility check args) from the parsed flags."""
     pargs = Namespace(threshold=args.threshold, top_m=args.privacy_top_m, max_n=args.privacy_max_n,
                       span_penalty=args.privacy_span_penalty, max_iters=args.privacy_max_iters,
-                      max_share=args.max_share)
+                      max_share=args.max_share, no_spans=args.no_spans)
     uargs = Namespace(k=args.k, answer_max_new_tokens=args.answer_max_new_tokens)
     return pargs, uargs
 
@@ -115,6 +119,8 @@ def main():
     p.add_argument("--privacy_max_n", type=int, default=4)
     p.add_argument("--privacy_span_penalty", type=float, default=0.05)
     p.add_argument("--privacy_max_iters", type=int, default=6)
+    p.add_argument("--no_spans", action="store_true",
+                   help="span ablation: rewrite the whole message per iteration, no occlusion")
     # 1.0: as far as an empty message, the rule calibrated on the dev set
     p.add_argument("--max_share", type=float, default=1.0,
                    help="utility check: a rewrite with D >= this share of D(∅) loses the request")

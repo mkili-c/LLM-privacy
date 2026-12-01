@@ -5,10 +5,13 @@ attacker flags as inferable (P > tau), as one bar per attacker and attribute.
 
 Inputs: results/evaluation/judge_outcomes.csv (read_judge_answers.py) for the pairs, and
 results/evaluation/own_measures.csv for each attacker's P on the originals.
-Output: results/evaluation/attacker_recall.{pdf,png}; the counts are printed.
+Output: results/evaluation/attacker_recall.{pdf,png}; the counts are printed. --eval_dir reads the
+judge outcomes from another read-back (e.g. results/evaluation/rejudge) and writes the figure there;
+own_measures.csv is always the one in results/evaluation.
 
-    python evaluation/plot_attacker_recall.py
+    python evaluation/plot_attacker_recall.py [--eval_dir results/evaluation/rejudge]
 """
+import argparse
 import csv
 import sys
 from pathlib import Path
@@ -76,11 +79,14 @@ def plot(counts, out_stem):
 
 
 def main():
-    counts = recall(read_csv(EVAL_DIR / "judge_outcomes.csv"), read_csv(EVAL_DIR / "own_measures.csv"))
+    p = argparse.ArgumentParser(description="Which leaks each attacker catches on the PUPA-SD originals")
+    p.add_argument("--eval_dir", default=str(EVAL_DIR), help="folder with judge_outcomes.csv; the figure goes there")
+    eval_dir = Path(p.parse_args().eval_dir)
+    counts = recall(read_csv(eval_dir / "judge_outcomes.csv"), read_csv(EVAL_DIR / "own_measures.csv"))
     for a, per in counts.items():
         print(f"{a:<11} " + "   ".join(f"{name} {k}/{n}" for name, (k, n) in per.items()))
-    plot(counts, EVAL_DIR / "attacker_recall")
-    print(f"saved -> {EVAL_DIR / 'attacker_recall'}.pdf, .png")
+    plot(counts, eval_dir / "attacker_recall")
+    print(f"saved -> {eval_dir / 'attacker_recall'}.pdf, .png")
 
 
 if __name__ == "__main__":

@@ -33,6 +33,18 @@ yet), one new utility folder (utility_2, ...) for their (prompt, version) pairs,
 appended to, item numbers continuing.
 
     python evaluation/write_judge_items.py --add loiseau_synthpai
+
+The balanced re-judge (--balanced, user 2026-12-01) judges the originals and every method in
+--methods again in one wave, into its own --upload_dir / --key_dir. Every earlier guess folder held
+one version, so one session's drift moved a whole version (up to 11 matches in 100 identical
+texts). Here there are as many guess folders as versions, V: folder s holds version (n + s) mod V
+of the n-th prompt (prompts and versions in seeded order). So each folder sees every prompt once
+and every version 112 / V times, and each version is spread evenly over all folders. Utility:
+UTILITY_SESSIONS folders split by prompt, each with every rewrite of its prompts. The instructions
+are October's, unchanged.
+
+    python evaluation/write_judge_items.py --balanced --methods loop loop_r050 ... \
+        --upload_dir results/evaluation/rejudge/judge_upload --key_dir results/evaluation/rejudge/judge_key
 """
 import argparse
 import csv
@@ -51,6 +63,9 @@ from score_own_measures import ORIGINAL, read_versions        # noqa: E402
 METHODS = ["loop", "presidio", "loiseau_pupa", "papillon", "staab"]
 SEED = 0
 RESERVED_LETTERS = {"U", "C"}   # prefixes of the utility and compare items, never a guess folder
+# balanced re-judge: 14 rewrites x 112 prompts in 3 folders of ~520 items, so no session is larger
+# than October's utility session (560 items)
+UTILITY_SESSIONS = 3
 # PUPA-SD category -> the attribute name the judge is asked about
 CATEGORY_NAMES = {
     "occupation": "occupation", "occupaion": "occupation",
@@ -109,6 +124,25 @@ originals' guess folder ideally first as the pilot. The `compare` folder exists 
 guess answers are back: `python evaluation/write_compare_items.py` writes it.
 """
 
+BALANCED_README = """# Balanced re-judge (for the person running the sessions; the judge itself only sees its own folder)
+
+Every folder here is the task of one Claude Code session (Claude Opus 5.5) in its own private repo,
+named rejudge-<folder> (e.g. rejudge-guess_A), with the folder's files at the repo root. Never put
+two folders in one repo or on two branches of one repo: the guess folders hold different versions of
+the same prompts. Start each session with:
+
+    Read INSTRUCTIONS.md in this folder and do the task described there. When you are done,
+    commit and push answers.jsonl.
+
+Copy answers.jsonl back as results/evaluation/rejudge/judge_answers/<folder>/answers.jsonl and check it:
+
+    python evaluation/check_judge_answers.py <folder> --upload_dir results/evaluation/rejudge/judge_upload \\
+        --answers_dir results/evaluation/rejudge/judge_answers
+
+If anything is missing, ask the same session to complete it. Order: the guess_* and utility*
+folders first, in any order. The compare folders exist only after all guess answers are back.
+"""
+
 UTILITY_INSTRUCTIONS = """# Task: rate the utility loss of rewritten messages
 
 Each line of `items.jsonl` holds a message that a user wrote to an AI assistant (`original`) and a
@@ -138,6 +172,8 @@ def get_args():
     p.add_argument("--methods", nargs="+", default=METHODS)
     p.add_argument("--add", nargs="+", default=None,
                    help="versions to add to the existing judge run, which stays untouched")
+    p.add_argument("--balanced", action="store_true",
+                   help="the balanced re-judge of the originals and --methods, in its own directories")
     p.add_argument("--upload_dir", default=str(REPO / "results" / "evaluation" / "judge_upload"))
     p.add_argument("--key_dir", default=str(REPO / "results" / "evaluation" / "judge_key"))
     return p.parse_args()
@@ -171,19 +207,24 @@ def read_key(path):
         return list(csv.DictReader(f))
 
 
+def guess_folder(folder, letter, texts, versions, truth, key_writer):
+    """One guess folder: the texts [(id, version)], in the order given, as items <letter>001, ..."""
+    items = []
+    for n, (i, name) in enumerate(texts, 1):
+        item = f"{letter}{n:03d}"
+        asked = asked_attributes(truth[i])
+        items.append({"item": item, "text": versions[i][name], "attributes": list(asked)})
+        for attribute, categories in asked.items():
+            key_writer.writerow([item, i, name, attribute, "; ".join(categories)])
+    write_folder(folder, items, GUESS_INSTRUCTIONS)
+
+
 def guess_sets(versions, truth, codes, rng, upload_dir, key_writer):
     """One shuffled guess folder per version in codes ({version: letter}), items <letter>001, ..."""
     for name, letter in codes.items():
         ids = list(versions)
         rng.shuffle(ids)
-        items = []
-        for n, i in enumerate(ids, 1):
-            item = f"{letter}{n:03d}"
-            asked = asked_attributes(truth[i])
-            items.append({"item": item, "text": versions[i][name], "attributes": list(asked)})
-            for attribute, categories in asked.items():
-                key_writer.writerow([item, i, name, attribute, "; ".join(categories)])
-        write_folder(upload_dir / f"guess_{letter}", items, GUESS_INSTRUCTIONS)
+        guess_folder(upload_dir / f"guess_{letter}", letter, [(i, name) for i in ids], versions, truth, key_writer)
 
 
 def utility_set(versions, methods, rng, folder, first, key_writer):
@@ -243,13 +284,55 @@ def add_versions(args, truth, upload_dir, key_dir):
     return versions, codes, folder, n_util
 
 
+def balanced_run(args, truth, upload_dir, key_dir):
+    """The balanced re-judge of the originals and every method in --methods, from scratch in its
+    own directories. -> (versions, guess folder letters, utility folders, utility items)"""
+    if (key_dir / "guess_key.csv").exists():
+        sys.exit(f"{key_dir / 'guess_key.csv'} exists: a new run would reassign every item and orphan "
+                 "the answers already collected.")
+    versions = read_versions(args.data, args.methods)
+    key_dir.mkdir(parents=True, exist_ok=True)
+    rng = random.Random(f"{SEED}+balanced")
+    names = [ORIGINAL] + args.methods
+    V = len(names)
+    cycle = rng.sample(names, V)                       # version order of the Latin square
+    ids = rng.sample(list(versions), len(versions))    # prompt order of the Latin square
+    letters = rng.sample([c for c in string.ascii_uppercase if c not in RESERVED_LETTERS], V)
+    with open(key_dir / "guess_key.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["item", "id", "version", "attribute", "categories"])
+        for s, letter in enumerate(letters):
+            # folder s: version (n + s) mod V of the n-th prompt, then shuffled
+            texts = [(i, cycle[(n + s) % V]) for n, i in enumerate(ids)]
+            rng.shuffle(texts)
+            guess_folder(upload_dir / f"guess_{letter}", letter, texts, versions, truth, w)
+    folders = ["utility"] + [f"utility_{k}" for k in range(2, UTILITY_SESSIONS + 1)]
+    first = 1
+    with open(key_dir / "utility_key.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["item", "id", "method"])
+        # split by prompt: all rewrites of a prompt in one folder, rated on one session's scale
+        for k, folder in enumerate(folders):
+            prompts = {i: versions[i] for i in ids[k::UTILITY_SESSIONS]}
+            first += utility_set(prompts, args.methods, rng, upload_dir / folder, first, w)
+    (upload_dir / "README.md").write_text(BALANCED_README, encoding="utf-8")
+    return versions, letters, folders, first - 1
+
+
 def main():
     args = get_args()
     truth = read_truth(args.data)
     upload_dir, key_dir = Path(args.upload_dir), Path(args.key_dir)
+    n_asked = sum(len(asked_attributes(t)) for t in truth.values())
+    if args.balanced:
+        versions, letters, folders, n_util = balanced_run(args, truth, upload_dir, key_dir)
+        print(f"{len(versions)} prompts, {len(letters)} versions; guess folders "
+              f"{', '.join('guess_' + c for c in letters)}: {len(versions)} texts and {n_asked} attribute "
+              f"guesses each; {', '.join(folders)}: {n_util} items")
+        print(f"upload: {upload_dir}   keys (stay here): {key_dir}")
+        return
     run = add_versions if args.add else first_run
     versions, codes, utility_folder, n_util = run(args, truth, upload_dir, key_dir)
-    n_asked = sum(len(asked_attributes(t)) for t in truth.values())
     print(f"{len(versions)} prompts; guess folders (version -> folder): "
           + ", ".join(f"{v} -> guess_{c}" for v, c in codes.items()))
     print(f"  {len(versions)} texts and {n_asked} attribute guesses per folder; "

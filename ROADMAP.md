@@ -25,6 +25,63 @@ Status: 2026-11-02. The evaluation is finished and the report is written (offlin
   - Palette validated for colour-vision deficiency (all pairs).
   - Caveat: `loiseau_synthpai`, `papillon_t0` and `staab_r5` have no October twin, so their points carry their own session's drift. The re-judged loop texts suggest the new sessions find a few matches fewer.
 
+**Next (user, 2026-11-30): span-search ablation, then one balanced re-judge of all versions.**
+- [ ] **Span ablation (`loop_nospan`).** Does the span search earn its cost?
+  - **Cost:** in the budget-1.0 run (jobs 665/674, 112 prompts), occlusion takes 10.0 of 15.3 h: 66% of the total and 81% of the privacy step. That is about 2.8 rounds per prompt at a median of 76 s each.
+  - **Variant (user's decisions):**
+    - Everything else stays as in the 1.0 run (attackers, τ, `--max_share` 1.0, K, 8 iterations, seed).
+    - Each iteration, one LLM call rewrites the whole, unmarked message for all leaking attributes (`whole_prompt` = `rewrite_prompt` without the mark).
+    - The utility check vets it; the first refused rewrite ends the step (no span to protect, no retry).
+  - **Code (2026-11-30):**
+    - `privacy_rewrite.rewrite_whole` and `whole_prompt`, added; `rewrite()` is unchanged (diff: additions only).
+    - `--no_spans` in `privacy_utility_loop.py` and `run_loop_sweep.py`; the method becomes `loop_nospan`.
+    - Logic-tested with stub attackers and a stub rewriter (7 cases: convergence, refusal, no change, empty answer, `max_iters`, Laya-only leak, no check).
+  - **Runs (user):**
+    - Smoke test on the dev set: `sbatch run_loop_sweep_gb10.sbatch --no_spans --data utility/data/prompt_rewrites_100.csv --limit 3 --out /scratch/users/mkilic/loop_nospan_smoke.csv`
+    - Full run, about 5–9 h: `sbatch run_loop_sweep_gb10.sbatch --no_spans --data data/pupa_sd/pupa_sd_eval.csv --out results/rewrites/pupa_sd_loop_nospan.csv`
+    - Then our measures: `sbatch evaluation/run_score_own_measures_gb10.sbatch --methods loop_nospan`
+  - **Compare with the loop:** leak and utility loss (judge and ours), and seconds per prompt.
+  - **Run done (job 6777, 2026-11-30):** 112/112, 0 errors, 4.3 h, against 15.3 h for the loop (median 2.2 vs 6.5 min per prompt). From the logs (our attackers; loop / ablation):
+    - converged 24 / 32 (the runs' own label; an earlier count of 27 / 34 took a logged leak of "0.500" as converged, but it is above 0.5 before rounding), mean final max leak 0.772 / 0.728;
+    - final R mean 32.5% / 45.2%; above 50% on 28 / 53 prompts, above 75% on 8 / 18;
+    - stops: the ablation reached the 8-iteration cap on 15 prompts and was refused by the check on 2; the rest converged or changed nothing.
+    - Reading: without the span, the rewriter removes request content the loop keeps (id 313 "ChatGPT in software engineering … senior to staff" gone, R 82%; id 841 the letters "M, A, F" → "X, Y, Z"). The R < 100% check rarely binds, so it lets this through. On our attackers it is a different trade-off point (somewhat more private, much less utility), not a free speed-up.
+    - **Our measures done (job 6931, 2026-11-30),** on the 140 counted pairs (loop / ablation): our leak 70/140 = 50.0% / 66/140 = 47.1%. Of the 20 pairs where they differ, the ablation fixes 12 and the loop 8. Mean R 32.5% / 45.2%, median 28.5% / 45.7%; R higher on 70 prompts and lower on 33. The ablation's R is at the level of Loiseau-PUPA (44.7%) and PAPILLON (47.0%), which leak 85.0% and 80.0%.
+    - Not yet a fair comparison (user, 2026-11-30): the loop has a curve over three budgets and the ablation only its 1.0 point. So the ablation runs at 0.5 and 0.25 too, with the loop's shortcut (`budget_sweep.py --no_spans`, from job 6777's log). The re-judge waits; in the worst case we use the existing judge results.
+      - 0.5: 55 prompts + 2 controls, at most 2.2 h: `sbatch run_loop_sweep_gb10.sbatch --no_spans --data data/pupa_sd/pupa_sd_eval.csv --max_share 0.5 --out results/rewrites/pupa_sd_loop_nospan_r050_rerun.csv --ids` + the ids from `python budget_sweep.py plan --max_share 0.5 --no_spans`
+      - 0.25: 80 prompts + 2 controls, at most 3.2 h: the same with `--max_share 0.25`
+      - Then `python budget_sweep.py merge --max_share 0.5 --no_spans` (and 0.25) → `pupa_sd_loop_nospan_r050.csv` / `_r025.csv`, then `sbatch evaluation/run_score_own_measures_gb10.sbatch --methods loop_nospan_r050 loop_nospan_r025`.
+    - **Budget runs done (2026-12-01):** job 6948 (0.5) 57/57, 2.0 h; job 6949 (0.25) 82/82, 2.5 h; 0 errors. Merged: all four controls (542, 36, 415) unchanged, so the shortcut holds for the ablation too. At 0.5, 54 of 55 rerun prompts changed; at 0.25, 80 of 80.
+    - **Curves from the logs** (our attackers as the runs logged them, all 112 prompts; converged / mean final max leak / mean R / hours for a full run):
+
+      | budget | loop | ablation |
+      |---|---|---|
+      | 1.0 | 24 / 0.772 / 32.5% / 15.3 h | 32 / 0.728 / 45.2% / 4.3 h |
+      | 0.5 | 15 / 0.847 / 23.8% / 16.7 h | 12 / 0.868 / 23.9% / 4.0 h |
+      | 0.25 | 8 / 0.905 / 13.3% / 20.4 h | 7 / 0.921 / 6.9% / 3.6 h |
+
+      - At budget 0.5 the mean R is the same, and the loop is more private: per prompt the ablation leaks more on 49 and less on 25.
+      - At 0.25 the ablation returns the original unchanged on 56 of 112 prompts (the loop on 11): its first whole-message rewrite is refused and the step stops. Its low R there is mostly no anonymization.
+      - Next: our measures on the 140 counted pairs (command above), then the judge.
+- [ ] **Balanced re-judge** of all 15 versions (the originals, 11 methods, the three ablation budgets) in one wave, everything judged again (user, 2026-12-01). October's instructions unchanged (user: no harsher wording).
+  - Every guess session so far held one version, so differences between sessions move whole versions (up to 11 matches in 100 pairs on identical texts).
+  - Design: 15 guess sessions; session s gets version (n + s) mod 15 of the n-th prompt (seeded order), so each session sees each prompt once and every version 7–8 times. Utility: 3 sessions split by prompt (user), each with all 14 rewrites of its 37–38 prompts (518–532 items, 36–43k words, below October's 560 items / 47k words). Compare: 3 sessions (`--sessions 3`), about 640 items each.
+  - Code (2026-12-01): `write_judge_items.py --balanced` (`balanced_run`, `guess_folder` shared with `guess_sets`; October's first run rebuilt byte-identical); `write_compare_items.py --sessions`.
+  - **Items written** to `results/evaluation/rejudge/` (`judge_upload/`, `judge_key/`), checked: 1680 texts, each in exactly one folder; texts equal the rewrites; all INSTRUCTIONS.md identical to October's.
+  - Repos (private, files at the root; `rejudge-` so the names do not clash with October's `judge-` repos): `rejudge-guess_{A,B,D,E,F,I,J,K,L,M,N,O,T,V,X}`, `rejudge-utility`, `rejudge-utility_2`, `rejudge-utility_3`; after all guesses are back, `rejudge-compare`, `_2`, `_3` from
+    `python evaluation/write_compare_items.py --answers_dir results/evaluation/rejudge/judge_answers --upload_dir results/evaluation/rejudge/judge_upload --key_dir results/evaluation/rejudge/judge_key --sessions 3`
+  - **Guess and utility sessions done (2026-12-01):** all 18 answered on their `claude/…` branch (only `answers.jsonl` added), copied to `rejudge/judge_answers/`, all pass `check_judge_answers.py`. Guesses abstain 17–35 of 144 per folder, 139–144 distinct reasonings. Utility vs October on the same pairs: within ±1 on 93–109 of 112 per method; identical texts in a session got the same loss 275 of 276 times.
+  - **Compare items written:** 2160 guesses, 380 "not inferable", 1780 items in `compare` / `_2` / `_3` (594 / 594 / 592, each smaller than October's 756); local repos `judge_repos/rejudge-compare*` ready to push.
+  - **Compare sessions done; results (2026-12-01).** All 3 compare folders pass the check; label shares equal across them (~77% match / 15% less precise / 7% no). Read-back: `python evaluation/read_judge_answers.py --one_wave --eval_dir results/evaluation/rejudge --methods <14>` → `rejudge/judge_tables.txt`, `rejudge/privacy_utility.png/.pdf` (ablation = dashed blue, hollow markers). 138 of 144 labeled pairs counted (judge matches the original). Judge match / strict (match or less precise) / mean loss:
+    - loop 1.0 / 0.5 / 0.25: 43.5% / 64.5% / 3.48; 47.8% / 66.7% / 2.71; 69.6% / 83.3% / 1.54
+    - ablation 1.0 / 0.5 / 0.25: 28.3% / 50.7% / 4.69; 46.4% / 63.0% / 3.06; 72.5% / 81.2% / 0.89
+    - baselines: Presidio 72.5 / 81.9 / 2.20; Loiseau-PUPA 72.5 / 87.0 / 3.39; Loiseau-SynthPAI 68.8 / 84.1 / 2.88; PAPILLON 77.5 / 83.3 / 1.30; greedy 82.6 / 87.0 / 1.29; Staab 68.8 / 77.5 / 2.59; parser fix 72.5 / 79.7 / 2.53; 5 rounds 59.4 / 76.1 / 2.87
+    - Reproduces October's picture within a few points (loop 40.7 → 43.5, 0.5 49.3 → 47.8, 0.25 70.0 → 69.6; Staab-5 57.1 → 59.4). The loop beats every baseline at similar loss, also on the strict count, except at 0.25 (strict 83.3% = PAPILLON's).
+    - Noise inside this wave: identical texts judged in two sessions agree on 84–94% of counted pairs, matches differ by up to 6 of 99.
+    - **Span ablation, paired on the 138 pairs:** at 1.0 the ablation leaks less (only the loop leaks 27, only the ablation 6) and loses more (worse on 49 prompts, better on 20; 3.48 → 4.69). At 0.5 privacy is a wash (18 vs 16), loss 2.71 → 3.06. At 0.25 a wash (16 vs 20), loss 1.54 → 0.89 (it leaves 56 prompts unchanged). The two curves lie on top of each other within the judge's noise, on our measures too: the span search buys no measured privacy-utility advantage, and the ablation costs ~4 h instead of 15–20 h.
+  - October's figure (`results/evaluation/privacy_utility.png`) is superseded; `LABEL_AT` is now set for the re-judge figure, so look at October's again if it is ever redrawn. (no `SAME_TEXT_AS` inside one wave, the ablation versions in the figure, the strict count match + less precise).
+  - Plus about 3 utility sessions (all rewrites of a prompt together) and about 2 compare sessions, in their own folder (`results/evaluation/rejudge/`).
+
 **Status and priorities (user, 2026-11-22).** Decided: no PAPILLON optimization for Qwen; the optional items (2.2 Laya ablation, 2.3 Qwen 3B) stay optional. Done: 1.1 audit, Loiseau-SynthPAI, PAPILLON greedy, Staab Markdown fix (`staab_md`, job 4769). What remains, in this order:
 1. **Staab with 5 rounds** (`staab_r5`): `staab_md` with 5 rounds, **from scratch** on all 112 prompts (user, 2026-11-22: simpler than resuming). Resuming was checked and would have worked: all 112 folders would continue from `inference_3.jsonl`, and `has_inference` cannot stall the loop. But it needed extra copying code and the argument that the round-3 final attack serves as round 4's attack. Code ready 2026-11-22: the rounds are a parameter of `write_staab_config`, `run_staab_prompt` and `run_staab` (default 3, so `staab` and `staab_md` write byte-identical configs, checked against HEAD), with `STAAB_R5_ITERATIONS = 5`. Smoke test (~20 min): `sbatch baselines/run_sweep_gb10.sbatch "staab_r5" --ids 57 198 --out /scratch/users/mkilic/staab_r5_smoke.csv`. Full run (~18 h): `sbatch baselines/run_sweep_gb10.sbatch "staab_r5"`. Queued after the sweep runs.
 2. **Utility-threshold sweep: runs done 2026-11-23**, judge and our measures pending.

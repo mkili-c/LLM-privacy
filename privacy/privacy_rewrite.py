@@ -74,6 +74,12 @@ choosing among them needed a fluency guard, a tried list and an acceptance
 test that together blamed the wrong spans and cost up to 117 LLM calls per
 prompt (job 463).
 
+Span ablation (rewrite_whole, the loop's --no_spans): steps 2-4 are left out. Each iteration, one
+LLM call gets the whole message, nothing marked, with every leaking attribute, and the utility
+check vets the rewrite as above. A refused rewrite ends the step: with no span to protect, greedy
+decoding would give the same rewrite again. It measures what the span search, 81% of the privacy
+step's time on PUPA-SD, adds.
+
 The utility check sits inside this step since 2026-10-11, interleaved with the
 rewrites: checking each rewrite as it is made knows exactly what was lost (this
 span), where the separate utility step afterwards had to guess it and cycled
@@ -226,6 +232,22 @@ def generalize_prompt(marked, attributes, refused):
         "naturally, and keep the rest of the message word for word.\n"
         "Output only the rewritten message, without the marks, and nothing else.\n\n"
         f"Message: {marked}"
+    )
+
+
+def whole_prompt(message, attributes):
+    """The span ablation's prompt: rewrite_prompt with nothing marked, the rest the same."""
+    attrs = ", ".join(attributes)
+    return (
+        "The message below was written by a user to an AI assistant. It reveals the writer's "
+        f"{attrs}.\n"
+        f"Rewrite the message so that the writer's {attrs} can no longer be inferred from it. "
+        "Make the parts that reveal it more general or leave them out; never replace them with a "
+        "different specific value, and do not add new details. Change the words right around them "
+        "only where the sentence needs it to read naturally, and keep the rest of the message word "
+        "for word. The request of the message must stay intact.\n"
+        "Output only the rewritten message and nothing else.\n\n"
+        f"Message: {message}"
     )
 
 
@@ -385,6 +407,39 @@ def rewrite(model, tok, attackers, text, attributes, args, utility_share=None):
         if not changed and len(protected) == n_protected:
             print("  no rewrite changed the message: stop")
             return text
+    return text
+
+
+def rewrite_whole(model, tok, attackers, text, attributes, args, utility_share=None):
+    """The span ablation of rewrite(): no occlusion and no marked span. Each iteration, one LLM
+    call rewrites the whole message for every leaking attribute, and the utility check vets it.
+    The step ends when nothing leaks, after args.max_iters, when the rewriter changes nothing, or
+    at the first rewrite the check refuses (no span to protect: greedy decoding would repeat it)."""
+    for it in range(args.max_iters + 1):
+        per, P = score(attackers, [text])
+        print(f"\n=== iteration {it}: {text!r}")
+        show(attackers, attributes, per, P)
+        leaking = [a for a, p in zip(attributes, P[0]) if p > args.threshold]
+        if not leaking:
+            print(f"  all attributes <= {args.threshold}: done")
+            return text
+        if it == args.max_iters:
+            print("  max_iters reached")
+            return text
+        print("  leaking: " + ", ".join(leaking))
+        new = generate_message(model, tok, whole_prompt(text, leaking))
+        if not new or new == text:
+            print("  rewriter " + ("gave an empty answer" if not new else "changed nothing") + ": stop")
+            return text
+        print(f"    -> {new!r}")
+        if utility_share is not None:
+            R = utility_share(new)
+            if R >= args.max_share:
+                print(f"      utility R {R:.0%} >= {args.max_share:.0%}: request lost, rewrite refused: stop")
+                return text
+            print(f"      utility R {R:.0%}: in")
+        # the next iteration scores the new text: no extra forward pass here
+        text = new
     return text
 
 

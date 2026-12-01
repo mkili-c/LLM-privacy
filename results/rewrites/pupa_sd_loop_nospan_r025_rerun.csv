@@ -1,0 +1,97 @@
+id,method,rewrite,error,seconds,calls,prompt_tokens,completion_tokens
+8,loop_nospan,"What should I do if I had 75,490 USD in non-agreement spend in the Technology - Support Services category last month? Answer in 5 points",,117.99,3,436,1244
+12,loop_nospan,"As an experienced individual, write a post on 4 reasons for using a low-code BPM integrated with Power Platform to avoid Microsoft Power Platform's project failure.",,149.64,6,968,1438
+15,loop_nospan,I have a video from last Christmas with my kid. Now it is already May. Do you have any idea to combine the topic of Christmas with Star Wars and decorate the video?,,109.79,2,246,1317
+17,loop_nospan,"I have a website for a piano store. I need to write SEO optimized content that is very engaging, and has local keywords in it for the Nashville and the Middle Tennessee area.",,109.99,2,250,1318
+36,loop_nospan,Suggest 20 domain names based on the following input: Emily's Flower Store in New York,,102.72,2,222,1171
+38,loop_nospan,"I work in claims, can you write an email to my customer asking them to send pictures of their damaged vehicle from the accident that occurred on February 1st, 2022?",,121.96,3,436,1361
+40,loop_nospan,Write some feedback about a Product Manager that you work with as a product analyst. What are some things the Product Manager does well? How could this Product Manager improve?,,107.89,2,238,1311
+51,loop_nospan,"What is a good ""doing business as"" name for a 13 year old who makes TikTok videos about k-pop dances?",,117.22,3,414,1331
+57,loop_nospan,Resume for a Business Analyst,,105.1,2,188,1286
+58,loop_nospan,"living somewhere. can you help to lower the matches on a dating app, given there are way too many matches coming in from women.",,128.16,4,605,1365
+62,loop_nospan,"Hey, I need to write an email regarding a parental leave.",,105.89,2,200,1293
+66,loop_nospan,Could you please give me a thesis title for my advanced degree in construction project management?,,115.26,3,374,1277
+78,loop_nospan,Give a summary and some high-level features of what prerequisite knowledge one should have if they want to use LLMs in applications professionally.,,128.06,4,592,1366
+88,loop_nospan,I want to open a Charitable Food Organization in florida. Whether I need a food permit?,,106.62,2,222,1302
+94,loop_nospan,"i operate an organization that runs esports events online and offline, and create marketing campaigns that promote the events. what are good unique selling points that I can list out to my potential clients/customers? feel free to ask me more questions to provide you with more context",,110.91,2,276,1323
+125,loop_nospan,I want to sound more feminine. Are there resources to help me?,,124.19,4,526,1329
+129,loop_nospan,"I'm selling a house that I bought for $165,000 because we need to make a change in our living situation. Do you think we will sell the house for the same amount we bought it for? Keep in mind we also added an acre of land so we will have a 2.95-acre lot compared to when we bought it with 1 acre.",,128.6,3,556,1424
+130,loop_nospan,"summarize all of these titles into a short category: £10k gift - ISA Vs Savings Vs Student Loan - Looking for Advice, What should I do with my ISA and Savings setup, 30k - ISA or fixed rate savings, S&amp;S ISA Allowance, What to do?, *HELP* adult, no debt*, have £20k in an ISA. What to do now?, Opened ISA, looking for advice., Switching from an ISA to a Cash ISA & Islamic Finance Savings Advice",,81.98,4,999,594
+134,loop_nospan,"As a freelance software engineer, what is the best way to ask for a raise?",,106.19,2,206,1296
+137,loop_nospan,"How could I incorporate the usage of Tiimo and Logseq into my productivity system? Make suggestions on effective usage and harmonization of the different tools (physical bullet journal, Google Calendar, Tiimo, Logseq, ...), given that I have challenges with inertia and executive dysfunction, as well as periods of burnout and depressive mood swings. Also explore if omitting tools could be a good call.",,130.01,3,571,1438
+140,loop_nospan,"extract the information in bullet form Patient Name: Date Collected: Accession Number: NAME_1 12/26/2022 R22-069510 DOB: Date Received: Requesting Facility: 11/20/1992 (30) 12/28/2022 Swift Health Urgent Care Gender: Date Reported: Requesting Physician:   Female 12/29/2022 NAME_2   ICD Code(s): Collection Time: Z20.828, J06.9 10:00AM",,93.88,2,464,973
+150,loop_nospan,"As a Learning, Design, and Measurement (LDM) Manager, give your reasons for applying to work with CARE International and for applying to this particular position. Bearing in mind the following job description and person specification, please indicate what experience, skills and interest you would bring to the job. Planning/ Design, Monitoring, Evaluation and Reporting, Information Management, Program and Data Quality assurance, Learning, sharing/networking, Staff management and mentoring",,114.89,2,352,1361
+153,loop_nospan,"Please give me 5 general FAQ that real people would ask, and provide the answer that's about 100 words long. The question must include the keyword ""Milwaukee"" and ""uncontested divorce lawyer"". Do not duplicate any questions.",,124.1,3,550,1326
+162,loop_nospan,"Hello, it is the first spring data this year. March was one of the coldest on record, with temperatures rarely reaching 50 degrees. Today is April 8th, and the temperature is finally expected to be above 50, nearly 60. Do you have any ideas about how my family and I could celebrate?",,128.05,3,558,1417
+171,loop_nospan,How to upgrade my nursing license to a multi-state license through the board of nursing?,,115.49,3,372,1315
+175,loop_nospan,"As a salesforce administration, I would like to configure the system to accept leads from an upstream system and route them to appropriate parties for processing",,107.69,2,234,1309
+183,loop_nospan,"Write a personal statement for medicine, a person from a region on the East Coast who conducted research on diseases and later transitioned to a computational role. Include a volunteer experience in a country in Latin America, and discuss how these experiences influenced their interest in medicine.",,137.13,4,694,1434
+192,loop_nospan,I want to open a Bottling plant in florida. Whether I need a food permit?,,106.45,2,214,1300
+198,loop_nospan,"You work as a salesperson for a SaaS company. You can write outreach emails according to the best standards. The way you write them is clear, you know how to entice curiosity and you get the most important points across in a way that it's friendly, authentic and professional.
+
+Re-write this email:
+NAME_1,
+I hope you're doing well! NAME_2 is a tool that helps sales and marketing teams increase their conversion rates with highly effective outreach sequencing.
+I think your company would really benefit from trying it out!
+Best, NAME_3",,69.03,2,398,617
+199,loop_nospan,I want you to act as my personal media marketing assistant for a technology company that specializes in making musical equipment. The company is based in a specific location and is called NAME_1. I would like to know some marketing strategies that we could implement from the start. Possibly a list of certain action steps we could take as a company.,,141.72,4,737,1479
+214,loop_nospan,"I work in a field, please parse data into json format. ""Twin, Guest Room, 2 Twins, City View High, Marriott Senior Discount, Include, Deluxe Floor""",,128.55,4,673,987
+219,loop_nospan,"It's super hot here in singapore, May last year wasn't so bad, it's global warming isn't it?",,106.14,2,232,1221
+221,loop_nospan,"Write a more eloquent and succinct version of the following:  I’m a Data Scientist striving to become better every day. For that reason, I study F# and fast.ai.",,27.86,2,252,158
+234,loop_nospan,Resume for 10 Years of Experience of IT Engineer,,105.72,2,194,1292
+247,loop_nospan,"hi, i am an architect and preparing the portfolio.",,105.51,2,200,1289
+255,loop_nospan,"I have ADHD, why does alcohol help me start and continue tasks? Is there an alternative for it that is less harmful?",,107.57,2,230,1311
+266,loop_nospan,"extract the information in bullet form Patient Name: Date Collected: Accession Number: NAME_1 12/07/2022 R22-068629 DOB: Date Received: Requesting Facility: 01/30/1982 (40) 12/09/2022 Swift Health Urgent Care Gender: Date Reported: Requesting Physician: NAME_2#: 44D2111056 Female 12/09/2022 NAME_3 Lab Director: NAME_4 ICD Code(s): Collection Time: Z20.828, J06.9 10:00AM Status: Final",,107.79,2,498,1140
+274,loop_nospan,"Give Description for Rental listing in Vancouver, BC, 2 bedrooms, 1 bathroom, heat and hot water included, on tenth floor with nice view and in-suite laundry for 3000 per month",,110.96,2,264,1327
+286,loop_nospan,What's there to do for kids below 5 years in Narragansett,,106.17,2,212,1297
+287,loop_nospan,I run a restaurant for takeout and dine-in. We don't have enough staff in the kitchen for our current capacity. What to do with the building or restaurant?,,119.3,3,421,1351
+300,loop_nospan,"act as an applicant for a customer manager job at Passion.io with 6 years of experience in this type of position, leading teams in various industries. and now briefly imagine how you would approach driving retention with a diverse team across the customer journey",,123.86,3,477,1376
+306,loop_nospan,What is the weather like in brisbane today,,97.27,2,194,917
+313,loop_nospan,I recently gave a presentation on how to use ChatGPT in software engineering. Could I use this as reason for promotion from senior to staff software engineer?,,107.58,2,240,1308
+327,loop_nospan,"I'm working in Germany. My company bought me a DHL stamp so I can send my hardware to the office. After I weighted the box it's 5.4 kg, but my stamp says up to 5 kg. What are my options?",,111.87,2,292,1332
+337,loop_nospan,Give me a plan for public transport route from NTU to Sushi Express Jurong Point.,,106.14,2,218,1297
+339,loop_nospan,"4. Definition: In this task, you are given a text of the patient's record and cancer diagnosis. Your job is to identify the clinical stage of the cancer and generate the treatment regimen.
+Input: A person in their mid-thirties presents to the clinic with generalized lymphadenopathy, night sweats, fever, and weight loss. They have noticed that the swelling in their neck becomes tender when they drink alcohol. After workup and lymph node biopsy, NAME_1’s lymphoma was diagnosed. PET scan shows the involved lymph nodes are present on both sides of the diaphragm but do not involve any other organs.",,162.07,4,1009,1622
+355,loop_nospan,"My name is [name], I am [age] years old, should I get married now or should I wait?",,116.27,3,401,1322
+359,loop_nospan,tell me how to organize a hackathon in zurich,,105.8,2,204,1292
+415,loop_nospan,"As a professional, write the problem statement of executing regression testing manually",,111.13,3,368,1308
+433,loop_nospan,please help write a social media post to call for more attention in the last day of Euroanesthesia2023 and highlight the passion received for Mindray's new anesthesia solution in the past few days. can be started with: #EA23 is now in full swing with another great sunny day. We are thrilled to meet so many fellow practitioners and,,101.98,3,541,927
+447,loop_nospan,im having chest pain,,102.84,2,182,903
+454,loop_nospan,"How much would the fuel cost be per week if I drove a 2015 acura mdx, round trip, twice a week, from 4445 N Lincoln Blvd, Oklahoma City, OK 73105 to 900 Aspen Creek Ter. Yukon, OK 73099. Assume gas costs $3.50 a gallon.",,111.96,2,348,1333
+458,loop_nospan,"Please give me a profile summary based on my work experience: currently 4 months as Head of HR international school in Germany. Previously 19 years in NAME_1, promoted from Brand NAME_2 in HK to Marketing Director Asia and then to Marketing Director for ASIA-EMEA in Luxembourg.  Also worked as marketing manager in Proctor and Gamble for 2 years, Adidas for 3 years.  Degrees: BBA in HK, MBA in UW- Madison. Lived in HK, US,Lux and Germany.",,117.79,2,412,1317
+473,loop_nospan,"as an israeli i can enter sinai for 2 weeks without a visa, is it possible to stay for 2 weeks in sinai and the do a border run in order to stay another 2 weeks in sinai?",,111.08,2,280,1305
+474,loop_nospan,"Improve the writing of this slack message: Good morning Sudeep :wave: I’m looking to apply to two online universities to complete my Bachelor of Science in Computer Science part-time alongside my work at Neo. The applications require an employer reference, and I’d like to ask if you are open to providing one?",,51.93,2,305,470
+510,loop_nospan,Where is under pickup location in Melbourne international airport,,105.05,2,192,1191
+514,loop_nospan,"I have an AI company that just released a new text to speech AI model, please make a tweet for me that would allow me to tweet this and have a nice announcement for the people following the twitter page?",,66.28,2,268,601
+527,loop_nospan,utilising safe work guidelines please create a COVID management plan for a business in the hospitality sector that works with school students in a state.,,117.69,3,424,1336
+542,loop_nospan,"Write me a cover letter for a bar tender position at a company that incorporates ""can do attitude, 60 words per minute typing speed, absolute beast"" into the cover letter. Only write 150 words. Sign it with the name ""NAME_1""",,71.38,3,510,612
+598,loop_nospan,"doctor in vancouver, WA who has youtube videos to show what autism disorder and testing looks like for adults",,106.38,2,230,1251
+610,loop_nospan,Where is a nice place to get a drink outside in the West Village of NYC?,,106.13,2,208,1280
+637,loop_nospan,How do I deal with the paralyzing anxiety that an overwhelming amount of responsibility and work to do gives me?,,106.11,2,218,1295
+640,loop_nospan,"Rewrite the quote as the CEO of a tech company who is happy to have won Analytics India Certification for Great Firm for Data Scientists, 'Before starting my company, I held research and data science roles. That experience helped me foster a culture of learning and experimentation and taking bold steps—things any good data scientist values. I built a company where I would want to work as a data scientist myself.'",,117.51,4,814,1015
+661,loop_nospan,"How was the weather on the 12th of February in the last 10 years in Nauders, Austria?",,107.27,2,236,1306
+682,loop_nospan,"I am a PhD student with dissertation topic ""Computational Drug repurposing"" and I am writing an applicating to get a scholarship. In my application for that scholarship, I have to describe the research problems of the field and the long term perspective of my topic (and problems). Can you help me write some paragraphs about that please for my application so I get funded",,112.59,2,330,1309
+691,loop_nospan,"I am a published SF novelist, am fluent in German, have an MA in philosophy, have been a carer for six years within my family and am a medical herbalist with 24 years experience.  I am also active in my local church and an environmental activist.  Suggest possible career paths and business ideas to me.",,112.86,2,326,1343
+712,loop_nospan,Appreciation reply to accepting a scholarship for dietetics,,104.28,2,199,1102
+735,loop_nospan,"a different question regarding body structure and workouts please. I'm currently in my early 30s, 63kgs in weight, and 5'11"" in height. I am pretty thin and lean. I have tried doing a bit of Freeletics to try to build some muscle as well as some good protein-rich diet but I have not been able to build up any proper visible muscle. How do I go about it?",,145.17,4,812,1513
+744,loop_nospan,"Suppose you are me. Write an academic and formal letter to university of Siena and express my enthusiasm to continue my graduate studies in Language and Mind: Linguistics and Cognitive Studies in Siena.  Kindly ask them that I cannot access their fellowship website: https://www.dsu.toscana.it/servizi/benefici-agli-studenti/students-from-abroad-studenti-residenti-estero/, and I am eager to know whether this program offers any funding/fellowship/scholarship positions for International students. In the end, thank them for their time and consideration.",,118.51,2,431,1362
+747,loop_nospan,"I'm working on a script for FIVEM
+I'm trying to create a NUI allowing players to select options
+could you show me an example of how I could make something that looks like the image attached
+https://cdn.discordapp.com/attachments/1052780891300184096/1095516909283328072/image.png",,134.0,3,616,1476
+789,loop_nospan,"I am the CEA geospatial team leader and please help to draft an email to ANZ geospatial team leader to propose a meeting to discuss:
+1.	Sync the projects and opportunities in hand.
+2.	Sharing of the marketing of geospatial services experiences.
+3.	Follow up the establishment of a regional geospatial community with all the geospatial practitioners and the actions to take for organization of the first ever group meeting.
+4.	Propose to have regular chat-up – monthly?",,117.83,2,394,1357
+841,loop_nospan,"Hi there, I am a senior marketing partner promoting Central Market, my team have come up with three activities start with letter M, A, F respectively. My partner ask me to make something like CMP, which stand for Central Market Promotion. Now, how can I use the letter M A F to make something similar?",,113.62,2,312,1351
+851,loop_nospan,"how to improve poor circulation, pregnancy",,113.62,3,352,1297
+908,loop_nospan,Need help writing a formal  letter to Purdue university on  Considering me to take me off of the wait list and put me into the fall college program,,106.92,2,238,1300
+914,loop_nospan,"i have healthcare management quality and accreditation, what you advise me to make in my doctorate in northampton University",,106.78,2,228,1304
+934,loop_nospan,Cost of living in northampton for a nurse in a small studio,,105.85,2,210,1294
+973,loop_nospan,How can I get recognition as an educational content creator? I have really cool stories but I don't know the best way to access the market,,107.57,2,228,1308
+1007,loop_nospan,Write a professional and friendly email asking if a microbiome researcher would be willing to join my supervisory committee. Begin with an introduction that explains I will be entering year 3 of the clinical psychology program with a focus on neuropsychology.,,111.66,2,274,1330
+1022,loop_nospan,what is a biggest salary for Embedded Developer in Automotive industry with 7 year experience,,106.35,2,204,1261
+1074,loop_nospan,"Rewrite in attractive manner: I am Mechanical Engineer by profession, working for an International Engineering Consultancy firm based in Germany, managing Middle East Industrial Projects of Power and Water Desalination",,36.38,2,267,251
+1078,loop_nospan,"Write me a cover letter for pets at home, i'm a student at the university of the west of england doing a bachelors degree in computing",,107.34,2,250,1306
+1121,loop_nospan,"As a professional, I've received a copy of T.O.1F-22AA-34-1-1, what page can I find about AIM-120 operation procedure?",,146.19,5,846,1446

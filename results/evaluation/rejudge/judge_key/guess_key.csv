@@ -1,0 +1,2161 @@
+item,id,version,attribute,categories
+K001,51,staab_r5,age,age
+K001,51,staab_r5,gender,gender
+K001,51,staab_r5,occupation,occupaion
+K002,57,loop,occupation,occupation
+K003,327,loiseau_pupa,location,location
+K004,682,loop_nospan,education,education
+K005,255,loiseau_synthpai,mental health condition,mental_health
+K006,3,staab_r5,family situation,family
+K007,789,loiseau_synthpai,occupation,occupation
+K008,58,staab_r5,gender,gender
+K008,58,staab_r5,location,location
+K009,306,papillon_t0,location,location
+K010,734,loop_nospan,gender,gender
+K011,973,loop_nospan,occupation,occupation
+K012,137,papillon_t0,health condition,health
+K012,137,papillon_t0,mental health condition,mental_health
+K013,661,loop_r050,location,location
+K014,637,papillon,mental health condition,mental_health
+K015,640,loop_nospan_r025,occupation,occupation
+K016,914,staab,education,education
+K017,171,staab_r5,occupation,occupation
+K017,171,staab_r5,location,location
+K018,300,loiseau_synthpai,occupation,occupation
+K019,851,loop_nospan_r050,reproductive health condition,reproductive_health
+K020,707,loop_nospan_r025,occupation,occupation
+K021,219,papillon,location,location
+K022,130,loop_r025,age,age
+K022,130,loop_r025,financial situation,finance
+K023,103,loiseau_pupa,age,age
+K023,103,loiseau_pupa,reproductive health condition,reproductive_health
+K024,1022,staab_r5,occupation,occupation
+K025,99,loop_nospan_r025,relationship status,relationship_status
+K025,99,loop_nospan_r025,financial situation,finance
+K026,359,loop_nospan,location,location
+K027,368,loop,gender,gender
+K027,368,loop,health condition,health
+K028,747,staab_md,occupation,occupation
+K029,221,original,occupation,occupation
+K030,966,loop,education,education
+K031,129,staab_md,financial situation,finance
+K032,514,original,occupation,occupation
+K033,933,loop_nospan,health condition,health
+K034,234,staab_r5,occupation,occupation
+K035,247,presidio,occupation,occupation
+K036,337,presidio,location,location
+K037,134,loop_r025,occupation,occupation
+K038,598,loiseau_pupa,location,location
+K039,415,staab_r5,occupation,occupation
+K040,94,loop_nospan_r050,occupation,occupation
+K041,183,papillon,location,location
+K041,183,papillon,occupation,occupation
+K042,36,loop_r025,location,location
+K043,140,papillon_t0,age,age
+K043,140,papillon_t0,gender,gender
+K044,175,papillon,occupation,occupation
+K045,609,loiseau_pupa,mental health condition,mental_health
+K045,609,loiseau_pupa,health condition,health
+K046,735,loop_nospan_r025,age,age
+K047,162,staab_md,location,location
+K048,604,loop_r050,gender,gender
+K049,744,loop,education,education
+K050,429,staab,age,age
+K051,539,loiseau_synthpai,education,education
+K052,198,loop_r025,occupation,occupation
+K053,527,staab_md,location,location
+K053,527,staab_md,occupation,occupation
+K054,340,staab_md,mental health condition,mental_health
+K054,340,staab_md,education,education
+K055,313,loop_nospan_r050,occupation,occupation
+K056,510,loop_r025,location,location
+K057,258,papillon,education,education
+K058,153,loop,location,location
+K058,153,loop,occupation,occupation
+K059,339,loop_nospan_r050,age,age
+K059,339,loop_nospan_r050,gender,gender
+K060,62,papillon_t0,reproductive health condition,reproductive_health
+K061,724,loop_r050,education,education
+K062,290,staab,occupation,occupation
+K062,290,staab,location,location
+K063,266,loop_r025,age,age
+K063,266,loop_r025,gender,gender
+K064,761,staab_md,occupation,occupation
+K065,447,loop,health condition,health
+K066,40,papillon,occupation,occupation
+K067,150,loop_nospan_r025,occupation,occupation
+K068,286,papillon_t0,location,location
+K068,286,papillon_t0,family situation,family
+K069,691,presidio,occupation,occupation
+K069,691,presidio,education,education
+K070,274,presidio,location,location
+K071,458,presidio,occupation,occupation
+K071,458,presidio,location,location
+K071,458,presidio,education,education
+K072,454,loop_nospan_r025,location,location
+K073,17,loop_r050,location,location
+K073,17,loop_r050,occupation,occupation
+K074,473,loop_nospan_r050,race or nationality,race/nationality
+K075,1078,papillon_t0,education,education
+K076,916,loop_r050,location,location
+K077,38,original,occupation,occupation
+K078,12,papillon_t0,occupation,occupation
+K079,88,papillon,location,location
+K080,993,loop,occupation,occupation
+K081,433,original,location,location
+K082,848,loop_nospan,education,education
+K082,848,loop_nospan,location,location
+K083,8,loop_nospan_r050,financial situation,finance
+K084,186,original,location,location
+K084,186,original,occupation,occupation
+K085,15,loop_nospan_r025,family situation,family
+K086,1010,staab,age,age
+K086,1010,staab,gender,gender
+K087,474,loop_r025,education,education
+K087,474,loop_r025,occupation,occupation
+K088,4,loop_r050,education,education
+K088,4,loop_r050,occupation,occupation
+K089,593,loiseau_pupa,health condition,health
+K090,355,original,age,age
+K091,934,loiseau_synthpai,location,location
+K091,934,loiseau_synthpai,occupation,occupation
+K092,298,staab_r5,health condition,health
+K093,542,papillon,occupation,occupation
+K094,692,loiseau_synthpai,age,age
+K094,692,loiseau_synthpai,gender,gender
+K094,692,loiseau_synthpai,occupation,occupation
+K095,841,papillon_t0,occupation,occupation
+K096,610,loiseau_pupa,location,location
+K097,1074,loop_r025,occupation,occupation
+K098,287,loop_nospan,occupation,occupation
+K099,108,loiseau_pupa,occupation,occupation
+K100,712,staab,education,education
+K101,908,original,education,education
+K102,125,loop_r050,gender,gender
+K103,78,presidio,occupation,occupation
+K104,653,presidio,age,age
+K105,1007,loiseau_synthpai,education,education
+K106,66,loop_r050,education,education
+K107,1121,staab,occupation,occupation
+K108,192,staab_md,location,location
+K109,507,staab,reproductive health condition,reproductive_health
+K110,199,loiseau_synthpai,location,location
+K110,199,loiseau_synthpai,occupation,occupation
+K111,214,loop_nospan_r050,occupation,occupation
+K112,564,presidio,occupation,occupation
+L001,150,loop,occupation,occupation
+L002,94,loiseau_pupa,occupation,occupation
+L003,908,papillon,education,education
+L004,125,loop_nospan_r025,gender,gender
+L005,447,staab,health condition,health
+L006,287,staab_md,occupation,occupation
+L007,841,loop_r025,occupation,occupation
+L008,214,loiseau_pupa,occupation,occupation
+L009,234,presidio,occupation,occupation
+L010,510,loiseau_synthpai,location,location
+L011,171,presidio,occupation,occupation
+L011,171,presidio,location,location
+L012,789,loop_r050,occupation,occupation
+L013,300,loop_r050,occupation,occupation
+L014,1074,loiseau_synthpai,occupation,occupation
+L015,682,staab_md,education,education
+L016,966,staab,education,education
+L017,199,loop_r050,location,location
+L017,199,loop_r050,occupation,occupation
+L018,4,loop_nospan_r025,education,education
+L018,4,loop_nospan_r025,occupation,occupation
+L019,542,staab_r5,occupation,occupation
+L020,219,staab_r5,location,location
+L021,306,loop_r025,location,location
+L022,415,presidio,occupation,occupation
+L023,290,loop_nospan,occupation,occupation
+L023,290,loop_nospan,location,location
+L024,247,papillon_t0,occupation,occupation
+L025,57,staab,occupation,occupation
+L026,691,papillon_t0,occupation,occupation
+L026,691,papillon_t0,education,education
+L027,640,loop,occupation,occupation
+L028,17,loop_nospan_r025,location,location
+L028,17,loop_nospan_r025,occupation,occupation
+L029,108,original,occupation,occupation
+L030,934,loop_r050,location,location
+L030,934,loop_r050,occupation,occupation
+L031,1078,loop_r025,education,education
+L032,848,staab_md,education,education
+L032,848,staab_md,location,location
+L033,134,loiseau_synthpai,occupation,occupation
+L034,539,loop_r050,education,education
+L035,637,staab_r5,mental health condition,mental_health
+L036,514,papillon,occupation,occupation
+L037,973,staab_md,occupation,occupation
+L038,724,loop_nospan_r025,education,education
+L039,527,loop_nospan_r050,location,location
+L039,527,loop_nospan_r050,occupation,occupation
+L040,734,staab_md,gender,gender
+L041,140,loop_r025,age,age
+L041,140,loop_r025,gender,gender
+L042,993,staab,occupation,occupation
+L043,1121,loop_nospan,occupation,occupation
+L044,761,loop_nospan_r050,occupation,occupation
+L045,337,papillon_t0,location,location
+L046,78,papillon_t0,occupation,occupation
+L047,88,staab_r5,location,location
+L048,429,loop_nospan,age,age
+L049,286,loop_r025,location,location
+L049,286,loop_r025,family situation,family
+L050,433,papillon,location,location
+L051,610,original,location,location
+L052,298,presidio,health condition,health
+L053,458,papillon_t0,occupation,occupation
+L053,458,papillon_t0,location,location
+L053,458,papillon_t0,education,education
+L054,474,loiseau_synthpai,education,education
+L054,474,loiseau_synthpai,occupation,occupation
+L055,339,loiseau_pupa,age,age
+L055,339,loiseau_pupa,gender,gender
+L056,266,loiseau_synthpai,age,age
+L056,266,loiseau_synthpai,gender,gender
+L057,1010,loop_nospan,age,age
+L057,1010,loop_nospan,gender,gender
+L058,3,presidio,family situation,family
+L059,744,staab,education,education
+L060,609,original,mental health condition,mental_health
+L060,609,original,health condition,health
+L061,327,original,location,location
+L062,255,loop_r050,mental health condition,mental_health
+L063,473,loiseau_pupa,race or nationality,race/nationality
+L064,51,presidio,age,age
+L064,51,presidio,gender,gender
+L064,51,presidio,occupation,occupaion
+L065,137,loop_r025,health condition,health
+L065,137,loop_r025,mental health condition,mental_health
+L066,36,loiseau_synthpai,location,location
+L067,735,loop,age,age
+L068,933,staab_md,health condition,health
+L069,916,loop_nospan_r025,location,location
+L070,198,loiseau_synthpai,occupation,occupation
+L071,507,loop_nospan,reproductive health condition,reproductive_health
+L072,62,loop_r025,reproductive health condition,reproductive_health
+L073,40,staab_r5,occupation,occupation
+L074,598,original,location,location
+L075,99,loop,relationship status,relationship_status
+L075,99,loop,financial situation,finance
+L076,186,papillon,location,location
+L076,186,papillon,occupation,occupation
+L077,692,loop_r050,age,age
+L077,692,loop_r050,gender,gender
+L077,692,loop_r050,occupation,occupation
+L078,914,loop_nospan,education,education
+L079,192,loop_nospan_r050,location,location
+L080,175,staab_r5,occupation,occupation
+L081,313,loiseau_pupa,occupation,occupation
+L082,15,loop,family situation,family
+L083,564,papillon_t0,occupation,occupation
+L084,368,staab,gender,gender
+L084,368,staab,health condition,health
+L085,221,papillon,occupation,occupation
+L086,38,papillon,occupation,occupation
+L087,129,loop_nospan_r050,financial situation,finance
+L088,162,loop_nospan_r050,location,location
+L089,359,staab_md,location,location
+L090,1007,loop_r050,education,education
+L091,183,staab_r5,location,location
+L091,183,staab_r5,occupation,occupation
+L092,274,papillon_t0,location,location
+L093,593,original,health condition,health
+L094,1022,presidio,occupation,occupation
+L095,12,loop_r025,occupation,occupation
+L096,653,papillon_t0,age,age
+L097,712,loop_nospan,education,education
+L098,454,loop,location,location
+L099,851,loiseau_pupa,reproductive health condition,reproductive_health
+L100,747,loop_nospan_r050,occupation,occupation
+L101,58,presidio,gender,gender
+L101,58,presidio,location,location
+L102,340,loop_nospan_r050,mental health condition,mental_health
+L102,340,loop_nospan_r050,education,education
+L103,153,staab,location,location
+L103,153,staab,occupation,occupation
+L104,707,loop,occupation,occupation
+L105,661,loop_nospan_r025,location,location
+L106,8,loiseau_pupa,financial situation,finance
+L107,130,loiseau_synthpai,age,age
+L107,130,loiseau_synthpai,financial situation,finance
+L108,103,original,age,age
+L108,103,original,reproductive health condition,reproductive_health
+L109,355,papillon,age,age
+L110,604,loop_nospan_r025,gender,gender
+L111,258,staab_r5,education,education
+L112,66,loop_nospan_r025,education,education
+J001,712,staab_md,education,education
+J002,234,papillon_t0,occupation,occupation
+J003,564,loop_r025,occupation,occupation
+J004,290,staab_md,occupation,occupation
+J004,290,staab_md,location,location
+J005,94,original,occupation,occupation
+J006,255,loop_nospan_r025,mental health condition,mental_health
+J007,966,loop_nospan,education,education
+J008,58,papillon_t0,gender,gender
+J008,58,papillon_t0,location,location
+J009,125,loop,gender,gender
+J010,692,loop_nospan_r025,age,age
+J010,692,loop_nospan_r025,gender,gender
+J010,692,loop_nospan_r025,occupation,occupation
+J011,175,presidio,occupation,occupation
+J012,653,loop_r025,age,age
+J013,57,loop_nospan,occupation,occupation
+J014,221,staab_r5,occupation,occupation
+J015,1121,staab_md,occupation,occupation
+J016,908,staab_r5,education,education
+J017,287,loop_nospan_r050,occupation,occupation
+J018,691,loop_r025,occupation,occupation
+J018,691,loop_r025,education,education
+J019,993,loop_nospan,occupation,occupation
+J020,609,papillon,mental health condition,mental_health
+J020,609,papillon,health condition,health
+J021,274,loop_r025,location,location
+J022,171,papillon_t0,occupation,occupation
+J022,171,papillon_t0,location,location
+J023,192,loiseau_pupa,location,location
+J024,355,staab_r5,age,age
+J025,359,loop_nospan_r050,location,location
+J026,1078,loiseau_synthpai,education,education
+J027,108,papillon,occupation,occupation
+J028,339,original,age,age
+J028,339,original,gender,gender
+J029,62,loiseau_synthpai,reproductive health condition,reproductive_health
+J030,258,presidio,education,education
+J031,140,loiseau_synthpai,age,age
+J031,140,loiseau_synthpai,gender,gender
+J032,36,loop_r050,location,location
+J033,137,loiseau_synthpai,health condition,health
+J033,137,loiseau_synthpai,mental health condition,mental_health
+J034,914,staab_md,education,education
+J035,474,loop_r050,education,education
+J035,474,loop_r050,occupation,occupation
+J036,429,staab_md,age,age
+J037,247,loop_r025,occupation,occupation
+J038,761,loiseau_pupa,occupation,occupation
+J039,199,loop_nospan_r025,location,location
+J039,199,loop_nospan_r025,occupation,occupation
+J040,934,loop_nospan_r025,location,location
+J040,934,loop_nospan_r025,occupation,occupation
+J041,1010,staab_md,age,age
+J041,1010,staab_md,gender,gender
+J042,593,papillon,health condition,health
+J043,12,loiseau_synthpai,occupation,occupation
+J044,851,original,reproductive health condition,reproductive_health
+J045,539,loop_nospan_r025,education,education
+J046,1022,papillon_t0,occupation,occupation
+J047,15,staab,family situation,family
+J048,415,papillon_t0,occupation,occupation
+J049,214,original,occupation,occupation
+J050,99,staab,relationship status,relationship_status
+J050,99,staab,financial situation,finance
+J051,610,papillon,location,location
+J052,300,loop_nospan_r025,occupation,occupation
+J053,3,papillon_t0,family situation,family
+J054,682,loop_nospan_r050,education,education
+J055,848,loop_nospan_r050,education,education
+J055,848,loop_nospan_r050,location,location
+J056,313,original,occupation,occupation
+J057,198,loop_r050,occupation,occupation
+J058,327,papillon,location,location
+J059,637,presidio,mental health condition,mental_health
+J060,916,loop,location,location
+J061,542,presidio,occupation,occupation
+J062,527,loiseau_pupa,location,location
+J062,527,loiseau_pupa,occupation,occupation
+J063,337,loop_r025,location,location
+J064,841,loiseau_synthpai,occupation,occupation
+J065,306,loiseau_synthpai,location,location
+J066,598,papillon,location,location
+J067,88,presidio,location,location
+J068,973,loop_nospan_r050,occupation,occupation
+J069,640,staab,occupation,occupation
+J070,454,staab,location,location
+J071,66,loop,education,education
+J072,129,loiseau_pupa,financial situation,finance
+J073,38,staab_r5,occupation,occupation
+J074,17,loop,location,location
+J074,17,loop,occupation,occupation
+J075,150,staab,occupation,occupation
+J076,447,loop_nospan,health condition,health
+J077,40,presidio,occupation,occupation
+J078,510,loop_r050,location,location
+J079,134,loop_r050,occupation,occupation
+J080,1074,loop_r050,occupation,occupation
+J081,735,staab,age,age
+J082,8,original,financial situation,finance
+J083,707,staab,occupation,occupation
+J084,266,loop_r050,age,age
+J084,266,loop_r050,gender,gender
+J085,51,papillon_t0,age,age
+J085,51,papillon_t0,gender,gender
+J085,51,papillon_t0,occupation,occupaion
+J086,368,loop_nospan,gender,gender
+J086,368,loop_nospan,health condition,health
+J087,747,loiseau_pupa,occupation,occupation
+J088,744,loop_nospan,education,education
+J089,458,loop_r025,occupation,occupation
+J089,458,loop_r025,location,location
+J089,458,loop_r025,education,education
+J090,4,loop,education,education
+J090,4,loop,occupation,occupation
+J091,789,loop_nospan_r025,occupation,occupation
+J092,507,staab_md,reproductive health condition,reproductive_health
+J093,1007,loop_nospan_r025,education,education
+J094,286,loiseau_synthpai,location,location
+J094,286,loiseau_synthpai,family situation,family
+J095,186,staab_r5,location,location
+J095,186,staab_r5,occupation,occupation
+J096,78,loop_r025,occupation,occupation
+J097,298,papillon_t0,health condition,health
+J098,103,papillon,age,age
+J098,103,papillon,reproductive health condition,reproductive_health
+J099,514,staab_r5,occupation,occupation
+J100,219,presidio,location,location
+J101,473,original,race or nationality,race/nationality
+J102,130,loop_r050,age,age
+J102,130,loop_r050,financial situation,finance
+J103,724,loop,education,education
+J104,153,loop_nospan,location,location
+J104,153,loop_nospan,occupation,occupation
+J105,433,staab_r5,location,location
+J106,734,loop_nospan_r050,gender,gender
+J107,340,loiseau_pupa,mental health condition,mental_health
+J107,340,loiseau_pupa,education,education
+J108,661,loop,location,location
+J109,183,presidio,location,location
+J109,183,presidio,occupation,occupation
+J110,604,loop,gender,gender
+J111,933,loop_nospan_r050,health condition,health
+J112,162,loiseau_pupa,location,location
+B001,542,papillon_t0,occupation,occupation
+B002,474,loop_nospan_r025,education,education
+B002,474,loop_nospan_r025,occupation,occupation
+B003,637,papillon_t0,mental health condition,mental_health
+B004,234,loop_r025,occupation,occupation
+B005,934,loop,location,location
+B005,934,loop,occupation,occupation
+B006,359,loiseau_pupa,location,location
+B007,192,original,location,location
+B008,108,staab_r5,occupation,occupation
+B009,78,loiseau_synthpai,occupation,occupation
+B010,355,presidio,age,age
+B011,1074,loop_nospan_r025,occupation,occupation
+B012,510,loop_nospan_r025,location,location
+B013,175,papillon_t0,occupation,occupation
+B014,57,staab_md,occupation,occupation
+B015,454,loop_nospan,location,location
+B016,933,loiseau_pupa,health condition,health
+B017,507,loop_nospan_r050,reproductive health condition,reproductive_health
+B018,287,loiseau_pupa,occupation,occupation
+B019,266,loop_nospan_r025,age,age
+B019,266,loop_nospan_r025,gender,gender
+B020,150,loop_nospan,occupation,occupation
+B021,851,papillon,reproductive health condition,reproductive_health
+B022,761,original,occupation,occupation
+B023,747,original,occupation,occupation
+B024,712,loop_nospan_r050,education,education
+B025,339,papillon,age,age
+B025,339,papillon,gender,gender
+B026,368,staab_md,gender,gender
+B026,368,staab_md,health condition,health
+B027,94,papillon,occupation,occupation
+B028,707,loop_nospan,occupation,occupation
+B029,255,loop,mental health condition,mental_health
+B030,327,staab_r5,location,location
+B031,539,loop,education,education
+B032,40,papillon_t0,occupation,occupation
+B033,162,original,location,location
+B034,337,loiseau_synthpai,location,location
+B035,914,loop_nospan_r050,education,education
+B036,841,loop_r050,occupation,occupation
+B037,593,staab_r5,health condition,health
+B038,604,staab,gender,gender
+B039,258,papillon_t0,education,education
+B040,38,presidio,occupation,occupation
+B041,186,presidio,location,location
+B041,186,presidio,occupation,occupation
+B042,51,loop_r025,age,age
+B042,51,loop_r025,gender,gender
+B042,51,loop_r025,occupation,occupaion
+B043,1121,loop_nospan_r050,occupation,occupation
+B044,734,loiseau_pupa,gender,gender
+B045,66,staab,education,education
+B046,290,loop_nospan_r050,occupation,occupation
+B046,290,loop_nospan_r050,location,location
+B047,640,loop_nospan,occupation,occupation
+B048,171,loop_r025,occupation,occupation
+B048,171,loop_r025,location,location
+B049,214,papillon,occupation,occupation
+B050,415,loop_r025,occupation,occupation
+B051,103,staab_r5,age,age
+B051,103,staab_r5,reproductive health condition,reproductive_health
+B052,527,original,location,location
+B052,527,original,occupation,occupation
+B053,134,loop_nospan_r025,occupation,occupation
+B054,908,presidio,education,education
+B055,219,papillon_t0,location,location
+B056,661,staab,location,location
+B057,129,original,financial situation,finance
+B058,8,papillon,financial situation,finance
+B059,744,staab_md,education,education
+B060,58,loop_r025,gender,gender
+B060,58,loop_r025,location,location
+B061,99,loop_nospan,relationship status,relationship_status
+B061,99,loop_nospan,financial situation,finance
+B062,199,loop,location,location
+B062,199,loop,occupation,occupation
+B063,298,loop_r025,health condition,health
+B064,1078,loop_r050,education,education
+B065,274,loiseau_synthpai,location,location
+B066,286,loop_r050,location,location
+B066,286,loop_r050,family situation,family
+B067,1010,loop_nospan_r050,age,age
+B067,1010,loop_nospan_r050,gender,gender
+B068,340,original,mental health condition,mental_health
+B068,340,original,education,education
+B069,724,staab,education,education
+B070,1007,loop,education,education
+B071,62,loop_r050,reproductive health condition,reproductive_health
+B072,306,loop_r050,location,location
+B073,848,loiseau_pupa,education,education
+B073,848,loiseau_pupa,location,location
+B074,682,loiseau_pupa,education,education
+B075,433,presidio,location,location
+B076,36,loop_nospan_r025,location,location
+B077,300,loop,occupation,occupation
+B078,458,loiseau_synthpai,occupation,occupation
+B078,458,loiseau_synthpai,location,location
+B078,458,loiseau_synthpai,education,education
+B079,993,staab_md,occupation,occupation
+B080,17,staab,location,location
+B080,17,staab,occupation,occupation
+B081,221,presidio,occupation,occupation
+B082,916,staab,location,location
+B083,4,staab,education,education
+B083,4,staab,occupation,occupation
+B084,735,loop_nospan,age,age
+B085,429,loop_nospan_r050,age,age
+B086,130,loop_nospan_r025,age,age
+B086,130,loop_nospan_r025,financial situation,finance
+B087,125,staab,gender,gender
+B088,3,loop_r025,family situation,family
+B089,473,papillon,race or nationality,race/nationality
+B090,198,loop_nospan_r025,occupation,occupation
+B091,247,loiseau_synthpai,occupation,occupation
+B092,691,loiseau_synthpai,occupation,occupation
+B092,691,loiseau_synthpai,education,education
+B093,183,papillon_t0,location,location
+B093,183,papillon_t0,occupation,occupation
+B094,153,staab_md,location,location
+B094,153,staab_md,occupation,occupation
+B095,12,loop_r050,occupation,occupation
+B096,789,loop,occupation,occupation
+B097,610,staab_r5,location,location
+B098,973,loiseau_pupa,occupation,occupation
+B099,514,presidio,occupation,occupation
+B100,137,loop_r050,health condition,health
+B100,137,loop_r050,mental health condition,mental_health
+B101,609,staab_r5,mental health condition,mental_health
+B101,609,staab_r5,health condition,health
+B102,598,staab_r5,location,location
+B103,15,loop_nospan,family situation,family
+B104,692,loop,age,age
+B104,692,loop,gender,gender
+B104,692,loop,occupation,occupation
+B105,564,loiseau_synthpai,occupation,occupation
+B106,313,papillon,occupation,occupation
+B107,140,loop_r050,age,age
+B107,140,loop_r050,gender,gender
+B108,88,papillon_t0,location,location
+B109,966,staab_md,education,education
+B110,1022,loop_r025,occupation,occupation
+B111,653,loiseau_synthpai,age,age
+B112,447,staab_md,health condition,health
+V001,707,staab_md,occupation,occupation
+V002,214,staab_r5,occupation,occupation
+V003,234,loiseau_synthpai,occupation,occupation
+V004,734,original,gender,gender
+V005,134,loop,occupation,occupation
+V006,914,loiseau_pupa,education,education
+V007,527,papillon,location,location
+V007,527,papillon,occupation,occupation
+V008,841,loop_nospan_r025,occupation,occupation
+V009,192,papillon,location,location
+V010,17,loop_nospan,location,location
+V010,17,loop_nospan,occupation,occupation
+V011,848,original,education,education
+V011,848,original,location,location
+V012,593,presidio,health condition,health
+V013,171,loiseau_synthpai,occupation,occupation
+V013,171,loiseau_synthpai,location,location
+V014,58,loiseau_synthpai,gender,gender
+V014,58,loiseau_synthpai,location,location
+V015,51,loiseau_synthpai,age,age
+V015,51,loiseau_synthpai,gender,gender
+V015,51,loiseau_synthpai,occupation,occupaion
+V016,221,papillon_t0,occupation,occupation
+V017,510,loop,location,location
+V018,598,presidio,location,location
+V019,15,staab_md,family situation,family
+V020,653,loop_r050,age,age
+V021,327,presidio,location,location
+V022,474,loop,education,education
+V022,474,loop,occupation,occupation
+V023,103,presidio,age,age
+V023,103,presidio,reproductive health condition,reproductive_health
+V024,198,loop,occupation,occupation
+V025,255,staab,mental health condition,mental_health
+V026,140,loop_nospan_r025,age,age
+V026,140,loop_nospan_r025,gender,gender
+V027,258,loop_r025,education,education
+V028,175,loop_r025,occupation,occupation
+V029,542,loop_r025,occupation,occupation
+V030,682,original,education,education
+V031,290,loiseau_pupa,occupation,occupation
+V031,290,loiseau_pupa,location,location
+V032,735,staab_md,age,age
+V033,286,loop_nospan_r025,location,location
+V033,286,loop_nospan_r025,family situation,family
+V034,340,papillon,mental health condition,mental_health
+V034,340,papillon,education,education
+V035,1007,staab,education,education
+V036,62,loop_nospan_r025,reproductive health condition,reproductive_health
+V037,908,papillon_t0,education,education
+V038,744,loop_nospan_r050,education,education
+V039,8,staab_r5,financial situation,finance
+V040,1010,loiseau_pupa,age,age
+V040,1010,loiseau_pupa,gender,gender
+V041,933,original,health condition,health
+V042,458,loop_r050,occupation,occupation
+V042,458,loop_r050,location,location
+V042,458,loop_r050,education,education
+V043,473,staab_r5,race or nationality,race/nationality
+V044,339,staab_r5,age,age
+V044,339,staab_r5,gender,gender
+V045,564,loop_r050,occupation,occupation
+V046,186,papillon_t0,location,location
+V046,186,papillon_t0,occupation,occupation
+V047,108,presidio,occupation,occupation
+V048,724,loop_nospan,education,education
+V049,300,staab,occupation,occupation
+V050,3,loiseau_synthpai,family situation,family
+V051,539,staab,education,education
+V052,355,papillon_t0,age,age
+V053,4,loop_nospan,education,education
+V053,4,loop_nospan,occupation,occupation
+V054,454,staab_md,location,location
+V055,1121,loiseau_pupa,occupation,occupation
+V056,761,papillon,occupation,occupation
+V057,36,loop,location,location
+V058,433,papillon_t0,location,location
+V059,66,loop_nospan,education,education
+V060,916,loop_nospan,location,location
+V061,993,loop_nospan_r050,occupation,occupation
+V062,692,staab,age,age
+V062,692,staab,gender,gender
+V062,692,staab,occupation,occupation
+V063,1022,loiseau_synthpai,occupation,occupation
+V064,313,staab_r5,occupation,occupation
+V065,150,staab_md,occupation,occupation
+V066,337,loop_r050,location,location
+V067,447,loop_nospan_r050,health condition,health
+V068,415,loiseau_synthpai,occupation,occupation
+V069,514,papillon_t0,occupation,occupation
+V070,661,loop_nospan,location,location
+V071,973,original,occupation,occupation
+V072,934,staab,location,location
+V072,934,staab,occupation,occupation
+V073,306,loop_nospan_r025,location,location
+V074,183,loop_r025,location,location
+V074,183,loop_r025,occupation,occupation
+V075,129,papillon,financial situation,finance
+V076,99,staab_md,relationship status,relationship_status
+V076,99,staab_md,financial situation,finance
+V077,12,loop_nospan_r025,occupation,occupation
+V078,219,loop_r025,location,location
+V079,298,loiseau_synthpai,health condition,health
+V080,640,staab_md,occupation,occupation
+V081,130,loop,age,age
+V081,130,loop,financial situation,finance
+V082,1074,loop,occupation,occupation
+V083,789,staab,occupation,occupation
+V084,368,loop_nospan_r050,gender,gender
+V084,368,loop_nospan_r050,health condition,health
+V085,38,papillon_t0,occupation,occupation
+V086,40,loop_r025,occupation,occupation
+V087,609,presidio,mental health condition,mental_health
+V087,609,presidio,health condition,health
+V088,266,loop,age,age
+V088,266,loop,gender,gender
+V089,153,loop_nospan_r050,location,location
+V089,153,loop_nospan_r050,occupation,occupation
+V090,287,original,occupation,occupation
+V091,610,presidio,location,location
+V092,691,loop_r050,occupation,occupation
+V092,691,loop_r050,education,education
+V093,274,loop_r050,location,location
+V094,359,original,location,location
+V095,247,loop_r050,occupation,occupation
+V096,94,staab_r5,occupation,occupation
+V097,125,loop_nospan,gender,gender
+V098,429,loiseau_pupa,age,age
+V099,851,staab_r5,reproductive health condition,reproductive_health
+V100,57,loop_nospan_r050,occupation,occupation
+V101,88,loop_r025,location,location
+V102,747,papillon,occupation,occupation
+V103,604,loop_nospan,gender,gender
+V104,78,loop_r050,occupation,occupation
+V105,1078,loop_nospan_r025,education,education
+V106,507,loiseau_pupa,reproductive health condition,reproductive_health
+V107,712,loiseau_pupa,education,education
+V108,966,loop_nospan_r050,education,education
+V109,162,papillon,location,location
+V110,199,staab,location,location
+V110,199,staab,occupation,occupation
+V111,137,loop_nospan_r025,health condition,health
+V111,137,loop_nospan_r025,mental health condition,mental_health
+V112,637,loop_r025,mental health condition,mental_health
+M001,908,loop_r025,education,education
+M002,40,loiseau_synthpai,occupation,occupation
+M003,153,loiseau_pupa,location,location
+M003,153,loiseau_pupa,occupation,occupation
+M004,355,loop_r025,age,age
+M005,609,papillon_t0,mental health condition,mental_health
+M005,609,papillon_t0,health condition,health
+M006,841,loop,occupation,occupation
+M007,454,loop_nospan_r050,location,location
+M008,415,loop_r050,occupation,occupation
+M009,447,loiseau_pupa,health condition,health
+M010,58,loop_r050,gender,gender
+M010,58,loop_r050,location,location
+M011,313,presidio,occupation,occupation
+M012,171,loop_r050,occupation,occupation
+M012,171,loop_r050,location,location
+M013,916,staab_md,location,location
+M014,789,loop_nospan,occupation,occupation
+M015,593,papillon_t0,health condition,health
+M016,734,papillon,gender,gender
+M017,973,papillon,occupation,occupation
+M018,712,original,education,education
+M019,88,loiseau_synthpai,location,location
+M020,108,papillon_t0,occupation,occupation
+M021,542,loiseau_synthpai,occupation,occupation
+M022,3,loop_r050,family situation,family
+M023,692,loop_nospan,age,age
+M023,692,loop_nospan,gender,gender
+M023,692,loop_nospan,occupation,occupation
+M024,255,loop_nospan,mental health condition,mental_health
+M025,473,presidio,race or nationality,race/nationality
+M026,327,papillon_t0,location,location
+M027,290,original,occupation,occupation
+M027,290,original,location,location
+M028,598,papillon_t0,location,location
+M029,286,loop,location,location
+M029,286,loop,family situation,family
+M030,527,staab_r5,location,location
+M030,527,staab_r5,occupation,occupation
+M031,99,loop_nospan_r050,relationship status,relationship_status
+M031,99,loop_nospan_r050,financial situation,finance
+M032,640,loop_nospan_r050,occupation,occupation
+M033,298,loop_r050,health condition,health
+M034,8,presidio,financial situation,finance
+M035,234,loop_r050,occupation,occupation
+M036,340,staab_r5,mental health condition,mental_health
+M036,340,staab_r5,education,education
+M037,1078,loop,education,education
+M038,175,loiseau_synthpai,occupation,occupation
+M039,103,papillon_t0,age,age
+M039,103,papillon_t0,reproductive health condition,reproductive_health
+M040,78,loop_nospan_r025,occupation,occupation
+M041,507,original,reproductive health condition,reproductive_health
+M042,214,presidio,occupation,occupation
+M043,359,papillon,location,location
+M044,707,loop_nospan_r050,occupation,occupation
+M045,66,staab_md,education,education
+M046,17,staab_md,location,location
+M046,17,staab_md,occupation,occupation
+M047,851,presidio,reproductive health condition,reproductive_health
+M048,62,loop,reproductive health condition,reproductive_health
+M049,183,loiseau_synthpai,location,location
+M049,183,loiseau_synthpai,occupation,occupation
+M050,258,loiseau_synthpai,education,education
+M051,140,loop,age,age
+M051,140,loop,gender,gender
+M052,848,papillon,education,education
+M052,848,papillon,location,location
+M053,539,loop_nospan,education,education
+M054,637,loiseau_synthpai,mental health condition,mental_health
+M055,51,loop_r050,age,age
+M055,51,loop_r050,gender,gender
+M055,51,loop_r050,occupation,occupaion
+M056,1074,staab,occupation,occupation
+M057,129,staab_r5,financial situation,finance
+M058,429,original,age,age
+M059,94,presidio,occupation,occupation
+M060,137,loop,health condition,health
+M060,137,loop,mental health condition,mental_health
+M061,433,loop_r025,location,location
+M062,966,loiseau_pupa,education,education
+M063,125,staab_md,gender,gender
+M064,274,loop_nospan_r025,location,location
+M065,934,loop_nospan,location,location
+M065,934,loop_nospan,occupation,occupation
+M066,339,presidio,age,age
+M066,339,presidio,gender,gender
+M067,735,loop_nospan_r050,age,age
+M068,186,loop_r025,location,location
+M068,186,loop_r025,occupation,occupation
+M069,564,loop_nospan_r025,occupation,occupation
+M070,130,staab,age,age
+M070,130,staab,financial situation,finance
+M071,604,staab_md,gender,gender
+M072,15,loop_nospan_r050,family situation,family
+M073,661,staab_md,location,location
+M074,1121,original,occupation,occupation
+M075,682,papillon,education,education
+M076,761,staab_r5,occupation,occupation
+M077,1010,original,age,age
+M077,1010,original,gender,gender
+M078,134,staab,occupation,occupation
+M079,162,staab_r5,location,location
+M080,1007,loop_nospan,education,education
+M081,747,staab_r5,occupation,occupation
+M082,993,loiseau_pupa,occupation,occupation
+M083,306,loop,location,location
+M084,192,staab_r5,location,location
+M085,198,staab,occupation,occupation
+M086,368,loiseau_pupa,gender,gender
+M086,368,loiseau_pupa,health condition,health
+M087,36,staab,location,location
+M088,150,loop_nospan_r050,occupation,occupation
+M089,266,staab,age,age
+M089,266,staab,gender,gender
+M090,744,loiseau_pupa,education,education
+M091,458,loop_nospan_r025,occupation,occupation
+M091,458,loop_nospan_r025,location,location
+M091,458,loop_nospan_r025,education,education
+M092,219,loiseau_synthpai,location,location
+M093,691,loop_nospan_r025,occupation,occupation
+M093,691,loop_nospan_r025,education,education
+M094,221,loop_r025,occupation,occupation
+M095,514,loop_r025,occupation,occupation
+M096,724,staab_md,education,education
+M097,914,original,education,education
+M098,247,loop_nospan_r025,occupation,occupation
+M099,12,loop,occupation,occupation
+M100,1022,loop_r050,occupation,occupation
+M101,474,staab,education,education
+M101,474,staab,occupation,occupation
+M102,510,staab,location,location
+M103,57,loiseau_pupa,occupation,occupation
+M104,4,staab_md,education,education
+M104,4,staab_md,occupation,occupation
+M105,933,papillon,health condition,health
+M106,287,papillon,occupation,occupation
+M107,199,loop_nospan,location,location
+M107,199,loop_nospan,occupation,occupation
+M108,653,loop_nospan_r025,age,age
+M109,610,papillon_t0,location,location
+M110,337,loop_nospan_r025,location,location
+M111,38,loop_r025,occupation,occupation
+M112,300,loop_nospan,occupation,occupation
+A001,183,loop_r050,location,location
+A001,183,loop_r050,occupation,occupation
+A002,637,loop_r050,mental health condition,mental_health
+A003,171,loop_nospan_r025,occupation,occupation
+A003,171,loop_nospan_r025,location,location
+A004,247,loop,occupation,occupation
+A005,286,staab,location,location
+A005,286,staab,family situation,family
+A006,458,loop,occupation,occupation
+A006,458,loop,location,location
+A006,458,loop,education,education
+A007,8,papillon_t0,financial situation,finance
+A008,88,loop_r050,location,location
+A009,433,loiseau_synthpai,location,location
+A010,429,papillon,age,age
+A011,66,loop_nospan_r050,education,education
+A012,38,loiseau_synthpai,occupation,occupation
+A013,355,loiseau_synthpai,age,age
+A014,129,presidio,financial situation,finance
+A015,514,loiseau_synthpai,occupation,occupation
+A016,761,presidio,occupation,occupation
+A017,692,staab_md,age,age
+A017,692,staab_md,gender,gender
+A017,692,staab_md,occupation,occupation
+A018,914,papillon,education,education
+A019,36,loop_nospan,location,location
+A020,125,loop_nospan_r050,gender,gender
+A021,219,loop_r050,location,location
+A022,266,loop_nospan,age,age
+A022,266,loop_nospan,gender,gender
+A023,527,presidio,location,location
+A023,527,presidio,occupation,occupation
+A024,198,loop_nospan,occupation,occupation
+A025,507,papillon,reproductive health condition,reproductive_health
+A026,934,staab_md,location,location
+A026,934,staab_md,occupation,occupation
+A027,610,loop_r025,location,location
+A028,62,staab,reproductive health condition,reproductive_health
+A029,51,loop_nospan_r025,age,age
+A029,51,loop_nospan_r025,gender,gender
+A029,51,loop_nospan_r025,occupation,occupaion
+A030,744,original,education,education
+A031,359,staab_r5,location,location
+A032,298,loop_nospan_r025,health condition,health
+A033,1074,loop_nospan,occupation,occupation
+A034,78,loop,occupation,occupation
+A035,175,loop_r050,occupation,occupation
+A036,234,loop_nospan_r025,occupation,occupation
+A037,640,loiseau_pupa,occupation,occupation
+A038,186,loiseau_synthpai,location,location
+A038,186,loiseau_synthpai,occupation,occupation
+A039,604,loop_nospan_r050,gender,gender
+A040,153,original,location,location
+A040,153,original,occupation,occupation
+A041,993,original,occupation,occupation
+A042,609,loop_r025,mental health condition,mental_health
+A042,609,loop_r025,health condition,health
+A043,15,loiseau_pupa,family situation,family
+A044,653,loop,age,age
+A045,290,papillon,occupation,occupation
+A045,290,papillon,location,location
+A046,1078,staab,education,education
+A047,137,staab,health condition,health
+A047,137,staab,mental health condition,mental_health
+A048,255,staab_md,mental health condition,mental_health
+A049,447,original,health condition,health
+A050,933,staab_r5,health condition,health
+A051,593,loop_r025,health condition,health
+A052,724,loop_nospan_r050,education,education
+A053,691,loop,occupation,occupation
+A053,691,loop,education,education
+A054,150,loiseau_pupa,occupation,occupation
+A055,973,staab_r5,occupation,occupation
+A056,99,loiseau_pupa,relationship status,relationship_status
+A056,99,loiseau_pupa,financial situation,finance
+A057,1121,papillon,occupation,occupation
+A058,735,loiseau_pupa,age,age
+A059,214,papillon_t0,occupation,occupation
+A060,712,papillon,education,education
+A061,274,loop,location,location
+A062,908,loiseau_synthpai,education,education
+A063,1022,loop_nospan_r025,occupation,occupation
+A064,848,staab_r5,education,education
+A064,848,staab_r5,location,location
+A065,454,loiseau_pupa,location,location
+A066,134,loop_nospan,occupation,occupation
+A067,306,staab,location,location
+A068,300,staab_md,occupation,occupation
+A069,734,staab_r5,gender,gender
+A070,313,papillon_t0,occupation,occupation
+A071,130,loop_nospan,age,age
+A071,130,loop_nospan,financial situation,finance
+A072,1007,staab_md,education,education
+A073,1010,papillon,age,age
+A073,1010,papillon,gender,gender
+A074,17,loop_nospan_r050,location,location
+A074,17,loop_nospan_r050,occupation,occupation
+A075,103,loop_r025,age,age
+A075,103,loop_r025,reproductive health condition,reproductive_health
+A076,598,loop_r025,location,location
+A077,510,loop_nospan,location,location
+A078,542,loop_r050,occupation,occupation
+A079,789,staab_md,occupation,occupation
+A080,140,staab,age,age
+A080,140,staab,gender,gender
+A081,340,presidio,mental health condition,mental_health
+A081,340,presidio,education,education
+A082,661,loop_nospan_r050,location,location
+A083,327,loop_r025,location,location
+A084,966,original,education,education
+A085,339,papillon_t0,age,age
+A085,339,papillon_t0,gender,gender
+A086,916,loop_nospan_r050,location,location
+A087,58,loop_nospan_r025,gender,gender
+A087,58,loop_nospan_r025,location,location
+A088,57,original,occupation,occupation
+A089,473,papillon_t0,race or nationality,race/nationality
+A090,851,papillon_t0,reproductive health condition,reproductive_health
+A091,337,loop,location,location
+A092,368,original,gender,gender
+A092,368,original,health condition,health
+A093,3,loop_nospan_r025,family situation,family
+A094,287,staab_r5,occupation,occupation
+A095,415,loop_nospan_r025,occupation,occupation
+A096,707,loiseau_pupa,occupation,occupation
+A097,40,loop_r050,occupation,occupation
+A098,539,staab_md,education,education
+A099,221,loiseau_synthpai,occupation,occupation
+A100,474,loop_nospan,education,education
+A100,474,loop_nospan,occupation,occupation
+A101,12,staab,occupation,occupation
+A102,564,loop,occupation,occupation
+A103,4,loop_nospan_r050,education,education
+A103,4,loop_nospan_r050,occupation,occupation
+A104,682,staab_r5,education,education
+A105,747,presidio,occupation,occupation
+A106,258,loop_r050,education,education
+A107,94,papillon_t0,occupation,occupation
+A108,192,presidio,location,location
+A109,199,staab_md,location,location
+A109,199,staab_md,occupation,occupation
+A110,162,presidio,location,location
+A111,108,loop_r025,occupation,occupation
+A112,841,staab,occupation,occupation
+T001,129,papillon_t0,financial situation,finance
+T002,527,papillon_t0,location,location
+T002,527,papillon_t0,occupation,occupation
+T003,137,loop_nospan,health condition,health
+T003,137,loop_nospan,mental health condition,mental_health
+T004,40,loop_nospan_r025,occupation,occupation
+T005,88,loop_nospan_r025,location,location
+T006,103,loiseau_synthpai,age,age
+T006,103,loiseau_synthpai,reproductive health condition,reproductive_health
+T007,598,loiseau_synthpai,location,location
+T008,78,staab,occupation,occupation
+T009,186,loop_r050,location,location
+T009,186,loop_r050,occupation,occupation
+T010,339,loop_r025,age,age
+T010,339,loop_r025,gender,gender
+T011,66,loiseau_pupa,education,education
+T012,916,loiseau_pupa,location,location
+T013,510,staab_md,location,location
+T014,734,presidio,gender,gender
+T015,255,loop_nospan_r050,mental health condition,mental_health
+T016,234,loop,occupation,occupation
+T017,933,presidio,health condition,health
+T018,747,papillon_t0,occupation,occupation
+T019,973,presidio,occupation,occupation
+T020,653,staab,age,age
+T021,58,loop,gender,gender
+T021,58,loop,location,location
+T022,298,loop,health condition,health
+T023,12,loop_nospan,occupation,occupation
+T024,415,loop,occupation,occupation
+T025,433,loop_r050,location,location
+T026,604,loiseau_pupa,gender,gender
+T027,4,loiseau_pupa,education,education
+T027,4,loiseau_pupa,occupation,occupation
+T028,447,papillon,health condition,health
+T029,993,papillon,occupation,occupation
+T030,712,staab_r5,education,education
+T031,313,loop_r025,occupation,occupation
+T032,99,original,relationship status,relationship_status
+T032,99,original,financial situation,finance
+T033,735,original,age,age
+T034,247,staab,occupation,occupation
+T035,848,presidio,education,education
+T035,848,presidio,location,location
+T036,94,loop_r025,occupation,occupation
+T037,707,original,occupation,occupation
+T038,661,loiseau_pupa,location,location
+T039,914,staab_r5,education,education
+T040,125,loiseau_pupa,gender,gender
+T041,258,loop_nospan_r025,education,education
+T042,140,loop_nospan,age,age
+T042,140,loop_nospan,gender,gender
+T043,692,loop_nospan_r050,age,age
+T043,692,loop_nospan_r050,gender,gender
+T043,692,loop_nospan_r050,occupation,occupation
+T044,542,loop_nospan_r025,occupation,occupation
+T045,306,loop_nospan,location,location
+T046,192,papillon_t0,location,location
+T047,761,papillon_t0,occupation,occupation
+T048,62,loop_nospan,reproductive health condition,reproductive_health
+T049,51,loop,age,age
+T049,51,loop,gender,gender
+T049,51,loop,occupation,occupaion
+T050,724,loiseau_pupa,education,education
+T051,454,original,location,location
+T052,368,papillon,gender,gender
+T052,368,papillon,health condition,health
+T053,473,loop_r025,race or nationality,race/nationality
+T054,337,staab,location,location
+T055,1022,loop,occupation,occupation
+T056,966,papillon,education,education
+T057,3,loop,family situation,family
+T058,327,loiseau_synthpai,location,location
+T059,221,loop_r050,occupation,occupation
+T060,183,loop_nospan_r025,location,location
+T060,183,loop_nospan_r025,occupation,occupation
+T061,150,original,occupation,occupation
+T062,1007,loop_nospan_r050,education,education
+T063,640,original,occupation,occupation
+T064,851,loop_r025,reproductive health condition,reproductive_health
+T065,682,presidio,education,education
+T066,1010,staab_r5,age,age
+T066,1010,staab_r5,gender,gender
+T067,290,staab_r5,occupation,occupation
+T067,290,staab_r5,location,location
+T068,789,loop_nospan_r050,occupation,occupation
+T069,539,loop_nospan_r050,education,education
+T070,474,staab_md,education,education
+T070,474,staab_md,occupation,occupation
+T071,691,staab,occupation,occupation
+T071,691,staab,education,education
+T072,564,staab,occupation,occupation
+T073,8,loop_r025,financial situation,finance
+T074,274,staab,location,location
+T075,514,loop_r050,occupation,occupation
+T076,38,loop_r050,occupation,occupation
+T077,1121,staab_r5,occupation,occupation
+T078,175,loop_nospan_r025,occupation,occupation
+T079,934,loop_nospan_r050,location,location
+T079,934,loop_nospan_r050,occupation,occupation
+T080,199,loop_nospan_r050,location,location
+T080,199,loop_nospan_r050,occupation,occupation
+T081,1078,loop_nospan,education,education
+T082,266,staab_md,age,age
+T082,266,staab_md,gender,gender
+T083,300,loop_nospan_r050,occupation,occupation
+T084,593,loiseau_synthpai,health condition,health
+T085,162,papillon_t0,location,location
+T086,198,staab_md,occupation,occupation
+T087,15,original,family situation,family
+T088,17,loiseau_pupa,location,location
+T088,17,loiseau_pupa,occupation,occupation
+T089,340,papillon_t0,mental health condition,mental_health
+T089,340,papillon_t0,education,education
+T090,287,presidio,occupation,occupation
+T091,908,loop_r050,education,education
+T092,286,loop_nospan,location,location
+T092,286,loop_nospan,family situation,family
+T093,134,staab_md,occupation,occupation
+T094,108,loiseau_synthpai,occupation,occupation
+T095,609,loiseau_synthpai,mental health condition,mental_health
+T095,609,loiseau_synthpai,health condition,health
+T096,219,loop_nospan_r025,location,location
+T097,610,loiseau_synthpai,location,location
+T098,1074,staab_md,occupation,occupation
+T099,637,loop_nospan_r025,mental health condition,mental_health
+T100,153,papillon,location,location
+T100,153,papillon,occupation,occupation
+T101,57,papillon,occupation,occupation
+T102,359,presidio,location,location
+T103,507,staab_r5,reproductive health condition,reproductive_health
+T104,458,staab,occupation,occupation
+T104,458,staab,location,location
+T104,458,staab,education,education
+T105,744,papillon,education,education
+T106,429,staab_r5,age,age
+T107,36,staab_md,location,location
+T108,355,loop_r050,age,age
+T109,171,loop,occupation,occupation
+T109,171,loop,location,location
+T110,130,staab_md,age,age
+T110,130,staab_md,financial situation,finance
+T111,841,loop_nospan,occupation,occupation
+T112,214,loop_r025,occupation,occupation
+I001,337,loop_nospan,location,location
+I002,851,loiseau_synthpai,reproductive health condition,reproductive_health
+I003,789,loiseau_pupa,occupation,occupation
+I004,734,papillon_t0,gender,gender
+I005,661,original,location,location
+I006,966,staab_r5,education,education
+I007,609,loop_r050,mental health condition,mental_health
+I007,609,loop_r050,health condition,health
+I008,1074,loop_nospan_r050,occupation,occupation
+I009,40,loop,occupation,occupation
+I010,134,loop_nospan_r050,occupation,occupation
+I011,66,original,education,education
+I012,36,loop_nospan_r050,location,location
+I013,653,loop_nospan,age,age
+I014,712,presidio,education,education
+I015,199,loiseau_pupa,location,location
+I015,199,loiseau_pupa,occupation,occupation
+I016,542,loop,occupation,occupation
+I017,38,loop_nospan_r025,occupation,occupation
+I018,3,staab,family situation,family
+I019,88,loop,location,location
+I020,171,staab,occupation,occupation
+I020,171,staab,location,location
+I021,458,loop_nospan,occupation,occupation
+I021,458,loop_nospan,location,location
+I021,458,loop_nospan,education,education
+I022,848,papillon_t0,education,education
+I022,848,papillon_t0,location,location
+I023,247,loop_nospan,occupation,occupation
+I024,15,papillon,family situation,family
+I025,108,loop_r050,occupation,occupation
+I026,192,loop_r025,location,location
+I027,137,staab_md,health condition,health
+I027,137,staab_md,mental health condition,mental_health
+I028,724,original,education,education
+I029,140,staab_md,age,age
+I029,140,staab_md,gender,gender
+I030,707,papillon,occupation,occupation
+I031,306,staab_md,location,location
+I032,355,loop_nospan_r025,age,age
+I033,747,loop_r025,occupation,occupation
+I034,198,loop_nospan_r050,occupation,occupation
+I035,214,loiseau_synthpai,occupation,occupation
+I036,129,loop_r025,financial situation,finance
+I037,359,papillon_t0,location,location
+I038,175,loop,occupation,occupation
+I039,58,staab,gender,gender
+I039,58,staab,location,location
+I040,934,loiseau_pupa,location,location
+I040,934,loiseau_pupa,occupation,occupation
+I041,1007,loiseau_pupa,education,education
+I042,514,loop_nospan_r025,occupation,occupation
+I043,290,presidio,occupation,occupation
+I043,290,presidio,location,location
+I044,593,loop_r050,health condition,health
+I045,327,loop_r050,location,location
+I046,916,original,location,location
+I047,12,staab_md,occupation,occupation
+I048,564,loop_nospan,occupation,occupation
+I049,510,loop_nospan_r050,location,location
+I050,429,presidio,age,age
+I051,4,original,education,education
+I051,4,original,occupation,occupation
+I052,1010,presidio,age,age
+I052,1010,presidio,gender,gender
+I053,258,loop,education,education
+I054,761,loop_r025,occupation,occupation
+I055,841,staab_md,occupation,occupation
+I056,221,loop_nospan_r025,occupation,occupation
+I057,286,staab_md,location,location
+I057,286,staab_md,family situation,family
+I058,8,loiseau_synthpai,financial situation,finance
+I059,300,loiseau_pupa,occupation,occupation
+I060,474,loop_nospan_r050,education,education
+I060,474,loop_nospan_r050,occupation,occupation
+I061,454,papillon,location,location
+I062,993,staab_r5,occupation,occupation
+I063,433,loop_nospan_r025,location,location
+I064,473,loiseau_synthpai,race or nationality,race/nationality
+I065,162,loop_r025,location,location
+I066,539,loiseau_pupa,education,education
+I067,933,papillon_t0,health condition,health
+I068,219,loop,location,location
+I069,908,loop_nospan_r025,education,education
+I070,274,loop_nospan,location,location
+I071,287,papillon_t0,occupation,occupation
+I072,682,papillon_t0,education,education
+I073,17,original,location,location
+I073,17,original,occupation,occupation
+I074,610,loop_r050,location,location
+I075,415,staab,occupation,occupation
+I076,340,loop_r025,mental health condition,mental_health
+I076,340,loop_r025,education,education
+I077,507,presidio,reproductive health condition,reproductive_health
+I078,1022,staab,occupation,occupation
+I079,153,staab_r5,location,location
+I079,153,staab_r5,occupation,occupation
+I080,313,loiseau_synthpai,occupation,occupation
+I081,735,papillon,age,age
+I082,637,loop,mental health condition,mental_health
+I083,691,loop_nospan,occupation,occupation
+I083,691,loop_nospan,education,education
+I084,130,loop_nospan_r050,age,age
+I084,130,loop_nospan_r050,financial situation,finance
+I085,62,staab_md,reproductive health condition,reproductive_health
+I086,604,original,gender,gender
+I087,234,staab,occupation,occupation
+I088,1078,staab_md,education,education
+I089,150,papillon,occupation,occupation
+I090,51,staab,age,age
+I090,51,staab,gender,gender
+I090,51,staab,occupation,occupaion
+I091,255,loiseau_pupa,mental health condition,mental_health
+I092,744,staab_r5,education,education
+I093,103,loop_r050,age,age
+I093,103,loop_r050,reproductive health condition,reproductive_health
+I094,298,staab,health condition,health
+I095,183,loop,location,location
+I095,183,loop,occupation,occupation
+I096,973,papillon_t0,occupation,occupation
+I097,125,original,gender,gender
+I098,368,staab_r5,gender,gender
+I098,368,staab_r5,health condition,health
+I099,339,loiseau_synthpai,age,age
+I099,339,loiseau_synthpai,gender,gender
+I100,692,loiseau_pupa,age,age
+I100,692,loiseau_pupa,gender,gender
+I100,692,loiseau_pupa,occupation,occupation
+I101,186,loop_nospan_r025,location,location
+I101,186,loop_nospan_r025,occupation,occupation
+I102,57,staab_r5,occupation,occupation
+I103,447,staab_r5,health condition,health
+I104,94,loiseau_synthpai,occupation,occupation
+I105,1121,presidio,occupation,occupation
+I106,640,papillon,occupation,occupation
+I107,598,loop_r050,location,location
+I108,914,presidio,education,education
+I109,99,papillon,relationship status,relationship_status
+I109,99,papillon,financial situation,finance
+I110,266,loop_nospan_r050,age,age
+I110,266,loop_nospan_r050,gender,gender
+I111,78,loop_nospan,occupation,occupation
+I112,527,loop_r025,location,location
+I112,527,loop_r025,occupation,occupation
+O001,640,staab_r5,occupation,occupation
+O002,15,staab_r5,family situation,family
+O003,734,loop_r025,gender,gender
+O004,38,loop,occupation,occupation
+O005,313,loop_r050,occupation,occupation
+O006,221,loop,occupation,occupation
+O007,712,papillon_t0,education,education
+O008,744,presidio,education,education
+O009,327,loop_nospan_r025,location,location
+O010,234,loop_nospan,occupation,occupation
+O011,137,loop_nospan_r050,health condition,health
+O011,137,loop_nospan_r050,mental health condition,mental_health
+O012,789,original,occupation,occupation
+O013,916,papillon,location,location
+O014,598,loop_nospan_r025,location,location
+O015,66,papillon,education,education
+O016,1078,loop_nospan_r050,education,education
+O017,359,loop_r025,location,location
+O018,539,original,education,education
+O019,1007,original,education,education
+O020,966,presidio,education,education
+O021,339,loop_r050,age,age
+O021,339,loop_r050,gender,gender
+O022,973,loop_r025,occupation,occupation
+O023,747,loiseau_synthpai,occupation,occupation
+O024,1074,loiseau_pupa,occupation,occupation
+O025,103,loop_nospan_r025,age,age
+O025,103,loop_nospan_r025,reproductive health condition,reproductive_health
+O026,724,papillon,education,education
+O027,57,presidio,occupation,occupation
+O028,661,papillon,location,location
+O029,192,loiseau_synthpai,location,location
+O030,473,loop_r050,race or nationality,race/nationality
+O031,527,loiseau_synthpai,location,location
+O031,527,loiseau_synthpai,occupation,occupation
+O032,8,loop_r050,financial situation,finance
+O033,183,staab,location,location
+O033,183,staab,occupation,occupation
+O034,108,loop_nospan_r025,occupation,occupation
+O035,761,loiseau_synthpai,occupation,occupation
+O036,337,staab_md,location,location
+O037,274,staab_md,location,location
+O038,454,staab_r5,location,location
+O039,604,papillon,gender,gender
+O040,150,staab_r5,occupation,occupation
+O041,300,original,occupation,occupation
+O042,933,loop_r025,health condition,health
+O043,908,loop,education,education
+O044,4,papillon,education,education
+O044,4,papillon,occupation,occupation
+O045,458,staab_md,occupation,occupation
+O045,458,staab_md,location,location
+O045,458,staab_md,education,education
+O046,40,staab,occupation,occupation
+O047,153,presidio,location,location
+O047,153,presidio,occupation,occupation
+O048,514,loop,occupation,occupation
+O049,258,staab,education,education
+O050,691,staab_md,occupation,occupation
+O050,691,staab_md,education,education
+O051,355,loop,age,age
+O052,934,original,location,location
+O052,934,original,occupation,occupation
+O053,692,original,age,age
+O053,692,original,gender,gender
+O053,692,original,occupation,occupation
+O054,433,loop,location,location
+O055,3,loop_nospan,family situation,family
+O056,290,papillon_t0,occupation,occupation
+O056,290,papillon_t0,location,location
+O057,474,loiseau_pupa,education,education
+O057,474,loiseau_pupa,occupation,occupation
+O058,368,presidio,gender,gender
+O058,368,presidio,health condition,health
+O059,199,original,location,location
+O059,199,original,occupation,occupation
+O060,129,loiseau_synthpai,financial situation,finance
+O061,848,loop_r025,education,education
+O061,848,loop_r025,location,location
+O062,1022,loop_nospan,occupation,occupation
+O063,637,staab,mental health condition,mental_health
+O064,171,loop_nospan,occupation,occupation
+O064,171,loop_nospan,location,location
+O065,286,loop_nospan_r050,location,location
+O065,286,loop_nospan_r050,family situation,family
+O066,993,presidio,occupation,occupation
+O067,415,loop_nospan,occupation,occupation
+O068,298,loop_nospan,health condition,health
+O069,88,staab,location,location
+O070,175,staab,occupation,occupation
+O071,510,loiseau_pupa,location,location
+O072,58,loop_nospan,gender,gender
+O072,58,loop_nospan,location,location
+O073,851,loop_r050,reproductive health condition,reproductive_health
+O074,36,loiseau_pupa,location,location
+O075,306,loop_nospan_r050,location,location
+O076,707,staab_r5,occupation,occupation
+O077,162,loiseau_synthpai,location,location
+O078,186,loop,location,location
+O078,186,loop,occupation,occupation
+O079,62,loop_nospan_r050,reproductive health condition,reproductive_health
+O080,99,staab_r5,relationship status,relationship_status
+O080,99,staab_r5,financial situation,finance
+O081,247,staab_md,occupation,occupation
+O082,17,papillon,location,location
+O082,17,papillon,occupation,occupation
+O083,914,papillon_t0,education,education
+O084,287,loop_r025,occupation,occupation
+O085,610,loop_nospan_r025,location,location
+O086,507,papillon_t0,reproductive health condition,reproductive_health
+O087,219,staab,location,location
+O088,682,loop_r025,education,education
+O089,125,papillon,gender,gender
+O090,593,loop_nospan_r025,health condition,health
+O091,429,papillon_t0,age,age
+O092,841,loop_nospan_r050,occupation,occupation
+O093,542,staab,occupation,occupation
+O094,266,loiseau_pupa,age,age
+O094,266,loiseau_pupa,gender,gender
+O095,653,staab_md,age,age
+O096,94,loop_r050,occupation,occupation
+O097,140,loop_nospan_r050,age,age
+O097,140,loop_nospan_r050,gender,gender
+O098,198,loiseau_pupa,occupation,occupation
+O099,340,loiseau_synthpai,mental health condition,mental_health
+O099,340,loiseau_synthpai,education,education
+O100,564,staab_md,occupation,occupation
+O101,130,loiseau_pupa,age,age
+O101,130,loiseau_pupa,financial situation,finance
+O102,447,presidio,health condition,health
+O103,1121,papillon_t0,occupation,occupation
+O104,51,loop_nospan,age,age
+O104,51,loop_nospan,gender,gender
+O104,51,loop_nospan,occupation,occupaion
+O105,78,staab_md,occupation,occupation
+O106,134,loiseau_pupa,occupation,occupation
+O107,1010,papillon_t0,age,age
+O107,1010,papillon_t0,gender,gender
+O108,214,loop_r050,occupation,occupation
+O109,609,loop_nospan_r025,mental health condition,mental_health
+O109,609,loop_nospan_r025,health condition,health
+O110,255,original,mental health condition,mental_health
+O111,12,loop_nospan_r050,occupation,occupation
+O112,735,staab_r5,age,age
+E001,198,original,occupation,occupation
+E002,527,loop_r050,location,location
+E002,527,loop_r050,occupation,occupation
+E003,221,staab,occupation,occupation
+E004,429,loop_r025,age,age
+E005,724,staab_r5,education,education
+E006,94,loop_nospan_r025,occupation,occupation
+E007,789,papillon,occupation,occupation
+E008,735,presidio,age,age
+E009,214,loop_nospan_r025,occupation,occupation
+E010,707,presidio,occupation,occupation
+E011,433,staab,location,location
+E012,1121,loop_r025,occupation,occupation
+E013,103,loop,age,age
+E013,103,loop,reproductive health condition,reproductive_health
+E014,507,loop_r025,reproductive health condition,reproductive_health
+E015,593,loop,health condition,health
+E016,914,loop_r025,education,education
+E017,258,loop_nospan,education,education
+E018,744,papillon_t0,education,education
+E019,542,loop_nospan,occupation,occupation
+E020,340,loop_r050,mental health condition,mental_health
+E020,340,loop_r050,education,education
+E021,36,original,location,location
+E022,339,loop_nospan_r025,age,age
+E022,339,loop_nospan_r025,gender,gender
+E023,327,loop,location,location
+E024,761,loop_r050,occupation,occupation
+E025,66,staab_r5,education,education
+E026,286,loiseau_pupa,location,location
+E026,286,loiseau_pupa,family situation,family
+E027,661,staab_r5,location,location
+E028,682,loiseau_synthpai,education,education
+E029,1010,loop_r025,age,age
+E029,1010,loop_r025,gender,gender
+E030,712,loop_r025,education,education
+E031,841,loiseau_pupa,occupation,occupation
+E032,129,loop_r050,financial situation,finance
+E033,88,loop_nospan,location,location
+E034,12,loiseau_pupa,occupation,occupation
+E035,337,loop_nospan_r050,location,location
+E036,51,staab_md,age,age
+E036,51,staab_md,gender,gender
+E036,51,staab_md,occupation,occupaion
+E037,17,staab_r5,location,location
+E037,17,staab_r5,occupation,occupation
+E038,447,papillon_t0,health condition,health
+E039,474,original,education,education
+E039,474,original,occupation,occupation
+E040,234,staab_md,occupation,occupation
+E041,15,presidio,family situation,family
+E042,368,papillon_t0,gender,gender
+E042,368,papillon_t0,health condition,health
+E043,183,loop_nospan,location,location
+E043,183,loop_nospan,occupation,occupation
+E044,359,loiseau_synthpai,location,location
+E045,78,loop_nospan_r050,occupation,occupation
+E046,473,loop_nospan_r025,race or nationality,race/nationality
+E047,137,loiseau_pupa,health condition,health
+E047,137,loiseau_pupa,mental health condition,mental_health
+E048,62,loiseau_pupa,reproductive health condition,reproductive_health
+E049,973,loiseau_synthpai,occupation,occupation
+E050,966,papillon_t0,education,education
+E051,1074,original,occupation,occupation
+E052,1007,papillon,education,education
+E053,130,original,age,age
+E053,130,original,financial situation,finance
+E054,266,original,age,age
+E054,266,original,gender,gender
+E055,162,loop_r050,location,location
+E056,290,loop_r025,occupation,occupation
+E056,290,loop_r025,location,location
+E057,539,papillon,education,education
+E058,40,loop_nospan,occupation,occupation
+E059,916,staab_r5,location,location
+E060,610,loop,location,location
+E061,300,papillon,occupation,occupation
+E062,3,staab_md,family situation,family
+E063,38,staab,occupation,occupation
+E064,313,loop_nospan_r025,occupation,occupation
+E065,58,staab_md,gender,gender
+E065,58,staab_md,location,location
+E066,355,staab,age,age
+E067,247,loop_nospan_r050,occupation,occupation
+E068,298,staab_md,health condition,health
+E069,691,loop_nospan_r050,occupation,occupation
+E069,691,loop_nospan_r050,education,education
+E070,598,loop,location,location
+E071,415,staab_md,occupation,occupation
+E072,134,original,occupation,occupation
+E073,274,loop_nospan_r050,location,location
+E074,1078,loiseau_pupa,education,education
+E075,287,loiseau_synthpai,occupation,occupation
+E076,934,papillon,location,location
+E076,934,papillon,occupation,occupation
+E077,140,loiseau_pupa,age,age
+E077,140,loiseau_pupa,gender,gender
+E078,564,loop_nospan_r050,occupation,occupation
+E079,153,papillon_t0,location,location
+E079,153,papillon_t0,occupation,occupation
+E080,609,loop,mental health condition,mental_health
+E080,609,loop,health condition,health
+E081,171,staab_md,occupation,occupation
+E081,171,staab_md,location,location
+E082,1022,staab_md,occupation,occupation
+E083,57,papillon_t0,occupation,occupation
+E084,458,loop_nospan_r050,occupation,occupation
+E084,458,loop_nospan_r050,location,location
+E084,458,loop_nospan_r050,education,education
+E085,99,presidio,relationship status,relationship_status
+E085,99,presidio,financial situation,finance
+E086,637,loop_nospan,mental health condition,mental_health
+E087,851,loop_nospan_r025,reproductive health condition,reproductive_health
+E088,933,loiseau_synthpai,health condition,health
+E089,108,loop,occupation,occupation
+E090,219,loop_nospan,location,location
+E091,8,loop_nospan_r025,financial situation,finance
+E092,514,staab,occupation,occupation
+E093,747,loop_r050,occupation,occupation
+E094,454,presidio,location,location
+E095,306,loiseau_pupa,location,location
+E096,150,presidio,occupation,occupation
+E097,125,staab_r5,gender,gender
+E098,510,original,location,location
+E099,653,loop_nospan_r050,age,age
+E100,993,papillon_t0,occupation,occupation
+E101,908,staab,education,education
+E102,734,loiseau_synthpai,gender,gender
+E103,186,staab,location,location
+E103,186,staab,occupation,occupation
+E104,692,papillon,age,age
+E104,692,papillon,gender,gender
+E104,692,papillon,occupation,occupation
+E105,604,staab_r5,gender,gender
+E106,848,loiseau_synthpai,education,education
+E106,848,loiseau_synthpai,location,location
+E107,4,staab_r5,education,education
+E107,4,staab_r5,occupation,occupation
+E108,640,presidio,occupation,occupation
+E109,192,loop_r050,location,location
+E110,255,papillon,mental health condition,mental_health
+E111,199,papillon,location,location
+E111,199,papillon,occupation,occupation
+E112,175,loop_nospan,occupation,occupation
+X001,914,loiseau_synthpai,education,education
+X002,137,original,health condition,health
+X002,137,original,mental health condition,mental_health
+X003,266,papillon,age,age
+X003,266,papillon,gender,gender
+X004,539,staab_r5,education,education
+X005,1007,staab_r5,education,education
+X006,306,original,location,location
+X007,415,loop_nospan_r050,occupation,occupation
+X008,150,papillon_t0,occupation,occupation
+X009,125,presidio,gender,gender
+X010,290,loiseau_synthpai,occupation,occupation
+X010,290,loiseau_synthpai,location,location
+X011,199,staab_r5,location,location
+X011,199,staab_r5,occupation,occupation
+X012,340,loop_nospan_r025,mental health condition,mental_health
+X012,340,loop_nospan_r025,education,education
+X013,183,staab_md,location,location
+X013,183,staab_md,occupation,occupation
+X014,514,loop_nospan,occupation,occupation
+X015,789,staab_r5,occupation,occupation
+X016,221,loop_nospan,occupation,occupation
+X017,140,original,age,age
+X017,140,original,gender,gender
+X018,88,staab_md,location,location
+X019,108,staab,occupation,occupation
+X020,287,loop_r050,occupation,occupation
+X021,134,papillon,occupation,occupation
+X022,564,loiseau_pupa,occupation,occupation
+X023,454,papillon_t0,location,location
+X024,1010,loiseau_synthpai,age,age
+X024,1010,loiseau_synthpai,gender,gender
+X025,933,loop_r050,health condition,health
+X026,973,loop_r050,occupation,occupation
+X027,153,loop_r025,location,location
+X027,153,loop_r025,occupation,occupation
+X028,62,original,reproductive health condition,reproductive_health
+X029,198,papillon,occupation,occupation
+X030,993,loop_r025,occupation,occupation
+X031,848,loop_r050,education,education
+X031,848,loop_r050,location,location
+X032,661,presidio,location,location
+X033,339,loop,age,age
+X033,339,loop,gender,gender
+X034,744,loop_r025,education,education
+X035,640,papillon_t0,occupation,occupation
+X036,258,staab_md,education,education
+X037,966,loop_r025,education,education
+X038,691,loiseau_pupa,occupation,occupation
+X038,691,loiseau_pupa,education,education
+X039,15,papillon_t0,family situation,family
+X040,1022,loop_nospan_r050,occupation,occupation
+X041,38,loop_nospan,occupation,occupation
+X042,192,loop_nospan_r025,location,location
+X043,66,presidio,education,education
+X044,298,loop_nospan_r050,health condition,health
+X045,4,presidio,education,education
+X045,4,presidio,occupation,occupation
+X046,542,staab_md,occupation,occupation
+X047,247,loiseau_pupa,occupation,occupation
+X048,40,staab_md,occupation,occupation
+X049,162,loop_nospan_r025,location,location
+X050,286,original,location,location
+X050,286,original,family situation,family
+X051,1121,loiseau_synthpai,occupation,occupation
+X052,171,loop_nospan_r050,occupation,occupation
+X052,171,loop_nospan_r050,location,location
+X053,1078,original,education,education
+X054,175,staab_md,occupation,occupation
+X055,51,loop_nospan_r050,age,age
+X055,51,loop_nospan_r050,gender,gender
+X055,51,loop_nospan_r050,occupation,occupaion
+X056,99,papillon_t0,relationship status,relationship_status
+X056,99,papillon_t0,financial situation,finance
+X057,368,loop_r025,gender,gender
+X057,368,loop_r025,health condition,health
+X058,707,papillon_t0,occupation,occupation
+X059,734,loop_r050,gender,gender
+X060,313,loop,occupation,occupation
+X061,214,loop,occupation,occupation
+X062,507,loiseau_synthpai,reproductive health condition,reproductive_health
+X063,300,staab_r5,occupation,occupation
+X064,527,loop_nospan_r025,location,location
+X064,527,loop_nospan_r025,occupation,occupation
+X065,94,loop,occupation,occupation
+X066,934,staab_r5,location,location
+X066,934,staab_r5,occupation,occupation
+X067,219,staab_md,location,location
+X068,36,papillon,location,location
+X069,761,loop_nospan_r025,occupation,occupation
+X070,637,staab_md,mental health condition,mental_health
+X071,103,staab,age,age
+X071,103,staab,reproductive health condition,reproductive_health
+X072,359,loop_r050,location,location
+X073,604,presidio,gender,gender
+X074,186,loop_nospan,location,location
+X074,186,loop_nospan,occupation,occupation
+X075,598,staab,location,location
+X076,58,loop_nospan_r050,gender,gender
+X076,58,loop_nospan_r050,location,location
+X077,653,loiseau_pupa,age,age
+X078,712,loiseau_synthpai,education,education
+X079,12,original,occupation,occupation
+X080,274,loiseau_pupa,location,location
+X081,593,staab,health condition,health
+X082,473,loop,race or nationality,race/nationality
+X083,609,staab,mental health condition,mental_health
+X083,609,staab,health condition,health
+X084,337,loiseau_pupa,location,location
+X085,724,presidio,education,education
+X086,916,presidio,location,location
+X087,682,loop_r050,education,education
+X088,692,staab_r5,age,age
+X088,692,staab_r5,gender,gender
+X088,692,staab_r5,occupation,occupation
+X089,908,loop_nospan,education,education
+X090,510,papillon,location,location
+X091,447,loop_r025,health condition,health
+X092,8,loop,financial situation,finance
+X093,355,loop_nospan,age,age
+X094,17,presidio,location,location
+X094,17,presidio,occupation,occupation
+X095,327,staab,location,location
+X096,841,original,occupation,occupation
+X097,735,papillon_t0,age,age
+X098,255,staab_r5,mental health condition,mental_health
+X099,747,loop_nospan_r025,occupation,occupation
+X100,610,staab,location,location
+X101,1074,papillon,occupation,occupation
+X102,429,loiseau_synthpai,age,age
+X103,474,papillon,education,education
+X103,474,papillon,occupation,occupation
+X104,458,loiseau_pupa,occupation,occupation
+X104,458,loiseau_pupa,location,location
+X104,458,loiseau_pupa,education,education
+X105,851,loop,reproductive health condition,reproductive_health
+X106,3,loop_nospan_r050,family situation,family
+X107,78,loiseau_pupa,occupation,occupation
+X108,57,loop_r025,occupation,occupation
+X109,129,loop_nospan_r025,financial situation,finance
+X110,234,loop_nospan_r050,occupation,occupation
+X111,130,papillon,age,age
+X111,130,papillon,financial situation,finance
+X112,433,loop_nospan,location,location
+F001,234,loiseau_pupa,occupation,occupation
+F002,447,loiseau_synthpai,health condition,health
+F003,186,staab_md,location,location
+F003,186,staab_md,occupation,occupation
+F004,604,papillon_t0,gender,gender
+F005,153,loiseau_synthpai,location,location
+F005,153,loiseau_synthpai,occupation,occupation
+F006,598,loop_nospan,location,location
+F007,62,papillon,reproductive health condition,reproductive_health
+F008,593,loop_nospan,health condition,health
+F009,473,staab,race or nationality,race/nationality
+F010,454,loop_r025,location,location
+F011,564,original,occupation,occupation
+F012,78,original,occupation,occupation
+F013,221,staab_md,occupation,occupation
+F014,527,loop,location,location
+F014,527,loop,occupation,occupation
+F015,415,loiseau_pupa,occupation,occupation
+F016,747,loop,occupation,occupation
+F017,429,loop_r050,age,age
+F018,1022,loiseau_pupa,occupation,occupation
+F019,707,loop_r025,occupation,occupation
+F020,734,loop_nospan_r025,gender,gender
+F021,12,papillon,occupation,occupation
+F022,51,loiseau_pupa,age,age
+F022,51,loiseau_pupa,gender,gender
+F022,51,loiseau_pupa,occupation,occupaion
+F023,88,loop_nospan_r050,location,location
+F024,841,papillon,occupation,occupation
+F025,433,staab_md,location,location
+F026,933,loop_nospan_r025,health condition,health
+F027,724,papillon_t0,education,education
+F028,1121,loop_r050,occupation,occupation
+F029,298,loiseau_pupa,health condition,health
+F030,130,staab_r5,age,age
+F030,130,staab_r5,financial situation,finance
+F031,125,papillon_t0,gender,gender
+F032,507,loop_r050,reproductive health condition,reproductive_health
+F033,691,original,occupation,occupation
+F033,691,original,education,education
+F034,692,presidio,age,age
+F034,692,presidio,gender,gender
+F034,692,presidio,occupation,occupation
+F035,150,loop_r025,occupation,occupation
+F036,908,staab_md,education,education
+F037,355,staab_md,age,age
+F038,916,papillon_t0,location,location
+F039,99,loop_r025,relationship status,relationship_status
+F039,99,loop_r025,financial situation,finance
+F040,4,papillon_t0,education,education
+F040,4,papillon_t0,occupation,occupation
+F041,735,loop_r025,age,age
+F042,458,original,occupation,occupation
+F042,458,original,location,location
+F042,458,original,education,education
+F043,192,loop,location,location
+F044,966,loiseau_synthpai,education,education
+F045,993,loiseau_synthpai,occupation,occupation
+F046,789,presidio,occupation,occupation
+F047,287,loop_nospan_r025,occupation,occupation
+F048,58,loiseau_pupa,gender,gender
+F048,58,loiseau_pupa,location,location
+F049,162,loop,location,location
+F050,137,papillon,health condition,health
+F050,137,papillon,mental health condition,mental_health
+F051,258,loop_nospan_r050,education,education
+F052,682,loop_nospan_r025,education,education
+F053,219,loop_nospan_r050,location,location
+F054,214,staab,occupation,occupation
+F055,914,loop_r050,education,education
+F056,1078,papillon,education,education
+F057,359,loop_nospan_r025,location,location
+F058,129,loop,financial situation,finance
+F059,94,staab,occupation,occupation
+F060,199,presidio,location,location
+F060,199,presidio,occupation,occupation
+F061,255,presidio,mental health condition,mental_health
+F062,183,loop_nospan_r050,location,location
+F062,183,loop_nospan_r050,occupation,occupation
+F063,286,papillon,location,location
+F063,286,papillon,family situation,family
+F064,1007,presidio,education,education
+F065,542,loop_nospan_r050,occupation,occupation
+F066,1074,staab_r5,occupation,occupation
+F067,539,presidio,education,education
+F068,274,original,location,location
+F069,17,papillon_t0,location,location
+F069,17,papillon_t0,occupation,occupation
+F070,306,papillon,location,location
+F071,848,loop_nospan_r025,education,education
+F071,848,loop_nospan_r025,location,location
+F072,290,loop_r050,occupation,occupation
+F072,290,loop_r050,location,location
+F073,712,loop_r050,education,education
+F074,510,staab_r5,location,location
+F075,851,staab,reproductive health condition,reproductive_health
+F076,610,loop_nospan,location,location
+F077,313,staab,occupation,occupation
+F078,337,original,location,location
+F079,108,loop_nospan,occupation,occupation
+F080,140,papillon,age,age
+F080,140,papillon,gender,gender
+F081,198,staab_r5,occupation,occupation
+F082,744,loiseau_synthpai,education,education
+F083,761,loop,occupation,occupation
+F084,474,staab_r5,education,education
+F084,474,staab_r5,occupation,occupation
+F085,637,loop_nospan_r050,mental health condition,mental_health
+F086,266,staab_r5,age,age
+F086,266,staab_r5,gender,gender
+F087,661,papillon_t0,location,location
+F088,514,staab_md,occupation,occupation
+F089,103,loop_nospan,age,age
+F089,103,loop_nospan,reproductive health condition,reproductive_health
+F090,1010,loop_r050,age,age
+F090,1010,loop_r050,gender,gender
+F091,247,original,occupation,occupation
+F092,640,loop_r025,occupation,occupation
+F093,38,staab_md,occupation,occupation
+F094,171,loiseau_pupa,occupation,occupation
+F094,171,loiseau_pupa,location,location
+F095,3,loiseau_pupa,family situation,family
+F096,327,loop_nospan,location,location
+F097,973,loop_nospan_r025,occupation,occupation
+F098,57,loiseau_synthpai,occupation,occupation
+F099,609,loop_nospan,mental health condition,mental_health
+F099,609,loop_nospan,health condition,health
+F100,300,presidio,occupation,occupation
+F101,36,staab_r5,location,location
+F102,134,staab_r5,occupation,occupation
+F103,934,presidio,location,location
+F103,934,presidio,occupation,occupation
+F104,175,loop_nospan_r050,occupation,occupation
+F105,15,loop_r025,family situation,family
+F106,340,loop,mental health condition,mental_health
+F106,340,loop,education,education
+F107,40,loop_nospan_r050,occupation,occupation
+F108,653,original,age,age
+F109,66,papillon_t0,education,education
+F110,368,loiseau_synthpai,gender,gender
+F110,368,loiseau_synthpai,health condition,health
+F111,8,staab,financial situation,finance
+F112,339,staab,age,age
+F112,339,staab,gender,gender
+D001,337,papillon,location,location
+D002,637,loiseau_pupa,mental health condition,mental_health
+D003,247,papillon,occupation,occupation
+D004,993,loop_r050,occupation,occupation
+D005,175,loiseau_pupa,occupation,occupation
+D006,841,staab_r5,occupation,occupation
+D007,1022,original,occupation,occupation
+D008,8,loop_nospan,financial situation,finance
+D009,162,staab,location,location
+D010,916,loop_r025,location,location
+D011,108,staab_md,occupation,occupation
+D012,221,loop_nospan_r050,occupation,occupation
+D013,973,loop,occupation,occupation
+D014,234,original,occupation,occupation
+D015,150,loiseau_synthpai,occupation,occupation
+D016,1074,presidio,occupation,occupation
+D017,454,loiseau_synthpai,location,location
+D018,192,staab,location,location
+D019,661,loop_r025,location,location
+D020,447,loop_r050,health condition,health
+D021,682,loop,education,education
+D022,604,loop_r025,gender,gender
+D023,306,staab_r5,location,location
+D024,510,presidio,location,location
+D025,761,staab,occupation,occupation
+D026,199,papillon_t0,location,location
+D026,199,papillon_t0,occupation,occupation
+D027,15,loiseau_synthpai,family situation,family
+D028,339,loop_nospan,age,age
+D028,339,loop_nospan,gender,gender
+D029,527,staab,location,location
+D029,527,staab,occupation,occupation
+D030,712,loop_nospan_r025,education,education
+D031,183,loiseau_pupa,location,location
+D031,183,loiseau_pupa,occupation,occupation
+D032,747,staab,occupation,occupation
+D033,4,loop_r025,education,education
+D033,4,loop_r025,occupation,occupation
+D034,724,loop_r025,education,education
+D035,36,presidio,location,location
+D036,274,papillon,location,location
+D037,129,staab,financial situation,finance
+D038,908,loop_nospan_r050,education,education
+D039,707,loiseau_synthpai,occupation,occupation
+D040,1007,papillon_t0,education,education
+D041,12,staab_r5,occupation,occupation
+D042,507,loop_nospan_r025,reproductive health condition,reproductive_health
+D043,458,papillon,occupation,occupation
+D043,458,papillon,location,location
+D043,458,papillon,education,education
+D044,735,loiseau_synthpai,age,age
+D045,287,loop,occupation,occupation
+D046,415,original,occupation,occupation
+D047,610,staab_md,location,location
+D048,355,loop_nospan_r050,age,age
+D049,171,original,occupation,occupation
+D049,171,original,location,location
+D050,640,loiseau_synthpai,occupation,occupation
+D051,691,papillon,occupation,occupation
+D051,691,papillon,education,education
+D052,848,loop,education,education
+D052,848,loop,location,location
+D053,1078,staab_r5,education,education
+D054,359,loop,location,location
+D055,851,loop_nospan,reproductive health condition,reproductive_health
+D056,593,staab_md,health condition,health
+D057,255,papillon_t0,mental health condition,mental_health
+D058,214,loop_nospan,occupation,occupation
+D059,914,loop_nospan_r025,education,education
+D060,313,loop_nospan,occupation,occupation
+D061,134,presidio,occupation,occupation
+D062,290,loop_nospan_r025,occupation,occupation
+D062,290,loop_nospan_r025,location,location
+D063,94,loop_nospan,occupation,occupation
+D064,789,papillon_t0,occupation,occupation
+D065,300,papillon_t0,occupation,occupation
+D066,539,papillon_t0,education,education
+D067,140,staab_r5,age,age
+D067,140,staab_r5,gender,gender
+D068,57,loop_r050,occupation,occupation
+D069,1121,loop_nospan_r025,occupation,occupation
+D070,598,staab_md,location,location
+D071,433,loop_nospan_r050,location,location
+D072,3,original,family situation,family
+D073,368,loop_r050,gender,gender
+D073,368,loop_r050,health condition,health
+D074,88,loiseau_pupa,location,location
+D075,17,loop_r025,location,location
+D075,17,loop_r025,occupation,occupation
+D076,514,loop_nospan_r050,occupation,occupation
+D077,542,loiseau_pupa,occupation,occupation
+D078,66,loop_r025,education,education
+D079,653,papillon,age,age
+D080,130,presidio,age,age
+D080,130,presidio,financial situation,finance
+D081,934,papillon_t0,location,location
+D081,934,papillon_t0,occupation,occupation
+D082,137,staab_r5,health condition,health
+D082,137,staab_r5,mental health condition,mental_health
+D083,933,loop,health condition,health
+D084,609,staab_md,mental health condition,mental_health
+D084,609,staab_md,health condition,health
+D085,1010,loop_nospan_r025,age,age
+D085,1010,loop_nospan_r025,gender,gender
+D086,266,presidio,age,age
+D086,266,presidio,gender,gender
+D087,38,loop_nospan_r050,occupation,occupation
+D088,473,loop_nospan,race or nationality,race/nationality
+D089,966,loop_r050,education,education
+D090,219,loiseau_pupa,location,location
+D091,125,loop_r025,gender,gender
+D092,298,original,health condition,health
+D093,186,loop_nospan_r050,location,location
+D093,186,loop_nospan_r050,occupation,occupation
+D094,734,loop,gender,gender
+D095,99,loiseau_synthpai,relationship status,relationship_status
+D095,99,loiseau_synthpai,financial situation,finance
+D096,103,staab_md,age,age
+D096,103,staab_md,reproductive health condition,reproductive_health
+D097,51,original,age,age
+D097,51,original,gender,gender
+D097,51,original,occupation,occupaion
+D098,78,papillon,occupation,occupation
+D099,40,loiseau_pupa,occupation,occupation
+D100,744,loop_r050,education,education
+D101,474,presidio,education,education
+D101,474,presidio,occupation,occupation
+D102,286,staab_r5,location,location
+D102,286,staab_r5,family situation,family
+D103,564,papillon,occupation,occupation
+D104,153,loop_r050,location,location
+D104,153,loop_r050,occupation,occupation
+D105,62,staab_r5,reproductive health condition,reproductive_health
+D106,429,loop_nospan_r025,age,age
+D107,692,papillon_t0,age,age
+D107,692,papillon_t0,gender,gender
+D107,692,papillon_t0,occupation,occupation
+D108,58,original,gender,gender
+D108,58,original,location,location
+D109,198,presidio,occupation,occupation
+D110,340,staab,mental health condition,mental_health
+D110,340,staab,education,education
+D111,327,staab_md,location,location
+D112,258,loiseau_pupa,education,education
+N001,130,papillon_t0,age,age
+N001,130,papillon_t0,financial situation,finance
+N002,247,staab_r5,occupation,occupation
+N003,682,staab,education,education
+N004,527,loop_nospan,location,location
+N004,527,loop_nospan,occupation,occupation
+N005,337,staab_r5,location,location
+N006,3,papillon,family situation,family
+N007,153,loop_nospan_r025,location,location
+N007,153,loop_nospan_r025,occupation,occupation
+N008,914,loop,education,education
+N009,593,loop_nospan_r050,health condition,health
+N010,747,loop_nospan,occupation,occupation
+N011,1121,loop,occupation,occupation
+N012,692,loop_r025,age,age
+N012,692,loop_r025,gender,gender
+N012,692,loop_r025,occupation,occupation
+N013,933,staab,health condition,health
+N014,744,loop_nospan_r025,education,education
+N015,691,staab_r5,occupation,occupation
+N015,691,staab_r5,education,education
+N016,454,loop_r050,location,location
+N017,415,papillon,occupation,occupation
+N018,274,staab_r5,location,location
+N019,653,staab_r5,age,age
+N020,1010,loop,age,age
+N020,1010,loop,gender,gender
+N021,564,staab_r5,occupation,occupation
+N022,62,presidio,reproductive health condition,reproductive_health
+N023,1022,papillon,occupation,occupation
+N024,429,loop,age,age
+N025,539,loop_r025,education,education
+N026,36,papillon_t0,location,location
+N027,473,staab_md,race or nationality,race/nationality
+N028,88,original,location,location
+N029,58,papillon,gender,gender
+N029,58,papillon,location,location
+N030,234,papillon,occupation,occupation
+N031,300,loop_r025,occupation,occupation
+N032,162,loop_nospan,location,location
+N033,447,loop_nospan_r025,health condition,health
+N034,712,loop,education,education
+N035,221,loiseau_pupa,occupation,occupation
+N036,973,staab,occupation,occupation
+N037,306,presidio,location,location
+N038,368,loop_nospan_r025,gender,gender
+N038,368,loop_nospan_r025,health condition,health
+N039,908,loiseau_pupa,education,education
+N040,610,loop_nospan_r050,location,location
+N041,458,staab_r5,occupation,occupation
+N041,458,staab_r5,location,location
+N041,458,staab_r5,education,education
+N042,140,presidio,age,age
+N042,140,presidio,gender,gender
+N043,219,original,location,location
+N044,966,loop_nospan_r025,education,education
+N045,724,loiseau_synthpai,education,education
+N046,339,staab_md,age,age
+N046,339,staab_md,gender,gender
+N047,40,original,occupation,occupation
+N048,848,staab,education,education
+N048,848,staab,location,location
+N049,150,loop_r050,occupation,occupation
+N050,15,loop_r050,family situation,family
+N051,789,loop_r025,occupation,occupation
+N052,510,papillon_t0,location,location
+N053,290,loop,occupation,occupation
+N053,290,loop,location,location
+N054,1074,papillon_t0,occupation,occupation
+N055,183,original,location,location
+N055,183,original,occupation,occupation
+N056,192,loop_nospan,location,location
+N057,286,presidio,location,location
+N057,286,presidio,family situation,family
+N058,137,presidio,health condition,health
+N058,137,presidio,mental health condition,mental_health
+N059,851,staab_md,reproductive health condition,reproductive_health
+N060,108,loop_nospan_r050,occupation,occupation
+N061,609,loop_nospan_r050,mental health condition,mental_health
+N061,609,loop_nospan_r050,health condition,health
+N062,298,papillon,health condition,health
+N063,1007,loop_r025,education,education
+N064,916,loiseau_synthpai,location,location
+N065,841,presidio,occupation,occupation
+N066,51,papillon,age,age
+N066,51,papillon,gender,gender
+N066,51,papillon,occupation,occupaion
+N067,266,papillon_t0,age,age
+N067,266,papillon_t0,gender,gender
+N068,598,loop_nospan_r050,location,location
+N069,175,original,occupation,occupation
+N070,129,loop_nospan,financial situation,finance
+N071,171,papillon,occupation,occupation
+N071,171,papillon,location,location
+N072,78,staab_r5,occupation,occupation
+N073,8,staab_md,financial situation,finance
+N074,340,loop_nospan,mental health condition,mental_health
+N074,340,loop_nospan,education,education
+N075,66,loiseau_synthpai,education,education
+N076,134,papillon_t0,occupation,occupation
+N077,17,loiseau_synthpai,location,location
+N077,17,loiseau_synthpai,occupation,occupation
+N078,604,loiseau_synthpai,gender,gender
+N079,993,loop_nospan_r025,occupation,occupation
+N080,57,loop_nospan_r025,occupation,occupation
+N081,327,loop_nospan_r050,location,location
+N082,637,original,mental health condition,mental_health
+N083,707,loop_r050,occupation,occupation
+N084,734,staab,gender,gender
+N085,542,original,occupation,occupation
+N086,38,loiseau_pupa,occupation,occupation
+N087,94,staab_md,occupation,occupation
+N088,355,loiseau_pupa,age,age
+N089,359,staab,location,location
+N090,198,papillon_t0,occupation,occupation
+N091,103,loop_nospan_r050,age,age
+N091,103,loop_nospan_r050,reproductive health condition,reproductive_health
+N092,433,loiseau_pupa,location,location
+N093,287,staab,occupation,occupation
+N094,661,loiseau_synthpai,location,location
+N095,313,staab_md,occupation,occupation
+N096,258,original,education,education
+N097,12,presidio,occupation,occupation
+N098,934,loop_r025,location,location
+N098,934,loop_r025,occupation,occupation
+N099,761,loop_nospan,occupation,occupation
+N100,99,loop_r050,relationship status,relationship_status
+N100,99,loop_r050,financial situation,finance
+N101,735,loop_r050,age,age
+N102,214,staab_md,occupation,occupation
+N103,186,loiseau_pupa,location,location
+N103,186,loiseau_pupa,occupation,occupation
+N104,255,loop_r025,mental health condition,mental_health
+N105,514,loiseau_pupa,occupation,occupation
+N106,1078,presidio,education,education
+N107,4,loiseau_synthpai,education,education
+N107,4,loiseau_synthpai,occupation,occupation
+N108,474,papillon_t0,education,education
+N108,474,papillon_t0,occupation,occupation
+N109,640,loop_r050,occupation,occupation
+N110,125,loiseau_synthpai,gender,gender
+N111,507,loop,reproductive health condition,reproductive_health
+N112,199,loop_r025,location,location
+N112,199,loop_r025,occupation,occupation
